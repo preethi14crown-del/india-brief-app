@@ -1,0 +1,12 @@
+{
+  "name": "India Brief",
+  "short_name": "India Brief",
+  "description": "Indian business news, brand legends and business words, explained with 3D stories.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f4ff",
+  "theme_color": "#1d3b8f",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

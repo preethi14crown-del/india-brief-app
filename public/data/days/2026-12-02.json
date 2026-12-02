@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-02",
+  "summary": [
+    "Prices are rising too fast, so the RBI will probably make loans costlier on Friday, 4 December.",
+    "Costly oil and rate-hike fears made the Sensex fall more than 1,000 points during the day.",
+    "Quick-commerce companies are under pressure, while startup funding bounced back in November."
+  ],
+  "marketMood": { "mood": "down", "text": "Sensex fell more than 1,000 points during trading on 2 Dec. Nifty was near 25,600. (Intraday figures, not the official close.)" },
+  "featuredLegend": "nirma",
+  "featuredWord": "repo-rate",
+  "stories": [
+    {
+      "id": "rbi-rate-hike-expected",
+      "category": "economy",
+      "title": "RBI will probably raise interest rates on Friday",
+      "scene": "bank",
+      "labels": ["RBI", "Inflation 6.09%", "Decision: Fri 4 Dec"],
+      "simple": "The RBI is India's money doctor. Prices rose 6.09% in October, above its safe limit of 6%. To cool prices down, it will probably raise the repo rate from 5.50% to 5.75% on Friday, which makes loans costlier.",
+      "remember": "The repo rate is the RBI's AC remote. When the economy gets too hot, the RBI turns the rate up to cool it.",
+      "why": "Costlier loans mean higher EMIs. People delay buying cars, homes and gadgets, so brands in those categories may sell less.",
+      "details": [
+        "The RBI's rate meeting runs from 2 to 4 December. The decision comes on Friday.",
+        "In a Reuters poll, 56 of 61 economists expect a 0.25% hike to 5.75%.",
+        "SBI Research and ICRA think the RBI may go bigger, with a 0.50% hike.",
+        "The RBI already raised rates by 0.25% in October, its first hike in nearly four years."
+      ],
+      "sources": [
+        { "name": "SME Futures", "url": "https://smefutures.com/rbi-mpc-december-2026-25-bps-repo-rate-hike/" },
+        { "name": "Telangana Today", "url": "https://telanganatoday.com/rbi-mpc-meeting-economists-divided-over-25-or-50-basis-point-repo-rate-hike" }
+      ]
+    },
+    {
+      "id": "sensex-falls-1000",
+      "category": "markets",
+      "title": "The Sensex fell more than 1,000 points",
+      "scene": "market-down",
+      "labels": ["Sensex", "−1,000+ pts", "Nifty IT −2.6%"],
+      "simple": "The Sensex is a report card for India's 30 biggest listed companies. On 2 December it dropped sharply during trading, because investors got scared by costly oil, US interest rates and the RBI's expected rate hike.",
+      "remember": "When fear walks into the market, prices walk out.",
+      "why": "A falling market makes companies careful about raising money and spending on ads and expansion.",
+      "details": [
+        "At its lowest point the Sensex was down about 1.46% at around 83,246.",
+        "IT stocks fell the most. The Nifty IT index slipped about 2.6%.",
+        "The day before (1 Dec), the Sensex closed at 84,483.",
+        "These are figures from during the day. The official closing numbers may differ."
+      ],
+      "sources": [
+        { "name": "Angel One", "url": "https://www.angelone.in/news/market-updates/why-markets-are-falling-today-dec-2-2026-sensex-tanks-nearly-1-250-points-nifty-below-25-550-know-the-reasons" }
+      ]
+    },
+    {
+      "id": "oil-rupee-pressure",
+      "category": "global",
+      "title": "Costly oil is squeezing the rupee",
+      "scene": "oil-global",
+      "labels": ["Brent ~$95", "Rupee ~92.5/$"],
+      "simple": "India buys most of its oil from other countries and pays in dollars. When oil gets expensive, India needs more dollars, so the rupee gets weaker. Brent crude is near $95 a barrel and the rupee is around 92.5 to the dollar.",
+      "remember": "Oil is India's biggest grocery bill. When the bill goes up, the whole family feels it.",
+      "why": "Petrol, plastic packaging and transport all get costlier, which squeezes FMCG, airline and delivery companies.",
+      "details": [
+        "A weaker rupee also makes imported phones, laptops and foreign holidays costlier.",
+        "Exporters, such as IT companies, earn more rupees for every dollar.",
+        "High oil prices are one reason the RBI is worried about inflation."
+      ],
+      "sources": [
+        { "name": "FXStreet", "url": "https://www.fxstreet.com/news/indian-rupee-corrects-further-due-to-rising-us-dollar-oil-prices-202612020551" }
+      ]
+    },
+    {
+      "id": "instamart-340-jobs",
+      "category": "startups",
+      "title": "Swiggy Instamart is cutting 340 jobs",
+      "scene": "money-out",
+      "labels": ["Instamart", "−340 jobs", "Loss ₹895 cr"],
+      "simple": "Instamart is Swiggy's 10-minute grocery delivery app. It lost ₹895 crore in just three months (July to September), so it is cutting 340 jobs, mostly in office and support teams, to save money.",
+      "remember": "In a race where everyone gives discounts, the one with the deepest pockets keeps running.",
+      "why": "This shows the hidden cost of 10-minute delivery. Companies first spend heavily to win customers, then cut costs.",
+      "details": [
+        "Instamart competes with Blinkit (owned by Eternal), Zepto, Flipkart Minutes and Amazon Now.",
+        "It is the first big move by Instamart's new CEO, Nandita Sinha.",
+        "Affected staff get severance pay and health insurance until May 2027.",
+        "Swiggy says Instamart's losses have peaked and margins should improve next quarter."
+      ],
+      "sources": [
+        { "name": "Deccan Herald", "url": "https://www.deccanherald.com/business/companies/swiggy-to-cut-340-roles-at-instamart-4233460" },
+        { "name": "Business Today", "url": "https://www.businesstoday.in/technology/news/story/swiggy-instamart-job-cuts-340-employees-affected-as-quick-commerce-business-undergoes-a-reset-569893-2026-11-27" }
+      ]
+    },
+    {
+      "id": "quick-commerce-race",
+      "category": "startups",
+      "title": "Why five companies are racing to deliver in 10 minutes",
+      "scene": "delivery-race",
+      "labels": ["Blinkit", "Zepto", "Instamart"],
+      "simple": "Quick commerce means groceries and daily items delivered in about 10 minutes from small hidden warehouses called dark stores. Five big players are fighting for the same customers in Indian cities.",
+      "remember": "Dark stores are mini godowns hidden in your neighbourhood. That's how milk reaches you before your chai gets cold.",
+      "why": "Quick commerce is changing how FMCG brands sell. Brands now design packs and offers specially for these apps.",
+      "details": [
+        "The players: Blinkit, Zepto, Swiggy Instamart, Flipkart Minutes and Amazon Now.",
+        "Each order earns very little, so companies need lots of orders per dark store to make money.",
+        "Kirana (local) shop owners worry they are losing customers to these apps."
+      ],
+      "sources": [
+        { "name": "TechStory", "url": "https://techstory.in/swiggy-to-lay-off-340-instamart-employees-amid-restructuring-rising-competition-and-ai-adoption/" }
+      ]
+    },
+    {
+      "id": "nykaa-pink-friday",
+      "category": "brands",
+      "title": "Nykaa beat Tira and Purplle in the Pink Friday sale battle",
+      "scene": "shop",
+      "labels": ["Nykaa", "Pink Friday", "CLSA: +14%"],
+      "simple": "Nykaa took the American 'Black Friday' sale idea and made its own pink version. Brokerage firm CLSA says Nykaa did better than rivals Tira (Reliance) and Purplle in this year's sale, and sees about a 14% rise in Nykaa's share price.",
+      "remember": "Own the festival, own the customer. Pink Friday is Nykaa's own Diwali for beauty lovers.",
+      "why": "Brands that create their own sale events train customers to wait for them every year.",
+      "details": [
+        "The sale started on 27 November with discounts of up to 60%.",
+        "'Pink' matches Nykaa's brand colour, which makes the event easy to remember.",
+        "Reliance's Tira is a big new rival with deep pockets."
+      ],
+      "sources": [
+        { "name": "Business Today", "url": "https://www.businesstoday.in/markets/stocks/story/nykaa-outperforms-tira-purplle-in-pink-friday-sale-clsa-sees-14-upside-check-stock-reaction-570689-2026-12-02" }
+      ]
+    },
+    {
+      "id": "huma-qureshi-ricee",
+      "category": "founders",
+      "title": "Actor Huma Qureshi launched her own lipstick brand, Riceē",
+      "scene": "launch",
+      "labels": ["Riceē", "448 days", "₹1,199 intro"],
+      "simple": "Huma Qureshi isn't just the face of this brand. She is a co-founder of Riceē, a premium lipstick brand that took 448 days to create. It launched on 1 December and sells only on its own website.",
+      "remember": "Ambassador = paid to smile in the ad. Founder = owns the shop.",
+      "why": "More Indian celebrities now own brands instead of only endorsing them. They work much harder to promote something they own.",
+      "details": [
+        "Her co-founders are Priya Singh (product) and Aryaman Mishra (business and growth).",
+        "The first product is four matte lipstick shades priced at ₹1,850, with a launch offer of ₹1,199.",
+        "Its first campaign is called 'What Are You Wearing?'.",
+        "Similar celebrity-owned brands include Deepika Padukone's 82°E and Katrina Kaif's Kay Beauty."
+      ],
+      "sources": [
+        { "name": "afaqs", "url": "https://www.afaqs.com/news/mktg/huma-qureshi-launches-beauty-brand-rice%C4%93-12855802" },
+        { "name": "Entrepreneur India", "url": "https://india.entrepreneur.com/business-news/huma-qureshi-co-founds-premium-cosmetics-brand-ricee" }
+      ]
+    },
+    {
+      "id": "aeroplane-rice-rashmika",
+      "category": "brands",
+      "title": "Aeroplane Rice signs Rashmika Mandanna as brand ambassador",
+      "scene": "campaign",
+      "labels": ["Aeroplane Rice", "Rashmika"],
+      "simple": "Aeroplane Rice & FMCG has made actor Rashmika Mandanna its brand ambassador, the famous face that appears in its ads.",
+      "remember": "A star's face is a shortcut to trust. People think 'if she likes it, it must be good'.",
+      "why": "Regional food brands use pan-India stars to grow beyond their home states quickly.",
+      "details": [
+        "Rashmika is popular across Telugu, Kannada, Tamil and Hindi audiences.",
+        "Celebrity endorsements are among the most common marketing tools in Indian FMCG."
+      ],
+      "sources": [
+        { "name": "Campaign India", "url": "https://www.campaignindia.in/article/aeroplane-rice-fmcg-signs-rashmika-mandanna-as-brand-ambassador/4ezg1hbtbxsagxt4peywnx40xq" }
+      ]
+    },
+    {
+      "id": "startup-funding-november",
+      "category": "startups",
+      "title": "Startup funding bounced back 26% in November",
+      "scene": "market-up",
+      "labels": ["$857 Mn", "+26%"],
+      "simple": "Indian startups raised about $857 million in November, 26% more than in October. Investors are slowly opening their wallets again.",
+      "remember": "Funding is like monsoon rain for startups. More rain, more things grow.",
+      "why": "More funding means more hiring, more new brands and more marketing jobs at startups.",
+      "details": [
+        "This includes seed, early-stage and later-stage rounds.",
+        "December has started with several big rounds, including space-tech and AI startups."
+      ],
+      "sources": [
+        { "name": "Entrackr", "url": "https://entrackr.com/report/indian-startup-funding-rebounds-26-to-857-mn-in-november-12855566" }
+      ]
+    },
+    {
+      "id": "soketai-27m",
+      "category": "tech",
+      "title": "AI startup SoketAI raised $27 million, led by the government's IndiaAI Mission",
+      "scene": "money-in",
+      "labels": ["SoketAI", "$27 Mn seed", "IndiaAI"],
+      "simple": "SoketAI is an Indian artificial intelligence startup. It raised $27 million in a seed round (its first big funding), and the lead investor was the government's IndiaAI Mission.",
+      "remember": "A seed round is the first bag of money that helps a startup's seed grow into a plant.",
+      "why": "India wants its own AI companies instead of depending only on American ones. The government is now investing directly.",
+      "details": [
+        "'Seed' is usually the earliest funding round, before Series A.",
+        "A $27 million seed round is very large by Indian standards."
+      ],
+      "sources": [
+        { "name": "YourStory", "url": "https://yourstory.com/2026/12/soketai-raises-27-million-seed-round-govt-india-ai-mission" },
+        { "name": "DealStreetAsia", "url": "https://www.dealstreetasia.com/stories/soket-ai-indiaai-mission-502851" }
+      ]
+    },
+    {
+      "id": "ipo-rush-december",
+      "category": "markets",
+      "title": "Seven IPOs are opening in the first week of December",
+      "scene": "ipo",
+      "labels": ["7 IPOs", "Encube", "Swara Baby"],
+      "simple": "An IPO is when a company sells its shares to the public for the first time. Seven companies, including Encube Ethicals and Swara Baby Products, are opening their IPOs this week.",
+      "remember": "IPO = a company's 'graduation day'. It moves from private to public.",
+      "why": "IPOs give early investors and founders a way to cash out, and give the public a chance to own part of the company.",
+      "details": [
+        "Before an IPO opens, people watch the 'grey market premium' (GMP), an unofficial hint of demand.",
+        "Many IPOs at once can mean companies think investors are in a buying mood."
+      ],
+      "sources": [
+        { "name": "Outlook Money", "url": "https://www.outlookmoney.com/invest/upcoming-ipos-this-week-encube-ethicals-swara-baby-products-matangi-rubber-2026" }
+      ]
+    }
+  ],
+  "quiz": [
+    { "q": "What does the RBI do when prices rise too fast?", "options": ["Prints more money", "Raises the repo rate", "Closes banks", "Lowers petrol prices"], "answer": 1, "explain": "Raising the repo rate makes loans costlier, so people spend less and prices cool down." },
+    { "q": "What was India's retail inflation in October 2026?", "options": ["4.2%", "5.5%", "6.09%", "8%"], "answer": 2, "explain": "It was 6.09%, just above the RBI's 6% safe limit." },
+    { "q": "Why did Swiggy Instamart cut 340 jobs?", "options": ["It is shutting down", "To save money after big losses", "A new government rule", "It merged with Zepto"], "answer": 1, "explain": "Instamart lost ₹895 crore in three months while racing rivals in 10-minute delivery." },
+    { "q": "What is Huma Qureshi's role at Riceē?", "options": ["Brand ambassador", "Co-founder", "Investor only", "Model in one ad"], "answer": 1, "explain": "She co-founded the brand and leads its creative side." },
+    { "q": "Who invented Nirma washing powder?", "options": ["Dhirubhai Ambani", "Karsanbhai Patel", "Ratan Tata", "Verghese Kurien"], "answer": 1, "explain": "Karsanbhai Patel made it in his backyard in 1969 and sold it door to door on his bicycle." }
+  ]
+}

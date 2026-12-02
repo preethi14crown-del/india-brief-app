@@ -1,0 +1,33 @@
+{
+  "categories": {
+    "economy":  { "label": "Economy",   "island": "#7fb7e8", "sky": "#dceeff", "chip": "#1d3b8f" },
+    "markets":  { "label": "Markets",   "island": "#79d2b6", "sky": "#dff7ef", "chip": "#13795f" },
+    "brands":   { "label": "Brands",    "island": "#ff9ec0", "sky": "#ffe6ef", "chip": "#c2185b" },
+    "startups": { "label": "Startups",  "island": "#ffb84d", "sky": "#fff0d6", "chip": "#b35c00" },
+    "founders": { "label": "Founders",  "island": "#b49cff", "sky": "#efe8ff", "chip": "#5a3fc0" },
+    "policy":   { "label": "Policy",    "island": "#9fd36b", "sky": "#ecf8dd", "chip": "#3d7a12" },
+    "tech":     { "label": "Tech",      "island": "#6fd3e8", "sky": "#ddf6fb", "chip": "#0b6f86" },
+    "global":   { "label": "World → India", "island": "#c2c8d0", "sky": "#eef1f4", "chip": "#4a5563" }
+  },
+  "scenes": {
+    "bank":          { "icon": "🏦", "use": "RBI, interest rates, inflation, banking" },
+    "market-down":   { "icon": "📉", "use": "Sensex/Nifty falls, a stock crashes, sales drop" },
+    "market-up":     { "icon": "📈", "use": "Markets rise, growth, GDP beats, sales jump" },
+    "delivery-race": { "icon": "🛵", "use": "Quick commerce, food delivery, logistics, competition race" },
+    "money-in":      { "icon": "🚀", "use": "Funding rounds, investments, big profits" },
+    "money-out":     { "icon": "💸", "use": "Losses, layoffs, cost cutting, shutdowns" },
+    "launch":        { "icon": "✨", "use": "Product launches, new brands, new stores" },
+    "campaign":      { "icon": "📣", "use": "Ad campaigns, brand ambassadors, award wins" },
+    "shop":          { "icon": "🛍️", "use": "Sales, retail, e-commerce, shoppers" },
+    "factory":       { "icon": "🏭", "use": "Manufacturing, FMCG production, supply, auto" },
+    "handshake":     { "icon": "🤝", "use": "Mergers, acquisitions, partnerships, deals" },
+    "regulator":     { "icon": "⚖️", "use": "Raids, penalties, court cases, government action, rules" },
+    "ipo":           { "icon": "🔔", "use": "IPOs, listings, share sales" },
+    "oil-global":    { "icon": "🌍", "use": "Oil prices, rupee/dollar, global events hitting India" },
+    "people-map":    { "icon": "🗺️", "use": "Elections, delimitation, states, population, jobs data" },
+    "idea":          { "icon": "💡", "use": "Big ideas, strategy, explainers, innovation" },
+    "bicycle":       { "icon": "🚲", "use": "Humble beginnings, door-to-door selling, founder hustle" },
+    "tv":            { "icon": "📺", "use": "TV ads, jingles, media, streaming, entertainment" },
+    "phone":         { "icon": "📱", "use": "Apps, telecom, digital payments, social media, AI" }
+  }
+}
