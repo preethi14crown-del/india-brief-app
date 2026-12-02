@@ -1,7 +1,83 @@
-import { useMemo, useRef } from 'react'
+import { Suspense, useEffect, useMemo, useRef } from 'react'
+import * as THREE from 'three'
 import { Canvas, useFrame } from '@react-three/fiber'
-import { OrbitControls, RoundedBox } from '@react-three/drei'
+import { ContactShadows, Environment, OrbitControls, RoundedBox, useAnimations, useGLTF } from '@react-three/drei'
+import { clone as cloneSkinned } from 'three/examples/jsm/utils/SkeletonUtils.js'
 import C from './constants.json'
+
+/* Fully rigged, animated character (three.js "RobotExpressive", CC0, by Tomás Laulhé). */
+const ROBOT = 'https://cdn.jsdelivr.net/gh/mrdoob/three.js@r169/examples/models/gltf/RobotExpressive/RobotExpressive.glb'
+useGLTF.preload(ROBOT)
+const ROBOT_ANIM = { bob: 'Idle', walk: 'Walking', wave: 'Wave', jump: 'Jump', cheer: 'Dance', worry: 'No', tumble: 'Death', think: 'Yes', sit: 'Sitting', point: 'ThumbsUp' }
+
+export function Person({ position = [0, 0, 0], rotation = [0, 0, 0], scale = 1, shirt = '#7b5cd6', anim = 'bob', phase = 0, children }) {
+  const { scene, animations } = useGLTF(ROBOT)
+  const model = useMemo(() => {
+    const c = cloneSkinned(scene)
+    c.traverse((o) => {
+      if (o.isMesh) {
+        o.castShadow = true
+        o.material = o.material.clone()
+        if (o.material.name === 'Main') o.material.color.set(shirt)
+      }
+    })
+    return c
+  }, [scene, shirt])
+  const rig = useRef()
+  const { actions } = useAnimations(animations, rig)
+  useEffect(() => {
+    const a = actions[ROBOT_ANIM[anim] || 'Idle']
+    if (!a) return
+    a.reset().setLoop(THREE.LoopRepeat, Infinity).fadeIn(0.3).play()
+    a.time = (phase * 0.7) % Math.max(0.01, a.getClip().duration)
+    return () => { a.fadeOut(0.2) }
+  }, [actions, anim, phase])
+  return (
+    <group position={position} rotation={rotation} scale={scale}>
+      <group ref={rig} scale={0.36}><primitive object={model} /></group>
+      {children}
+    </group>
+  )
+}
+
+function Trees() {
+  return [3.3, 3.9, 4.6, 5.3, 5.9, 6.25].map((a, i) => (
+    <Bobber key={i} amp={0.03} speed={1 + i * 0.2} phase={i} position={[Math.cos(a) * 3.25, 0, Math.sin(a) * 3.1]}>
+      <mesh castShadow position={[0, 0.25, 0]}><cylinderGeometry args={[0.06, 0.08, 0.5, 8]} /><meshStandardMaterial color="#8d5524" /></mesh>
+      <mesh castShadow position={[0, 0.75, 0]}><coneGeometry args={[0.32, 0.8, 10]} /><meshStandardMaterial color={i % 2 ? '#3fae5a' : '#2f8f4a'} /></mesh>
+    </Bobber>
+  ))
+}
+
+function Clouds() {
+  const g = useRef()
+  useFrame((_, d) => { g.current.rotation.y += d * 0.05 })
+  return (
+    <group ref={g}>
+      {[[-4, 4.2, -3], [4.5, 4.8, -2.5], [0.5, 5.2, -4.5]].map((p, i) => (
+        <group key={i} position={p}>
+          {[[0, 0, 0, 0.6], [0.55, 0.1, 0, 0.45], [-0.5, 0.05, 0, 0.4]].map(([x, y, z, r], k) => (
+            <mesh key={k} position={[x, y, z]}><sphereGeometry args={[r, 16, 16]} /><meshStandardMaterial color="#ffffff" /></mesh>
+          ))}
+        </group>
+      ))}
+    </group>
+  )
+}
+
+function CameraIntro() {
+  const t0 = useRef(null)
+  useFrame(({ camera, clock }) => {
+    if (t0.current === null) t0.current = clock.elapsedTime
+    const p = Math.min(1, (clock.elapsedTime - t0.current) / 1.6)
+    if (p >= 1) return
+    const e = 1 - Math.pow(1 - p, 3)
+    const dist = 15 - 6.5 * e
+    const dir = camera.position.clone().sub(new THREE.Vector3(0, 1.1, 0)).normalize()
+    camera.position.copy(dir.multiplyScalar(dist).add(new THREE.Vector3(0, 1.1, 0)))
+  })
+  return null
+}
 
 /* =====================================================================
    A small library of animated low-poly 3D scenes.
@@ -11,8 +87,8 @@ import C from './constants.json'
 const GOLD = '#f2b705'
 const mat = (color, extra = {}) => <meshStandardMaterial color={color} roughness={0.55} {...extra} />
 
-/* ---------- a little 3D person ---------- */
-export function Person({
+/* ---------- simple stick person (fallback while the robot model loads) ---------- */
+export function StickPerson({
   position = [0, 0, 0], rotation = [0, 0, 0], scale = 1, shirt = '#7b5cd6', skin = '#c68642',
   hair = '#2b1b12', pants = '#2f3640', anim = 'bob', longHair = false, phase = 0, cap, children,
 }) {
@@ -597,12 +673,19 @@ export default function Scene3D({ scene = 'idea', category = 'economy', island, 
   return (
     <Canvas shadows dpr={[1, 2]} camera={{ position: [0, 3, 8], fov: 42 }}>
       <color attach="background" args={[sky || cat.sky]} />
-      <hemisphereLight intensity={0.7} groundColor="#9aa5b1" />
-      <directionalLight position={[4, 7, 5]} intensity={1.5} castShadow shadow-mapSize={[1024, 1024]}
+      <fog attach="fog" args={[sky || cat.sky, 14, 26]} />
+      <hemisphereLight intensity={0.45} groundColor="#9aa5b1" />
+      <directionalLight position={[4, 7, 5]} intensity={1.6} castShadow shadow-mapSize={[2048, 2048]} shadow-bias={-0.0004}
         shadow-camera-left={-5} shadow-camera-right={5} shadow-camera-top={5} shadow-camera-bottom={-5} />
+      <Suspense fallback={null}><Environment preset="city" environmentIntensity={0.6} /></Suspense>
       <mesh receiveShadow position={[0, -0.2, 0]}><cylinderGeometry args={[3.7, 3.4, 0.4, 64]} />{mat(island || cat.island)}</mesh>
       <mesh position={[0, -0.6, 0]}><cylinderGeometry args={[3.4, 2.6, 0.5, 64]} />{mat('#8d6e4f')}</mesh>
-      <Body />
+      <mesh position={[0, -1, 0]}><coneGeometry args={[2.6, 1.4, 64]} />{mat('#6b5038')}</mesh>
+      <ContactShadows position={[0, 0.01, 0]} opacity={0.35} scale={8} blur={2.4} far={3} />
+      <Trees />
+      <Clouds />
+      <Suspense fallback={null}><Body /></Suspense>
+      <CameraIntro />
       <OrbitControls enablePan={false} enableZoom={false} minPolarAngle={0.7} maxPolarAngle={1.45} autoRotate autoRotateSpeed={0.5} target={[0, 1.1, 0]} />
     </Canvas>
   )
