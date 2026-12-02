@@ -5,7 +5,10 @@
     "Costly oil and rate-hike fears made the Sensex fall more than 1,000 points during the day.",
     "Quick-commerce companies are under pressure, while startup funding bounced back in November."
   ],
-  "marketMood": { "mood": "down", "text": "Sensex fell more than 1,000 points during trading on 2 Dec. Nifty was near 25,600. (Intraday figures, not the official close.)" },
+  "marketMood": {
+    "mood": "down",
+    "text": "Sensex fell more than 1,000 points during trading on 2 Dec. Nifty was near 25,600. (Intraday figures, not the official close.)"
+  },
   "featuredLegend": "nirma",
   "featuredWord": "repo-rate",
   "stories": [
@@ -14,7 +17,11 @@
       "category": "economy",
       "title": "RBI will probably raise interest rates on Friday",
       "scene": "bank",
-      "labels": ["RBI", "Inflation 6.09%", "Decision: Fri 4 Dec"],
+      "labels": [
+        "RBI",
+        "Inflation 6.09%",
+        "Decision: Fri 4 Dec"
+      ],
       "simple": "The RBI is India's money doctor. Prices rose 6.09% in October, above its safe limit of 6%. To cool prices down, it will probably raise the repo rate from 5.50% to 5.75% on Friday, which makes loans costlier.",
       "remember": "The repo rate is the RBI's AC remote. When the economy gets too hot, the RBI turns the rate up to cool it.",
       "why": "Costlier loans mean higher EMIs. People delay buying cars, homes and gadgets, so brands in those categories may sell less.",
@@ -25,8 +32,14 @@
         "The RBI already raised rates by 0.25% in October, its first hike in nearly four years."
       ],
       "sources": [
-        { "name": "SME Futures", "url": "https://smefutures.com/rbi-mpc-december-2026-25-bps-repo-rate-hike/" },
-        { "name": "Telangana Today", "url": "https://telanganatoday.com/rbi-mpc-meeting-economists-divided-over-25-or-50-basis-point-repo-rate-hike" }
+        {
+          "name": "SME Futures",
+          "url": "https://smefutures.com/rbi-mpc-december-2026-25-bps-repo-rate-hike/"
+        },
+        {
+          "name": "Telangana Today",
+          "url": "https://telanganatoday.com/rbi-mpc-meeting-economists-divided-over-25-or-50-basis-point-repo-rate-hike"
+        }
       ]
     },
     {
@@ -34,7 +47,11 @@
       "category": "markets",
       "title": "The Sensex fell more than 1,000 points",
       "scene": "market-down",
-      "labels": ["Sensex", "−1,000+ pts", "Nifty IT −2.6%"],
+      "labels": [
+        "Sensex",
+        "−1,000+ pts",
+        "Nifty IT −2.6%"
+      ],
       "simple": "The Sensex is a report card for India's 30 biggest listed companies. On 2 December it dropped sharply during trading, because investors got scared by costly oil, US interest rates and the RBI's expected rate hike.",
       "remember": "When fear walks into the market, prices walk out.",
       "why": "A falling market makes companies careful about raising money and spending on ads and expansion.",
@@ -45,7 +62,10 @@
         "These are figures from during the day. The official closing numbers may differ."
       ],
       "sources": [
-        { "name": "Angel One", "url": "https://www.angelone.in/news/market-updates/why-markets-are-falling-today-dec-2-2026-sensex-tanks-nearly-1-250-points-nifty-below-25-550-know-the-reasons" }
+        {
+          "name": "Angel One",
+          "url": "https://www.angelone.in/news/market-updates/why-markets-are-falling-today-dec-2-2026-sensex-tanks-nearly-1-250-points-nifty-below-25-550-know-the-reasons"
+        }
       ]
     },
     {
@@ -53,7 +73,10 @@
       "category": "global",
       "title": "Costly oil is squeezing the rupee",
       "scene": "oil-global",
-      "labels": ["Brent ~$95", "Rupee ~92.5/$"],
+      "labels": [
+        "Brent ~$95",
+        "Rupee ~92.5/$"
+      ],
       "simple": "India buys most of its oil from other countries and pays in dollars. When oil gets expensive, India needs more dollars, so the rupee gets weaker. Brent crude is near $95 a barrel and the rupee is around 92.5 to the dollar.",
       "remember": "Oil is India's biggest grocery bill. When the bill goes up, the whole family feels it.",
       "why": "Petrol, plastic packaging and transport all get costlier, which squeezes FMCG, airline and delivery companies.",
@@ -63,7 +86,10 @@
         "High oil prices are one reason the RBI is worried about inflation."
       ],
       "sources": [
-        { "name": "FXStreet", "url": "https://www.fxstreet.com/news/indian-rupee-corrects-further-due-to-rising-us-dollar-oil-prices-202612020551" }
+        {
+          "name": "FXStreet",
+          "url": "https://www.fxstreet.com/news/indian-rupee-corrects-further-due-to-rising-us-dollar-oil-prices-202612020551"
+        }
       ]
     },
     {
@@ -71,7 +97,11 @@
       "category": "startups",
       "title": "Swiggy Instamart is cutting 340 jobs",
       "scene": "money-out",
-      "labels": ["Instamart", "−340 jobs", "Loss ₹895 cr"],
+      "labels": [
+        "Instamart",
+        "−340 jobs",
+        "Loss ₹895 cr"
+      ],
       "simple": "Instamart is Swiggy's 10-minute grocery delivery app. It lost ₹895 crore in just three months (July to September), so it is cutting 340 jobs, mostly in office and support teams, to save money.",
       "remember": "In a race where everyone gives discounts, the one with the deepest pockets keeps running.",
       "why": "This shows the hidden cost of 10-minute delivery. Companies first spend heavily to win customers, then cut costs.",
@@ -82,8 +112,14 @@
         "Swiggy says Instamart's losses have peaked and margins should improve next quarter."
       ],
       "sources": [
-        { "name": "Deccan Herald", "url": "https://www.deccanherald.com/business/companies/swiggy-to-cut-340-roles-at-instamart-4233460" },
-        { "name": "Business Today", "url": "https://www.businesstoday.in/technology/news/story/swiggy-instamart-job-cuts-340-employees-affected-as-quick-commerce-business-undergoes-a-reset-569893-2026-11-27" }
+        {
+          "name": "Deccan Herald",
+          "url": "https://www.deccanherald.com/business/companies/swiggy-to-cut-340-roles-at-instamart-4233460"
+        },
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/technology/news/story/swiggy-instamart-job-cuts-340-employees-affected-as-quick-commerce-business-undergoes-a-reset-569893-2026-11-27"
+        }
       ]
     },
     {
@@ -91,7 +127,11 @@
       "category": "startups",
       "title": "Why five companies are racing to deliver in 10 minutes",
       "scene": "delivery-race",
-      "labels": ["Blinkit", "Zepto", "Instamart"],
+      "labels": [
+        "Blinkit",
+        "Zepto",
+        "Instamart"
+      ],
       "simple": "Quick commerce means groceries and daily items delivered in about 10 minutes from small hidden warehouses called dark stores. Five big players are fighting for the same customers in Indian cities.",
       "remember": "Dark stores are mini godowns hidden in your neighbourhood. That's how milk reaches you before your chai gets cold.",
       "why": "Quick commerce is changing how FMCG brands sell. Brands now design packs and offers specially for these apps.",
@@ -101,7 +141,10 @@
         "Kirana (local) shop owners worry they are losing customers to these apps."
       ],
       "sources": [
-        { "name": "TechStory", "url": "https://techstory.in/swiggy-to-lay-off-340-instamart-employees-amid-restructuring-rising-competition-and-ai-adoption/" }
+        {
+          "name": "TechStory",
+          "url": "https://techstory.in/swiggy-to-lay-off-340-instamart-employees-amid-restructuring-rising-competition-and-ai-adoption/"
+        }
       ]
     },
     {
@@ -109,7 +152,11 @@
       "category": "brands",
       "title": "Nykaa beat Tira and Purplle in the Pink Friday sale battle",
       "scene": "shop",
-      "labels": ["Nykaa", "Pink Friday", "CLSA: +14%"],
+      "labels": [
+        "Nykaa",
+        "Pink Friday",
+        "CLSA: +14%"
+      ],
       "simple": "Nykaa took the American 'Black Friday' sale idea and made its own pink version. Brokerage firm CLSA says Nykaa did better than rivals Tira (Reliance) and Purplle in this year's sale, and sees about a 14% rise in Nykaa's share price.",
       "remember": "Own the festival, own the customer. Pink Friday is Nykaa's own Diwali for beauty lovers.",
       "why": "Brands that create their own sale events train customers to wait for them every year.",
@@ -119,7 +166,10 @@
         "Reliance's Tira is a big new rival with deep pockets."
       ],
       "sources": [
-        { "name": "Business Today", "url": "https://www.businesstoday.in/markets/stocks/story/nykaa-outperforms-tira-purplle-in-pink-friday-sale-clsa-sees-14-upside-check-stock-reaction-570689-2026-12-02" }
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/markets/stocks/story/nykaa-outperforms-tira-purplle-in-pink-friday-sale-clsa-sees-14-upside-check-stock-reaction-570689-2026-12-02"
+        }
       ]
     },
     {
@@ -127,7 +177,11 @@
       "category": "founders",
       "title": "Actor Huma Qureshi launched her own lipstick brand, Riceē",
       "scene": "launch",
-      "labels": ["Riceē", "448 days", "₹1,199 intro"],
+      "labels": [
+        "Riceē",
+        "448 days",
+        "₹1,199 intro"
+      ],
       "simple": "Huma Qureshi isn't just the face of this brand. She is a co-founder of Riceē, a premium lipstick brand that took 448 days to create. It launched on 1 December and sells only on its own website.",
       "remember": "Ambassador = paid to smile in the ad. Founder = owns the shop.",
       "why": "More Indian celebrities now own brands instead of only endorsing them. They work much harder to promote something they own.",
@@ -138,8 +192,14 @@
         "Similar celebrity-owned brands include Deepika Padukone's 82°E and Katrina Kaif's Kay Beauty."
       ],
       "sources": [
-        { "name": "afaqs", "url": "https://www.afaqs.com/news/mktg/huma-qureshi-launches-beauty-brand-rice%C4%93-12855802" },
-        { "name": "Entrepreneur India", "url": "https://india.entrepreneur.com/business-news/huma-qureshi-co-founds-premium-cosmetics-brand-ricee" }
+        {
+          "name": "afaqs",
+          "url": "https://www.afaqs.com/news/mktg/huma-qureshi-launches-beauty-brand-rice%C4%93-12855802"
+        },
+        {
+          "name": "Entrepreneur India",
+          "url": "https://india.entrepreneur.com/business-news/huma-qureshi-co-founds-premium-cosmetics-brand-ricee"
+        }
       ]
     },
     {
@@ -147,7 +207,10 @@
       "category": "brands",
       "title": "Aeroplane Rice signs Rashmika Mandanna as brand ambassador",
       "scene": "campaign",
-      "labels": ["Aeroplane Rice", "Rashmika"],
+      "labels": [
+        "Aeroplane Rice",
+        "Rashmika"
+      ],
       "simple": "Aeroplane Rice & FMCG has made actor Rashmika Mandanna its brand ambassador, the famous face that appears in its ads.",
       "remember": "A star's face is a shortcut to trust. People think 'if she likes it, it must be good'.",
       "why": "Regional food brands use pan-India stars to grow beyond their home states quickly.",
@@ -156,7 +219,10 @@
         "Celebrity endorsements are among the most common marketing tools in Indian FMCG."
       ],
       "sources": [
-        { "name": "Campaign India", "url": "https://www.campaignindia.in/article/aeroplane-rice-fmcg-signs-rashmika-mandanna-as-brand-ambassador/4ezg1hbtbxsagxt4peywnx40xq" }
+        {
+          "name": "Campaign India",
+          "url": "https://www.campaignindia.in/article/aeroplane-rice-fmcg-signs-rashmika-mandanna-as-brand-ambassador/4ezg1hbtbxsagxt4peywnx40xq"
+        }
       ]
     },
     {
@@ -164,7 +230,10 @@
       "category": "startups",
       "title": "Startup funding bounced back 26% in November",
       "scene": "market-up",
-      "labels": ["$857 Mn", "+26%"],
+      "labels": [
+        "$857 Mn",
+        "+26%"
+      ],
       "simple": "Indian startups raised about $857 million in November, 26% more than in October. Investors are slowly opening their wallets again.",
       "remember": "Funding is like monsoon rain for startups. More rain, more things grow.",
       "why": "More funding means more hiring, more new brands and more marketing jobs at startups.",
@@ -173,7 +242,10 @@
         "December has started with several big rounds, including space-tech and AI startups."
       ],
       "sources": [
-        { "name": "Entrackr", "url": "https://entrackr.com/report/indian-startup-funding-rebounds-26-to-857-mn-in-november-12855566" }
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/report/indian-startup-funding-rebounds-26-to-857-mn-in-november-12855566"
+        }
       ]
     },
     {
@@ -181,7 +253,11 @@
       "category": "tech",
       "title": "AI startup SoketAI raised $27 million, led by the government's IndiaAI Mission",
       "scene": "money-in",
-      "labels": ["SoketAI", "$27 Mn seed", "IndiaAI"],
+      "labels": [
+        "SoketAI",
+        "$27 Mn seed",
+        "IndiaAI"
+      ],
       "simple": "SoketAI is an Indian artificial intelligence startup. It raised $27 million in a seed round (its first big funding), and the lead investor was the government's IndiaAI Mission.",
       "remember": "A seed round is the first bag of money that helps a startup's seed grow into a plant.",
       "why": "India wants its own AI companies instead of depending only on American ones. The government is now investing directly.",
@@ -190,8 +266,14 @@
         "A $27 million seed round is very large by Indian standards."
       ],
       "sources": [
-        { "name": "YourStory", "url": "https://yourstory.com/2026/12/soketai-raises-27-million-seed-round-govt-india-ai-mission" },
-        { "name": "DealStreetAsia", "url": "https://www.dealstreetasia.com/stories/soket-ai-indiaai-mission-502851" }
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/soketai-raises-27-million-seed-round-govt-india-ai-mission"
+        },
+        {
+          "name": "DealStreetAsia",
+          "url": "https://www.dealstreetasia.com/stories/soket-ai-indiaai-mission-502851"
+        }
       ]
     },
     {
@@ -199,7 +281,11 @@
       "category": "markets",
       "title": "Seven IPOs are opening in the first week of December",
       "scene": "ipo",
-      "labels": ["7 IPOs", "Encube", "Swara Baby"],
+      "labels": [
+        "7 IPOs",
+        "Encube",
+        "Swara Baby"
+      ],
       "simple": "An IPO is when a company sells its shares to the public for the first time. Seven companies, including Encube Ethicals and Swara Baby Products, are opening their IPOs this week.",
       "remember": "IPO = a company's 'graduation day'. It moves from private to public.",
       "why": "IPOs give early investors and founders a way to cash out, and give the public a chance to own part of the company.",
@@ -208,15 +294,258 @@
         "Many IPOs at once can mean companies think investors are in a buying mood."
       ],
       "sources": [
-        { "name": "Outlook Money", "url": "https://www.outlookmoney.com/invest/upcoming-ipos-this-week-encube-ethicals-swara-baby-products-matangi-rubber-2026" }
+        {
+          "name": "Outlook Money",
+          "url": "https://www.outlookmoney.com/invest/upcoming-ipos-this-week-encube-ethicals-swara-baby-products-matangi-rubber-2026"
+        }
+      ]
+    },
+    {
+      "id": "gdp-7-9-q2",
+      "category": "economy",
+      "title": "India's economy grew 7.9% in July–September",
+      "scene": "market-up",
+      "labels": [
+        "GDP 7.9%",
+        "Factories +9.3%"
+      ],
+      "simple": "GDP is the total value of everything India makes and sells. It grew 7.9% in the second quarter (July–September) of this financial year, helped by factories and construction.",
+      "remember": "GDP is India's report card. A 7.9% score means the class topper is still studying hard.",
+      "why": "A fast-growing economy means more jobs and more spending, which is good news for brands. But high growth plus high prices is why the RBI is thinking of raising rates.",
+      "details": [
+        "The figure comes from the Ministry of Statistics (MoSPI). It was 8.1% in the same quarter last year.",
+        "Manufacturing grew 9.3% and construction 9.8%, according to reports.",
+        "Growth for the first half (April–September) was 7.9%, against 7.5% a year earlier."
+      ],
+      "sources": [
+        {
+          "name": "Outlook India",
+          "url": "https://www.outlookindia.com/national/indias-gdp-grows-79-in-q2-as-manufacturing-services-power-expansion"
+        },
+        {
+          "name": "MoSPI press note",
+          "url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1796034726977_7aa38d5e-44ef-4eda-9a1c-43e6f4666502_Press_Note_on_GDP_Estimates_for_Q2_2026-27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "gst-november-2-16-lakh-cr",
+      "category": "policy",
+      "title": "GST collections jumped 27% to ₹2.16 lakh crore",
+      "scene": "money-in",
+      "labels": [
+        "GST ₹2.16 lakh cr",
+        "Refunds ×2"
+      ],
+      "simple": "GST is the tax you pay when you buy things. In November the government collected about ₹2.16 lakh crore in total GST, 27.2% more than last year. But it also paid back far more refunds, so the real gain is smaller.",
+      "remember": "Think of GST as the government's piggy bank. Lots went in, but lots also went back out as refunds.",
+      "why": "Strong GST means people and businesses are buying and selling a lot. Refunds more than doubling is worth watching, because the take-home number grows more slowly.",
+      "details": [
+        "Collections from imports grew 40.7% to about ₹64,697 crore.",
+        "Refunds rose 113.6% to about ₹38,865 crore, so net GST grew about 16.8%.",
+        "November was lower than October's roughly ₹2.31 lakh crore, according to reports."
+      ],
+      "sources": [
+        {
+          "name": "Moneylife",
+          "url": "https://www.moneylife.in/article/indias-gross-gst-collection-rises-272-percentage-to-216-lakh-crore-in-november-refunds-more-than-double/82327.html"
+        },
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/tax/gst-collection-november-2026-indias-gross-gst-collections-jump-27-2-percent-to-2-16-lakh-crore/"
+        }
+      ]
+    },
+    {
+      "id": "auto-sales-november",
+      "category": "brands",
+      "title": "Car sales rose 10.5% in November as Tata's EVs doubled",
+      "scene": "factory",
+      "labels": [
+        "Cars +10.5%",
+        "Tata EV 15,892"
+      ],
+      "simple": "Car companies sent about 4.6 lakh passenger vehicles to dealers in November, 10.5% more than last year. Maruti Suzuki led, Tata Motors came second and Mahindra third.",
+      "remember": "Maruti is the school's top scorer, Tata is the fast improver, and Tata's electric cars just doubled their marks.",
+      "why": "Car sales show whether people feel confident enough to spend big. Costlier loans after an RBI hike could slow this.",
+      "details": [
+        "Maruti's domestic dispatches were 192,021 units. Tata Motors' EV sales more than doubled to 15,892 units.",
+        "Mahindra's total sales were about 1.06 lakh including exports, up roughly 14%.",
+        "Figures differ slightly between outlets because some include exports and some do not."
+      ],
+      "sources": [
+        {
+          "name": "Autocar India",
+          "url": "https://www.autocarindia.com/industry/november-2026-car-sales-pv-sales-grow-105-percent-yoy-441469"
+        },
+        {
+          "name": "Zee Business",
+          "url": "https://www.zeebiz.com/automobile/news-car-sales-november-2026-maruti-hyundai-mahindra-tata-motors-force-who-gained-who-lagged-406277"
+        }
+      ]
+    },
+    {
+      "id": "upi-november-24-7-bn",
+      "category": "tech",
+      "title": "UPI handled 24.7 billion payments in November",
+      "scene": "phone",
+      "labels": [
+        "24.72 bn txns",
+        "₹31.13 trn"
+      ],
+      "simple": "UPI is the app-based payment system behind PhonePe, Google Pay and Paytm. In November it processed 24.72 billion payments worth ₹31.13 trillion, 21% more than a year ago.",
+      "remember": "If UPI were a person, it would be the friend who always says 'I will pay, scan the code!'",
+      "why": "Almost every shop now takes UPI, so brands must be easy to pay on a phone. A planned merchant fee on some payments could change who pays what.",
+      "details": [
+        "The RBI says UPI was 86.7% of payment volumes in the first half of 2026.",
+        "A cap of 30% on any single UPI app has a year-end compliance deadline, per reports.",
+        "Reports differ on the exact merchant fee, so treat those details as not final."
+      ],
+      "sources": [
+        {
+          "name": "UNI India",
+          "url": "https://www.uniindia.com/business-economy/economy-up-transactions-november/262863"
+        },
+        {
+          "name": "Angel One",
+          "url": "https://www.angelone.in/news/economy/digital-payments-account-for-99-8-of-india-s-transaction-volume-as-upi-dominates"
+        }
+      ]
+    },
+    {
+      "id": "airtel-beats-jio-october",
+      "category": "startups",
+      "title": "Airtel added more mobile users than Jio in October",
+      "scene": "phone",
+      "labels": [
+        "Airtel",
+        "Jio",
+        "5G home internet 13.72 mn"
+      ],
+      "simple": "TRAI, the telecom regulator, released October data on 1 December. It shows Airtel added more new mobile customers than Reliance Jio that month.",
+      "remember": "Jio has the bigger crowd, but Airtel won this month's 'who got the most new friends' contest.",
+      "why": "Telecom firms fight for every user because each one pays every month. The data also shows 5G home broadband growing fast.",
+      "details": [
+        "India's 5G fixed wireless (home internet over 5G) base reached 13.72 million.",
+        "Total broadband users hit about 1.108 billion, according to the report.",
+        "This is one month's data, so it is not a permanent change."
+      ],
+      "sources": [
+        {
+          "name": "TelecomLead",
+          "url": "https://telecomlead.com/broadband/airtel-beats-jio-in-mobile-subscriber-additions-in-october-2026-indias-5g-fwa-base-hits-13-72-million-128940"
+        }
+      ]
+    },
+    {
+      "id": "sula-game-on",
+      "category": "brands",
+      "title": "Sula launches fizzy 'Game On' canned-style wine drinks",
+      "scene": "launch",
+      "labels": [
+        "Sula",
+        "Game On",
+        "330 ml"
+      ],
+      "simple": "Sula Vineyards, India's well-known wine brand, entered the carbonated (fizzy) wine segment with a new range called Game On. It comes in 330 ml bottles with pull-top caps.",
+      "remember": "Wine that pops like soda, because even grapes want to join the party.",
+      "why": "Brands are trying new formats like ready-to-drink to win younger buyers who may not like traditional wine.",
+      "details": [
+        "afaqs reported the launch on 2 December 2026.",
+        "The pull-top cap is meant to make the drink easy to open and carry.",
+        "Prices and flavours were not confirmed in the search result, so check afaqs for details."
+      ],
+      "sources": [
+        {
+          "name": "afaqs",
+          "url": "https://www.afaqs.com/"
+        }
+      ]
+    },
+    {
+      "id": "startup-ipo-pipeline",
+      "category": "startups",
+      "title": "Travelstack (FabHotels) and Monomark lined up IPOs this week",
+      "scene": "ipo",
+      "labels": [
+        "Travelstack",
+        "Monomark ₹175.5 cr"
+      ],
+      "simple": "Travelstack, the company behind FabHotels, is reportedly set to open its IPO on 4 December. Monomark Engineering's ₹175.5 crore IPO also closes on 4 December.",
+      "remember": "An IPO is a company selling a slice of itself to the public. This week the queue outside the share market door is long.",
+      "why": "IPOs let startups raise money and let early investors cash out. They also show how confident the market is.",
+      "details": [
+        "The Travelstack date is reported, not confirmed by the company in what we saw.",
+        "Zepto's IPO is still on hold, according to Inc42's tracker.",
+        "Gujarat Victory Forgings opens a mainboard IPO on 7 December, per reports."
+      ],
+      "sources": [
+        {
+          "name": "Inc42 IPO tracker",
+          "url": "https://inc42.com/features/indian-startup-ipo-tracker-2026/"
+        },
+        {
+          "name": "India IPO daily",
+          "url": "https://indiaipo.in/daily-reporter/india-ipo-daily-market-ipo-updates-02nd-december-2026"
+        }
       ]
     }
   ],
   "quiz": [
-    { "q": "What does the RBI do when prices rise too fast?", "options": ["Prints more money", "Raises the repo rate", "Closes banks", "Lowers petrol prices"], "answer": 1, "explain": "Raising the repo rate makes loans costlier, so people spend less and prices cool down." },
-    { "q": "What was India's retail inflation in October 2026?", "options": ["4.2%", "5.5%", "6.09%", "8%"], "answer": 2, "explain": "It was 6.09%, just above the RBI's 6% safe limit." },
-    { "q": "Why did Swiggy Instamart cut 340 jobs?", "options": ["It is shutting down", "To save money after big losses", "A new government rule", "It merged with Zepto"], "answer": 1, "explain": "Instamart lost ₹895 crore in three months while racing rivals in 10-minute delivery." },
-    { "q": "What is Huma Qureshi's role at Riceē?", "options": ["Brand ambassador", "Co-founder", "Investor only", "Model in one ad"], "answer": 1, "explain": "She co-founded the brand and leads its creative side." },
-    { "q": "Who invented Nirma washing powder?", "options": ["Dhirubhai Ambani", "Karsanbhai Patel", "Ratan Tata", "Verghese Kurien"], "answer": 1, "explain": "Karsanbhai Patel made it in his backyard in 1969 and sold it door to door on his bicycle." }
+    {
+      "q": "What does the RBI do when prices rise too fast?",
+      "options": [
+        "Prints more money",
+        "Raises the repo rate",
+        "Closes banks",
+        "Lowers petrol prices"
+      ],
+      "answer": 1,
+      "explain": "Raising the repo rate makes loans costlier, so people spend less and prices cool down."
+    },
+    {
+      "q": "What was India's retail inflation in October 2026?",
+      "options": [
+        "4.2%",
+        "5.5%",
+        "6.09%",
+        "8%"
+      ],
+      "answer": 2,
+      "explain": "It was 6.09%, just above the RBI's 6% safe limit."
+    },
+    {
+      "q": "Why did Swiggy Instamart cut 340 jobs?",
+      "options": [
+        "It is shutting down",
+        "To save money after big losses",
+        "A new government rule",
+        "It merged with Zepto"
+      ],
+      "answer": 1,
+      "explain": "Instamart lost ₹895 crore in three months while racing rivals in 10-minute delivery."
+    },
+    {
+      "q": "What is Huma Qureshi's role at Riceē?",
+      "options": [
+        "Brand ambassador",
+        "Co-founder",
+        "Investor only",
+        "Model in one ad"
+      ],
+      "answer": 1,
+      "explain": "She co-founded the brand and leads its creative side."
+    },
+    {
+      "q": "Who invented Nirma washing powder?",
+      "options": [
+        "Dhirubhai Ambani",
+        "Karsanbhai Patel",
+        "Ratan Tata",
+        "Verghese Kurien"
+      ],
+      "answer": 1,
+      "explain": "Karsanbhai Patel made it in his backyard in 1969 and sold it door to door on his bicycle."
+    }
   ]
 }
