@@ -1,0 +1,553 @@
+{
+ "date": "2026-12-03",
+ "summary": [
+  "The RBI's rate decision is due Friday, and most economists expect a hike to 5.75%.",
+  "Sensex and Nifty fell for a second day as oil near $95 and a weaker rupee worried investors.",
+  "Factory activity hit a nine-month high and a busy IPO week is starting."
+ ],
+ "marketMood": {
+  "mood": "down",
+  "text": "Sensex 83,630.69 (−852) and Nifty 25,670 (−223) at the close on 2 December"
+ },
+ "featuredLegend": "parle-g",
+ "featuredWord": "block-deal",
+ "stories": [
+  {
+   "id": "mpc-meeting-hike-watch",
+   "category": "economy",
+   "title": "RBI's big rate decision lands tomorrow (Friday)",
+   "scene": "bank",
+   "labels": [
+    "RBI",
+    "Repo 5.50%",
+    "Hike likely?"
+   ],
+   "simple": "The RBI's rate-setting committee is meeting from 2 to 4 December, and the decision comes at 10 am on Friday. The repo rate (the interest rate at which banks borrow from the RBI) is 5.50% now, and most economists expect it to go up to 5.75%.",
+   "remember": "Think of the RBI as a school principal deciding how strict to be: last time in October it tightened the rules, and everyone is guessing if it will tighten again.",
+   "why": "A higher repo rate can make home, car and business loans costlier, so EMIs and company expenses can rise.",
+   "details": [
+    "The RBI raised the rate by 25 basis points (0.25 percentage points) in October, its first hike in nearly four years, per the sources.",
+    "One Reuters poll cited by a source says over 90% of economists expect a hike to 5.75%. SBI Research is less sure and gives about 50% odds that 5.75% is the peak.",
+    "This is a forecast, not the result. The actual decision comes on Friday 4 December."
+   ],
+   "sources": [
+    {
+     "name": "Kotak Neo",
+     "url": "https://www.kotakneo.com/news/regulations/rbi-monetary-policy-meeting-december-2-4-2026-repo-rate-decision-date-time-and-hike-expectations/"
+    },
+    {
+     "name": "SME Futures",
+     "url": "https://smefutures.com/rbi-mpc-december-2026-25-bps-repo-rate-hike/"
+    }
+   ]
+  },
+  {
+   "id": "sensex-second-fall",
+   "category": "markets",
+   "title": "Sensex and Nifty fell for a second day in a row",
+   "scene": "market-down",
+   "labels": [
+    "Sensex −852",
+    "Nifty 25,670"
+   ],
+   "simple": "On 2 December the Sensex closed at 83,630.69, down 852 points (about 1%), and the Nifty 50 closed at 25,670, down 223 points. Investors blamed costly oil, inflation worries, a weaker rupee and tension in West Asia.",
+   "remember": "Like a cricket team losing two matches in a row, nobody panics yet, but everyone starts whispering about the coach.",
+   "why": "Falling markets hit mutual fund and share portfolios, and also make companies think twice about IPOs.",
+   "details": [
+    "On 1 December the Sensex had closed at 84,483.08, down about 538 points.",
+    "IT and FMCG stocks were among the biggest sectoral losers on 2 December, per Business Standard's headline.",
+    "Some sites showed slightly different Sensex numbers, so the closing figure above is the more reliable one."
+   ],
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
+    },
+    {
+     "name": "Kotak Neo",
+     "url": "https://www.kotakneo.com/news/market-news/sensex-nifty-close-lower-for-second-day/"
+    }
+   ]
+  },
+  {
+   "id": "rupee-92-80",
+   "category": "global",
+   "title": "Rupee slips to about 92.80 as oil climbs near $95",
+   "scene": "oil-global",
+   "labels": [
+    "₹92.80/$",
+    "Brent ~$95"
+   ],
+   "simple": "In early trade on 2 December the rupee fell 38 paise to 92.80 against the US dollar. Brent crude (the global oil price benchmark) was around $95 a barrel, partly because of fresh disruptions to oil ships near the Strait of Hormuz.",
+   "remember": "India buys oil with dollars, so a weaker rupee is like paying for your favourite snack in a foreign currency that just got pricier.",
+   "why": "Costlier oil and a weaker rupee can push up petrol, transport and food prices, and squeeze brands that import ingredients or parts.",
+   "details": [
+    "Traders also pointed to a firmer dollar and an RBI rule letting state-owned refiners meet 50% of their daily dollar needs through the forex market.",
+    "These are early-trade figures from 2 December, not closing numbers.",
+    "Analysts quoted in other reports estimate a $10 per barrel rise in crude can trim India's GDP growth by 0.1 to 0.2 percentage points. This is an estimate."
+   ],
+   "sources": [
+    {
+     "name": "AirNews",
+     "url": "https://www.airnews.in/articles/d7617e0b4e-rupee-slips-38-paise-to-92-80-as-brent-climbs?feed=business"
+    },
+    {
+     "name": "Kotak Neo",
+     "url": "https://www.kotakneo.com/news/commodities/crude-oil-price-today-india-mcx-gains-nearly-1-percent-as-brent-rises-above-95-per-barrel/"
+    }
+   ]
+  },
+  {
+   "id": "factory-pmi-high",
+   "category": "economy",
+   "title": "Factory activity hits a nine-month high",
+   "scene": "market-up",
+   "labels": [
+    "PMI 55.7",
+    "9-month high"
+   ],
+   "simple": "The HSBC India Manufacturing PMI (a monthly survey of factory managers; above 50 means growth) rose to 55.7 in November from 54.7 in October. That is a nine-month high, and cost pressures eased.",
+   "remember": "A PMI is like a school report card for factories, and anything above 50 means 'doing better than last month'.",
+   "why": "More factory orders usually mean more jobs and demand for suppliers, which is good news for careers in operations and manufacturing.",
+   "details": [
+    "It came in slightly below the flash (early) estimate of 56.",
+    "Input cost inflation slowed to an 11-month low, and selling price inflation was the weakest in over six years, per reports.",
+    "Industrial production for October was reported up 13.2% year on year by one source."
+   ],
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/economy/news/manufacturing-pmi-rises-to-9-mth-high-as-output-grows-cost-pressures-ease-126120100375_1.html"
+    },
+    {
+     "name": "Deccan Herald",
+     "url": "https://www.deccanherald.com/business/manufacturing-pmi-at-9-month-high-in-november-on-strong-demand-4238379"
+    }
+   ]
+  },
+  {
+   "id": "block-deals-paytm-meesho",
+   "category": "markets",
+   "title": "Big investors sold ₹5,965 crore of Paytm, Meesho and Lenskart shares",
+   "scene": "money-out",
+   "labels": [
+    "₹5,965 cr",
+    "Block deals"
+   ],
+   "simple": "On 2 December, large blocks of Paytm, Meesho and Lenskart shares changed hands in block deals (big one-time share sales between large investors). Paytm and Meesho together saw about ₹4,115 crore, and adding Lenskart brought it to about ₹5,965 crore.",
+   "remember": "It is like a few big shop owners selling pallets of stock to other big buyers instead of selling one packet at a time at the counter.",
+   "why": "Block deals show how early investors cash out of newly listed startups, which matters for IPO and startup-career decisions.",
+   "details": [
+    "Reports say the Paytm seller was linked to founder Vijay Shekhar Sharma and the Meesho seller was likely a SoftBank Vision Fund entity. Both are reported guesses, not confirmed in the snippets we saw.",
+    "The deals happened on the NSE on Wednesday 2 December."
+   ],
+   "sources": [
+    {
+     "name": "Business Today",
+     "url": "https://www.businesstoday.in/markets/stocks/story/paytm-meesho-lenskart-shares-see-rs-5965-crore-worth-block-deals-seller-details-570634-2026-12-02"
+    },
+    {
+     "name": "The Open Press",
+     "url": "https://theopenpress.in/article/paytm-meesho-lenskart-block-deals-december-2026"
+    }
+   ]
+  },
+  {
+   "id": "swara-baby-ipo",
+   "category": "startups",
+   "title": "FirstCry-backed Swara Baby Products raises ₹240 crore before its IPO",
+   "scene": "ipo",
+   "labels": [
+    "₹800 cr IPO",
+    "₹240 cr anchors"
+   ],
+   "simple": "Swara Baby Products raised about ₹239.6 crore from anchor investors (big institutions that buy just before the public issue) ahead of its ₹800 crore IPO, which opens on 2 December and closes on 4 December.",
+   "remember": "Anchor investors are like the first guests at a wedding: when they show up early, others feel safer walking in.",
+   "why": "Baby products are a growing retail category, and IPOs of consumer brands show where investors expect parents to spend.",
+   "details": [
+    "The company is backed by FirstCry, per the reports.",
+    "An IPO is when a company first sells shares to the public."
+   ],
+   "sources": [
+    {
+     "name": "VieStories",
+     "url": "https://viestories.com/funding-alert/swara-baby-products-raises-rs-240-crore-via-anchor-book-ahead-of-ipo-12858206"
+    },
+    {
+     "name": "Entrackr",
+     "url": "https://entrackr.com/"
+    }
+   ]
+  },
+  {
+   "id": "travelstack-integris-ipo",
+   "category": "startups",
+   "title": "FabHotels' parent Travelstack and Integris Medtech open IPOs on Friday",
+   "scene": "ipo",
+   "labels": [
+    "₹166–175 band",
+    "₹1,113 cr issue"
+   ],
+   "simple": "The IPO of Travelstack (parent of FabHotels) opens on 4 December with a price band of ₹166 to ₹175 per share. Integris Medtech's ₹1,113 crore IPO opens the same day, and Monomark Engineering has a ₹175.5 crore mainboard issue too.",
+   "remember": "December is IPO season in the bazaar, with so many stalls opening that investors have to choose carefully.",
+   "why": "Many IPOs at once test how much money investors have, and how much they are willing to risk after two falling days.",
+   "details": [
+    "Estimates for December vary: about six mainboard and SME issues raising ₹10,000 to ₹12,000 crore, and other sources count 20 or more.",
+    "Check exchange filings before relying on exact dates and sizes."
+   ],
+   "sources": [
+    {
+     "name": "Kotak Neo",
+     "url": "https://www.kotakneo.com/news/ipos/india-ipo-market-december-2026-include-six-companies-listings/"
+    },
+    {
+     "name": "Dhan",
+     "url": "https://dhan.co/blog/ipo/upcoming-ipos-in-dec-26-mainboards-and-smes/"
+    }
+   ]
+  },
+  {
+   "id": "zepto-ipo-paused",
+   "category": "startups",
+   "title": "Zepto's IPO is on pause, but it raised ₹1,000 crore privately",
+   "scene": "money-in",
+   "labels": [
+    "$4.2B value",
+    "IPO paused"
+   ],
+   "simple": "According to Inc42's IPO tracker, Zepto paused its planned IPO (which included an ₹8,010 crore fresh issue) in July. It later raised ₹1,000 crore in pre-IPO funding (money raised privately before going public) at a $4.2 billion valuation.",
+   "remember": "It is like a batsman who walks back to the pavilion for a drink, then comes out again once the pitch looks better.",
+   "why": "Quick commerce players need huge cash for dark stores, so IPO timing matters for their growth and for jobs in the sector.",
+   "details": [
+    "Inc42 also lists Navi as reportedly planning to file its draft IPO papers (DRHP) by December 2026 for a roughly ₹3,000 crore issue.",
+    "These details come from a tracker page, so check company filings for exact numbers."
+   ],
+   "sources": [
+    {
+     "name": "Inc42 IPO tracker",
+     "url": "https://inc42.com/features/indian-startup-ipo-tracker-2026/"
+    }
+   ]
+  },
+  {
+   "id": "dark-store-costs",
+   "category": "startups",
+   "title": "Setting up a quick commerce dark store now costs 2.5 times more",
+   "scene": "delivery-race",
+   "labels": [
+    "2.5× cost",
+    "Instamart: 1,240 stores"
+   ],
+   "simple": "A Rubix report says dark-store (small warehouse for fast delivery) investment costs have gone up about 2.5 times. Stores are getting 60 to 100% bigger, and newer ones often exceed 5,000 square feet.",
+   "remember": "A tiny corner shop has grown into a small supermarket, and the rent bill grew with it.",
+   "why": "Bigger, costlier stores mean the winners need deep pockets, which may squeeze smaller players and change delivery jobs.",
+   "details": [
+    "Swiggy's Instamart added 69 net new dark stores in the quarter, taking its network to 1,240, per the report.",
+    "Instamart said it will focus on its existing markets and on improving profit.",
+    "The report says the market could reach $65-70 billion by 2030. This is a projection."
+   ],
+   "sources": [
+    {
+     "name": "ANI",
+     "url": "https://aninews.in/news/business/quick-commerce-becomes-more-capital-intensive-as-dark-store-investment-costs-rise-25-times-rubix-report20261202152925"
+    }
+   ]
+  },
+  {
+   "id": "ola-electric-drops",
+   "category": "brands",
+   "title": "Ola Electric slips out of the top 5 in electric scooter sales",
+   "scene": "market-down",
+   "labels": [
+    "6th place",
+    "3.92% share"
+   ],
+   "simple": "In November, Ola Electric fell out of the top five electric two-wheeler sellers, with a 3.92% market share, and Greaves took its spot. Its registrations also fell about 28% from October.",
+   "remember": "Like a topper who slips to sixth in class: still in the race, but rivals are catching up.",
+   "why": "It shows how fast EV brands can win or lose shoppers, a good case study for marketing students.",
+   "details": [
+    "The numbers are from vehicle registration data reported by YourStory."
+   ],
+   "sources": [
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/ola-electric-slips-out-of-top-5-in-ev-sales-in-november"
+    }
+   ]
+  },
+  {
+   "id": "eternal-ether-ai",
+   "category": "tech",
+   "title": "Eternal opens its in-house AI platform, Ether, to other companies",
+   "scene": "phone",
+   "labels": [
+    "Ether",
+    "AI for firms"
+   ],
+   "simple": "Eternal, the parent of Zomato and Blinkit, has opened its internal AI platform Ether to outside businesses. It lets people who are not engineers build custom workflows and agents, and the company says this cuts software costs.",
+   "remember": "A restaurant that built its own kitchen tools and now sells them to other restaurants.",
+   "why": "Companies turning internal tools into products is a way to make money from tech they already built.",
+   "details": [
+    "Eternal also has investor meetings in Singapore on 3 December, per an exchange filing mentioned in the search."
+   ],
+   "sources": [
+    {
+     "name": "Asianet Newsable",
+     "url": "https://newsable.asianetnews.com/business/zomato-parent-eternal-opens-ai-platform-ether-to-external-companies-articleshow-0pugoah"
+    }
+   ]
+  },
+  {
+   "id": "startup-funding-data-gap",
+   "category": "startups",
+   "title": "Two trackers, two numbers for November startup funding",
+   "scene": "idea",
+   "labels": [
+    "$857M vs $718M"
+   ],
+   "simple": "Entrackr says Indian startups raised $857 million in November, up 26.4% from October's $677.8 million. Another analysis says Inc42's weekly roundups add up to $718.2 million over 66 deals.",
+   "remember": "Two people counting the same crowd at a concert and getting different numbers because they count different gates.",
+   "why": "Always check which source and method a number comes from before quoting it in a pitch or exam.",
+   "details": [
+    "Entrackr counted 73 disclosed deals: 17 growth-stage deals worth $596.7 million and 46 early-stage deals worth $260.14 million.",
+    "The difference between trackers likely comes from method, but the sources do not fully explain it."
+   ],
+   "sources": [
+    {
+     "name": "Entrackr",
+     "url": "https://entrackr.com/report/indian-startup-funding-rebounds-26-to-857-mn-in-november-12855566"
+    },
+    {
+     "name": "The Terminal",
+     "url": "https://theterminal.space/startups/indian-startup-funding-november-857-vs-718-million"
+    }
+   ]
+  },
+  {
+   "id": "ambak-baaz-raise",
+   "category": "startups",
+   "title": "Ambak raises $15M and Baaz raises $5M",
+   "scene": "money-in",
+   "labels": [
+    "Ambak $15M",
+    "Baaz $5M"
+   ],
+   "simple": "Home-loan distribution startup Ambak raised $15 million, co-led by Z47 and Quona Capital. Separately, Baaz raised $5 million to expand into Mumbai and Bengaluru.",
+   "remember": "Two small seeds getting watered at once: one in loans, one in new cities.",
+   "why": "Funding rounds show which problems investors think will grow, such as home loans and local expansion.",
+   "details": [
+    "Inc42 calls Ambak's round a Series A at about ₹138 crore, and the two outlets disagree on its lender count.",
+    "Baaz's raise was listed on Inc42's homepage dated 2 December."
+   ],
+   "sources": [
+    {
+     "name": "The Terminal",
+     "url": "https://theterminal.space/startups/ambak-15-million-z47-quona-lender-counts-differ"
+    },
+    {
+     "name": "Inc42",
+     "url": "https://inc42.com/"
+    }
+   ]
+  },
+  {
+   "id": "pw-college-vidya",
+   "category": "startups",
+   "title": "PhysicsWallah plans to buy College Vidya and TeamLease EdTech for ₹134 crore",
+   "scene": "handshake",
+   "labels": [
+    "₹134 cr deal",
+    "EdTech"
+   ],
+   "simple": "Entrackr reports that PhysicsWallah plans to acquire College Vidya and TeamLease EdTech for ₹134 crore. The report was listed on Entrackr's homepage on 1 December.",
+   "remember": "A popular tuition teacher adding two more classrooms to the same building.",
+   "why": "Acquisitions let ed-tech companies add courses and students quickly, which can create new roles in education.",
+   "details": [
+    "This is a plan reported by Entrackr, not a finished deal as far as the snippet tells."
+   ],
+   "sources": [
+    {
+     "name": "Entrackr",
+     "url": "https://entrackr.com/"
+    }
+   ]
+  },
+  {
+   "id": "telecom-137-cr",
+   "category": "tech",
+   "title": "India now has 137.46 crore phone subscribers",
+   "scene": "phone",
+   "labels": [
+    "137.46 cr",
+    "+0.49%"
+   ],
+   "simple": "TRAI data shows India's telephone subscribers rose 0.49% to 137.46 crore in October, mostly from wireless connections. Jio led net additions in one report, while Airtel topped mobile and wireline additions in another.",
+   "remember": "If everyone in India had a phone, we would still keep adding more SIM cards.",
+   "why": "Huge subscriber numbers explain why telecom and digital brands compete so hard for each new customer.",
+   "details": [
+    "Jio added 90,981 5G fixed wireless access users and Airtel 21,568, per the report.",
+    "Jio remained the largest mobile operator."
+   ],
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/industry/news/telecom-subscriber-base-rises-to-137-46-cr-jio-leads-net-additions-126120200759_1.html"
+    }
+   ]
+  },
+  {
+   "id": "it-rules-ai-labels",
+   "category": "policy",
+   "title": "India's AI-content rules: label it, and take it down in 3 hours",
+   "scene": "regulator",
+   "labels": [
+    "IT Rules 2026",
+    "3-hour takedown"
+   ],
+   "simple": "India's amended IT Rules came into force on 20 February 2026. They require platforms to label AI-made (synthetic) content with metadata, and urgent takedown orders that once allowed 36 hours must now be acted on within three hours.",
+   "remember": "A 'made by AI' sticker on every photo and video, like the veg and non-veg dots on food packs.",
+   "why": "Brands using AI-generated ads now have to think about labels, and platforms must respond to complaints quickly.",
+   "details": [
+    "Text generated by AI and good-faith or accessibility uses have carve-outs, per the report.",
+    "One source says no standalone AI law bill had been introduced as of September 2026."
+   ],
+   "sources": [
+    {
+     "name": "Voice&Data",
+     "url": "https://www.voicendata.com/policy/indias-it-rules-2026-reshaping-platform-responsibility-in-ai-era-11154984"
+    },
+    {
+     "name": "Law.asia",
+     "url": "https://law.asia/india-it-rules-2026-ai-synthetic-media-compliance/"
+    }
+   ]
+  },
+  {
+   "id": "vaseline-flipkart-beauty",
+   "category": "brands",
+   "title": "Vaseline and Flipkart Beauty launch 'Flip the Ick'",
+   "scene": "campaign",
+   "labels": [
+    "Flip the Ick",
+    "Vaseline"
+   ],
+   "simple": "Vaseline India and Flipkart Beauty launched the 'Flip the Ick' campaign. It uses an office-themed film, creator participation and a consumer challenge to talk about the annoying feeling of sticky body lotions.",
+   "remember": "It is a joke about that 'ugh, sticky' feeling, turned into a whole ad campaign.",
+   "why": "Brands are teaming up with retail platforms and creators to reach shoppers where they browse.",
+   "details": [
+    "The campaign is reported by afaqs; the snippet gave no budget or results."
+   ],
+   "sources": [
+    {
+     "name": "afaqs",
+     "url": "https://www.afaqs.com/"
+    }
+   ]
+  },
+  {
+   "id": "wai-wai-bhook",
+   "category": "brands",
+   "title": "Wai Wai takes 'Bhook Ko Bolo Wai Wai' national with local creators",
+   "scene": "campaign",
+   "labels": [
+    "Wai Wai",
+    "5 regions"
+   ],
+   "simple": "Wai Wai extended its 'Bhook Ko Bolo Wai Wai' campaign across India. Regional influencers will make recipe content in local languages in the North, West, South, East and Northeast.",
+   "remember": "One noodle, many languages: each region cooks its own version.",
+   "why": "Local language creators are now a key way for FMCG (everyday consumer goods) brands to reach small towns.",
+   "details": [
+    "Reported by afaqs, with no spending figures in the snippet."
+   ],
+   "sources": [
+    {
+     "name": "afaqs",
+     "url": "https://www.afaqs.com/"
+    }
+   ]
+  },
+  {
+   "id": "marketing-moves",
+   "category": "brands",
+   "title": "Marketing leaders on the move: Reliance Consumer, Apple India, MSD India",
+   "scene": "idea",
+   "labels": [
+    "New heads",
+    "Marketing"
+   ],
+   "simple": "Reliance Consumer Products hired Sonam Pradhan (from Kellanova) as head of media strategy and brand communication. Apple India appointed Colgate-Palmolive's Gunjit Jain as Head of Marketing, and Gözde Güllüoğlu will take over as MSD India managing director from 1 January 2027.",
+   "remember": "Like football transfer season, but for marketing bosses.",
+   "why": "Hiring tells you where brands are investing, and where marketing careers are moving.",
+   "details": [
+    "Reported by Best Media Info and Pitchonnet on 1-2 December."
+   ],
+   "sources": [
+    {
+     "name": "Best Media Info",
+     "url": "https://bestmediainfo.com/mediainfo/advertising/top-advertising-marketing-and-media-news-headlines-of-today-december-2-2026-12858224"
+    },
+    {
+     "name": "Pitchonnet",
+     "url": "https://www.pitchonnet.com/"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What is the repo rate?",
+   "options": [
+    "The rate banks pay on savings",
+    "The rate at which banks borrow from the RBI",
+    "The GST rate on loans",
+    "The rupee-dollar rate"
+   ],
+   "answer": 1,
+   "explain": "Repo rate is the interest rate at which banks borrow from the RBI."
+  },
+  {
+   "q": "Where did the Sensex close on 2 December?",
+   "options": [
+    "About 85,000",
+    "About 83,630",
+    "About 80,000",
+    "About 90,000"
+   ],
+   "answer": 1,
+   "explain": "The Sensex closed at 83,630.69, down about 852 points."
+  },
+  {
+   "q": "What does a PMI above 50 mean?",
+   "options": [
+    "Activity is shrinking",
+    "Activity is growing",
+    "Prices are falling",
+    "Banks are closed"
+   ],
+   "answer": 1,
+   "explain": "A reading above 50 means growth. November's was 55.7."
+  },
+  {
+   "q": "What is a block deal?",
+   "options": [
+    "A big one-time share sale between large investors",
+    "A road blockage",
+    "A stock split",
+    "A tax on shares"
+   ],
+   "answer": 0,
+   "explain": "A block deal is a large single trade of shares, like those in Paytm and Meesho."
+  },
+  {
+   "q": "Parle-G started in 1939 under which original name?",
+   "options": [
+    "Parle Gluco",
+    "Parle Milk",
+    "Parle Bourbon",
+    "Parle Crunch"
+   ],
+   "answer": 0,
+   "explain": "It began as Parle Gluco biscuits in 1939 and later became Parle-G."
+  }
+ ]
+}
