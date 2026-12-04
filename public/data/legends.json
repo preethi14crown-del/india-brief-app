@@ -204,5 +204,62 @@
     "url": "https://en.wikipedia.org/wiki/Parle-G"
    }
   ]
+ },
+ {
+  "id": "fevicol",
+  "name": "Fevicol",
+  "era": "1959 – today",
+  "tagline": "The glue that made a funny, unbreakable-bond ad famous.",
+  "added": "2026-12-04",
+  "acts": [
+   {
+    "title": "The situation",
+    "scene": "factory",
+    "labels": [
+     "1959",
+     "Carpenters"
+    ],
+    "text": "Balvant Parekh started Pidilite and launched Fevicol in 1959. Many carpenters then used unbranded glues, so a branded white adhesive was a new idea."
+   },
+   {
+    "title": "The big idea",
+    "scene": "idea",
+    "labels": [
+     "Humour",
+     "Strong bond"
+    ],
+    "text": "Working with Ogilvy India and Piyush Pandey, the brand moved from plain product ads to funny stories about how strong the bond is, set in everyday Indian life."
+   },
+   {
+    "title": "What happened",
+    "scene": "tv",
+    "labels": [
+     "Egg ad",
+     "Moochwali"
+    ],
+    "text": "Ads like the 'Egg' film, 'Vagabond', 'Dum Laga Ke Haisha', 'Moochwali', 'Bus' and 'Train' became part of Indian pop culture, and the name Fevicol became close to a word for white glue."
+   },
+   {
+    "title": "The lesson",
+    "scene": "campaign",
+    "labels": [
+     "One idea",
+     "Many stories"
+    ],
+    "text": "Fevicol kept one simple promise, a bond that will not break, and told it in many funny ways."
+   }
+  ],
+  "lesson": "A boring product can become famous when one clear promise is told through fresh, funny stories again and again.",
+  "steal": "Pick one promise for your own idea or project and make three different small stories that prove it.",
+  "sources": [
+   {
+    "name": "Social Samosa: Fevicol advertising journey",
+    "url": "https://www.socialsamosa.com/2021/04/brand-saga-fevicol-advertising-journey"
+   },
+   {
+    "name": "Storyboard18: the Egg ad",
+    "url": "https://www.storyboard18.com/advertising/how-fevicol-egg-advertisement-was-a-turning-point-in-the-brands-creative-journey-51815.htm"
+   }
+  ]
  }
 ]

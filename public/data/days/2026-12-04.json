@@ -1,0 +1,583 @@
+{
+ "date": "2026-12-04",
+ "summary": [
+  "The RBI announces its rate decision today at 10 am, after markets fell for a third day and the rupee stayed near 93 per dollar.",
+  "GST collections jumped 27% in November and car sales rose 10.5%, but Flipkart's CEO is leaving and Spinny is cutting jobs as AI takes over coding.",
+  "Soket AI raised $27 million to build Indian AI models and several IPOs, including Encube Ethicals, are open for bids."
+ ],
+ "marketMood": {
+  "mood": "down",
+  "text": "Sensex 83,367.37 (−263.32) and Nifty 25,648.50 (−21.50) at the close on 3 December, the third fall in a row"
+ },
+ "featuredLegend": "fevicol",
+ "featuredWord": "grey-market-premium",
+ "stories": [
+  {
+   "id": "rbi-decision-day",
+   "category": "economy",
+   "title": "RBI rate decision day: will the repo rate go up again?",
+   "scene": "bank",
+   "labels": [
+    "RBI",
+    "Repo 5.50%",
+    "10 am today"
+   ],
+   "simple": "The RBI announces its rate decision at 10 am today (Friday 4 December). The repo rate (the interest rate at which banks borrow from the RBI) is 5.50% now, and most economists expected a 25 basis point (0.25 percentage point) hike to 5.75%. This note was written before the announcement, so the real result is not confirmed here.",
+   "remember": "Like a school result day: everyone has guessed the marks, but the report card is what counts.",
+   "why": "If the rate goes up, home, car and business loans can get costlier, so EMIs and company costs may rise.",
+   "details": [
+    "The RBI raised the repo rate by 25 basis points on 7 October, its first hike in nearly four years, and moved its stance to 'calibrated tightening'.",
+    "A Reuters survey cited in one report found 56 of 61 economists expecting a 25 bps hike in December. SBI Research was reported to favour a bigger move.",
+    "Check the RBI's own press release for the official outcome."
+   ],
+   "sources": [
+    {
+     "name": "Kotak Neo",
+     "url": "https://www.kotakneo.com/news/regulations/rbi-monetary-policy-meeting-december-2-4-2026-repo-rate-decision-date-time-and-hike-expectations/"
+    },
+    {
+     "name": "Angel One",
+     "url": "https://www.angelone.in/news/economy/rbi-mpc-meeting-outcome-to-be-announced-tomorrow-december-4-2026"
+    }
+   ]
+  },
+  {
+   "id": "sensex-third-fall",
+   "category": "markets",
+   "title": "Sensex and Nifty slip for a third day as RBI nerves build",
+   "scene": "market-down",
+   "labels": [
+    "Sensex −263",
+    "Nifty 25,648",
+    "3rd fall"
+   ],
+   "simple": "Indian stock markets closed lower for the third straight session on Thursday. The Sensex (the index of 30 big BSE companies) ended near 83,367 and the Nifty 50 near 25,648. Investors were cautious before the RBI decision, and banks were among the biggest laggards.",
+   "remember": "Markets before a policy day are like students before results: nobody wants to make a big move.",
+   "why": "Falling markets can dent mutual fund returns and make companies think twice about IPO timing.",
+   "details": [
+    "The Sensex fell about 263 points (0.31%) and the Nifty about 21.5 points (0.08%), per the closing reports.",
+    "Some trackers show slightly different Sensex figures; these are the final-close numbers from the reports."
+   ],
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html"
+    },
+    {
+     "name": "The Open Press",
+     "url": "https://theopenpress.in/article/stock-market-today-sensex-nifty-december-3-2026-closing"
+    }
+   ]
+  },
+  {
+   "id": "rupee-93-oil-95",
+   "category": "global",
+   "title": "Rupee hovers near 93 per dollar while oil stays in the mid-$90s",
+   "scene": "oil-global",
+   "labels": [
+    "₹92.97/$",
+    "Brent ~$95",
+    "Oil buying"
+   ],
+   "simple": "The rupee ended a little weaker on Thursday, at about 92.97 against the US dollar (a provisional figure), as state-run oil companies bought dollars. Brent crude, the global oil benchmark, traded in the mid-$90s per barrel. India imports most of its oil, so both numbers matter together.",
+   "remember": "Imagine paying your grocery bill in a foreign currency that keeps getting pricier: that is India buying oil.",
+   "why": "A weak rupee and costly oil can push up petrol, transport and import costs, which can nudge up prices of many goods.",
+   "details": [
+    "One report put Brent at about $95.5 earlier in the day and about $93.6 later, so oil levels differ by time of day.",
+    "Other sources show slightly different rupee levels, including an intraday low near 93.19."
+   ],
+   "sources": [
+    {
+     "name": "Daily Pioneer",
+     "url": "https://dailypioneer.com/business/rupee-settles-2-paise-lower-at-9297-against-us-dollar-amid-rising-dollar-demand"
+    },
+    {
+     "name": "Business Recorder",
+     "url": "https://brecorder.com/news/40451916/intra-day-update-rupee-records-gain-against-us-dollar"
+    },
+    {
+     "name": "The Open Press",
+     "url": "https://theopenpress.in/article/stock-market-today-sensex-nifty-december-3-2026"
+    }
+   ]
+  },
+  {
+   "id": "gst-nov-216",
+   "category": "economy",
+   "title": "GST collections jump 27% in November, but refunds doubled",
+   "scene": "market-up",
+   "labels": [
+    "₹2.16 lakh cr",
+    "+27.2%",
+    "Net +16.8%"
+   ],
+   "simple": "Gross GST (Goods and Services Tax) collection in November was about ₹2.16 lakh crore, up 27.2% from a year earlier. But refunds more than doubled, so net collections after refunds grew 16.8% to about ₹1.78 lakh crore. These are provisional figures.",
+   "remember": "Gross is the money that enters the shop's till; net is what is left after you hand money back to customers.",
+   "why": "GST is a rough thermometer of how much buying and selling is happening, so it shapes how confident companies feel.",
+   "details": [
+    "Refunds rose 113.6% to ₹38,865 crore.",
+    "Net domestic GST grew only 8.2%, a better hint of home demand.",
+    "April to November gross collections were about ₹16.94 lakh crore, up 14.8%.",
+    "October collections were higher in rupees, at about ₹2.31 lakh crore."
+   ],
+   "sources": [
+    {
+     "name": "Kotak Neo",
+     "url": "https://www.kotakneo.com/news/tax/gst-collection-november-2026-indias-gross-gst-collections-jump-27-2-percent-to-2-16-lakh-crore/"
+    },
+    {
+     "name": "TaxGst.in",
+     "url": "https://taxgst.in/gst-collections-november-2026-216-lakh-crore/"
+    }
+   ]
+  },
+  {
+   "id": "auto-nov-sales",
+   "category": "brands",
+   "title": "Car sales rise 10.5% in November as festive demand cools",
+   "scene": "factory",
+   "labels": [
+    "PV +10.5%",
+    "Maruti 1.92 lakh",
+    "Tata EV 15,892"
+   ],
+   "simple": "India's passenger vehicle sales grew 10.5% year on year in November. Maruti Suzuki's domestic car wholesales (cars sent from factories to dealers) were about 1,92,021, up 10.6%. Tata Motors' EV volume roughly doubled to about 15,892, while Mahindra's passenger vehicle sales were roughly flat at about 56,424.",
+   "remember": "Wholesales are like a chef sending plates to the dining hall; retail is when diners actually eat.",
+   "why": "Car and EV demand shows whether families feel confident enough to make big purchases.",
+   "details": [
+    "Retail registrations differ by tracker: one reports 4,65,577 units (up 10.4%), another 4,40,508 (up 11.9%).",
+    "Sources disagree on which brand ranks second in retail, so treat that order as unsettled."
+   ],
+   "sources": [
+    {
+     "name": "Autocar India",
+     "url": "https://www.autocarindia.com/industry/november-2026-car-sales-pv-sales-grow-105-percent-yoy-441469"
+    },
+    {
+     "name": "Zee Business",
+     "url": "https://www.zeebiz.com/automobile/news-car-sales-november-2026-maruti-hyundai-mahindra-tata-motors-force-who-gained-who-lagged-406277"
+    }
+   ]
+  },
+  {
+   "id": "flipkart-ceo-exit",
+   "category": "founders",
+   "title": "Flipkart's CEO Kalyan Krishnamurthy leaves after 11 years",
+   "scene": "people-map",
+   "labels": [
+    "Flipkart",
+    "11 years",
+    "Successor soon"
+   ],
+   "simple": "Flipkart announced on 25 November that Kalyan Krishnamurthy is ending his time as CEO after more than eleven years. A permanent successor will be named in the coming weeks. Until then the board and chief product and technology officer Balaji Thiagarajan are leading it.",
+   "remember": "Like a cricket team changing captain just before a big tournament: fans watch every move.",
+   "why": "A leadership change can shift strategy in quick commerce, fashion and the festive sales that Flipkart is known for.",
+   "details": [
+    "Reports say interim executive arrangements are in place.",
+    "One article elsewhere named a different person for the top job, but the company's own confirmation as reported does not, so we leave it out until it is confirmed."
+   ],
+   "sources": [
+    {
+     "name": "exchange4media",
+     "url": "https://www.exchange4media.com/people-movement-news/flipkart-confirms-kalyan-krishnamurthys-exit-as-group-ceo-160684.html"
+    },
+    {
+     "name": "Inc42",
+     "url": "https://inc42.com/buzz/kalyan-krishnamurthy-to-exit-flipkart-after-nearly-a-decade-at-the-helm/"
+    }
+   ]
+  },
+  {
+   "id": "soket-ai-27m",
+   "category": "startups",
+   "title": "Soket AI raises $27 million seed round to build India's own AI models",
+   "scene": "money-in",
+   "labels": [
+    "Soket AI",
+    "$27M seed",
+    "IndiaAI Mission"
+   ],
+   "simple": "Bengaluru startup Soket AI closed a $27 million seed round led by the government's IndiaAI Mission. Most of the government's share is reported to be computing power (GPUs, the chips that train AI) rather than cash. The company has an open-weight 26.3 billion parameter model called EKA-1 for Indian languages.",
+   "remember": "It is like a government giving a young chef a fully equipped kitchen instead of a bag of cash.",
+   "why": "It shows India trying to build its own AI instead of only renting foreign tools, which can create new AI jobs and products.",
+   "details": [
+    "Reports say about $21 million is from the IndiaAI Mission and about $6 million from private investors.",
+    "The split between cash and compute differs by source, so treat the exact numbers as reported estimates.",
+    "Reports say the company is in talks to raise more than $200 million for a bigger model in 2027."
+   ],
+   "sources": [
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/soketai-raises-27-million-seed-round-govt-india-ai-mission"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/?rand=23331"
+    }
+   ]
+  },
+  {
+   "id": "funding-trackers-differ",
+   "category": "startups",
+   "title": "Why three trackers show three different startup funding totals",
+   "scene": "idea",
+   "labels": [
+    "$104M",
+    "$91.5M",
+    "$190M"
+   ],
+   "simple": "For the last week of November, trackers reported different totals: about $104 million (20-26 Nov, Entrepreneur India), $91.5 million disclosed (23-28 Nov, StartupFeed) and $190 million (23-28 Nov, Entrackr as reported in a summary). They count different dates and different deals.",
+   "remember": "It is like three friends counting the same party guests, but each starts at a different door.",
+   "why": "If you quote funding numbers in a case study or interview, always name the source and dates.",
+   "details": [
+    "StartupFeed notes trackers use different dates and decide differently which deals to count.",
+    "Soket AI's $27 million seed was reported around 1 December, so it falls in the next count."
+   ],
+   "sources": [
+    {
+     "name": "Entrepreneur India",
+     "url": "https://india.entrepreneur.com/?p=102057"
+    },
+    {
+     "name": "StartupFeed",
+     "url": "https://startupfeed.in/?p=14788"
+    }
+   ]
+  },
+  {
+   "id": "encube-ethicals-ipo",
+   "category": "startups",
+   "title": "Encube Ethicals opens a ₹2,830 crore IPO that is all share-selling",
+   "scene": "ipo",
+   "labels": [
+    "Encube",
+    "₹2,830.79 cr",
+    "OFS only"
+   ],
+   "simple": "Pharma company Encube Ethicals opened its IPO on 3 December. The ₹2,830.79 crore issue is only an OFS (offer for sale), where existing shareholders sell shares, so the company itself does not receive the money. One tracker showed about 0.77 times subscription on the afternoon of day one.",
+   "remember": "An OFS is like a house owner selling part of the house to new people; the house itself gets no new money.",
+   "why": "IPOs give early investors a way out and let ordinary people own a slice of a company.",
+   "details": [
+    "One source gave bidding dates of 3-7 December and listing on 10 December; check the official dates before relying on them.",
+    "Grey market premium numbers differ widely between trackers."
+   ],
+   "sources": [
+    {
+     "name": "Trade Brains",
+     "url": "https://tradebrains.in/indian-markets/encube-ethicals-ipo-opens-for-subscription-tomorrow-check-gmp-price-band-and-other-key-details-12855991"
+    },
+    {
+     "name": "IPO Market",
+     "url": "https://www.ipomarket.in/"
+    }
+   ]
+  },
+  {
+   "id": "ipo-queue-december",
+   "category": "markets",
+   "title": "Busy IPO queue: Monomark, Swara Baby, TMC Transformers and Travelstack",
+   "scene": "ipo",
+   "labels": [
+    "4 IPOs",
+    "Mixed GMP",
+    "Dec 4-8"
+   ],
+   "simple": "Several IPOs are open or opening. Monomark Engineering (₹175.50 crore) runs 2-4 December. Swara Baby Products closes 4 December with a GMP of only about ₹1. TMC Transformers (₹550 crore fresh issue) and Travelstack Tech open on 4 December and close on 8 December. Matangi Rubber closed on 3 December after strong demand.",
+   "remember": "A GMP is like a rumour about a movie's first-day collection: interesting, but not official.",
+   "why": "The mix of hot and cold GMPs shows investors are choosy, not buying everything.",
+   "details": [
+    "Matangi Rubber was reported about 59.65 times subscribed at one point on 3 December.",
+    "GMP is unofficial and can be wrong."
+   ],
+   "sources": [
+    {
+     "name": "IPO Market",
+     "url": "https://www.ipomarket.in/"
+    },
+    {
+     "name": "IndiaInfoline",
+     "url": "https://www.indiainfoline.com/news/ipo/matangi-rubber-ipo-gmp-today-grey-market-premium-rises-to-39-issue-subscribed-59-65-times"
+    },
+    {
+     "name": "Investorgain",
+     "url": "https://www.investorgain.com/ipo/monomark-engineering-ipo/2232/"
+    }
+   ]
+  },
+  {
+   "id": "spinny-layoffs-ai",
+   "category": "startups",
+   "title": "Spinny cuts about 50 tech jobs as AI writes more of its code",
+   "scene": "money-out",
+   "labels": [
+    "Spinny",
+    "−50 jobs",
+    "AI automation"
+   ],
+   "simple": "Used-car platform Spinny laid off about 50 people in product and tech, shrinking that team from 225 to 175, Inc42 reported. People close to the company said AI agents now write most of its code. Spinny said affected staff get severance and extended health cover.",
+   "remember": "It is like a bakery buying a dough machine: fewer hands needed, but someone still has to run the shop.",
+   "why": "For tech careers, learning to work with AI tools may matter as much as coding itself.",
+   "details": [
+    "Spinny had already cut headcount to about 300 earlier this year after merging Truebil and Spinny Max.",
+    "The reason is attributed to sources close to the company, not an official statement."
+   ],
+   "sources": [
+    {
+     "name": "Inc42",
+     "url": "https://inc42.com/buzz/spinny-lays-off-50-employees-amid-automation-push/"
+    }
+   ]
+  },
+  {
+   "id": "equity-payday",
+   "category": "founders",
+   "title": "Startup employees cashed out $212 million of ESOPs in 2026",
+   "scene": "money-in",
+   "labels": [
+    "1,825+ people",
+    "$212M",
+    "ESOPs"
+   ],
+   "simple": "Inc42 reports that more than 1,825 startup employees have unlocked about $212 million by selling shares in 2026. ESOPs (employee stock options) let staff buy company shares at a fixed price, and can become real money when they sell.",
+   "remember": "ESOPs are like a coupon that only becomes cash when the shop gets popular.",
+   "why": "It shows why many young people take startup jobs for equity, but also how uncertain that money is.",
+   "details": [
+    "Inc42 also flagged on 3 December that layoffs at some startups keep staff anxious."
+   ],
+   "sources": [
+    {
+     "name": "Inc42",
+     "url": "https://inc42.com/buzz/equity-payday-1825-startup-employees-unlocked-212-mn-in-2026"
+    }
+   ]
+  },
+  {
+   "id": "vaseline-flip-the-ick",
+   "category": "brands",
+   "title": "Vaseline and Flipkart Beauty launch the 'Flip the Ick' campaign",
+   "scene": "campaign",
+   "labels": [
+    "Vaseline",
+    "Flipkart Beauty",
+    "Flip the Ick"
+   ],
+   "simple": "afaqs lists a new campaign, 'Flip the Ick', by Vaseline India together with Flipkart Beauty. It was listed among the freshest ad launches on 2-3 December. Brand and retailer partnerships like this link an ad to the place where the shopper buys.",
+   "remember": "Like a snack brand and a cinema teaming up: the ad and the checkout counter sit next to each other.",
+   "why": "Brand-retailer campaigns show how marketing is shifting toward the shop-window moment.",
+   "details": [
+    "We only know the campaign name and partners from the afaqs listing; read the full article for creative details."
+   ],
+   "sources": [
+    {
+     "name": "afaqs",
+     "url": "https://www.afaqs.com/news/advertising"
+    }
+   ]
+  },
+  {
+   "id": "colgate-ranveer",
+   "category": "brands",
+   "title": "Colgate MaxFresh signs Ranveer Singh for a new ad",
+   "scene": "campaign",
+   "labels": [
+    "Colgate",
+    "Ranveer Singh",
+    "MaxFresh"
+   ],
+   "simple": "afaqs lists a Colgate MaxFresh spot with actor Ranveer Singh among its latest campaigns. A brand ambassador is a famous face a brand hires to build attention and trust.",
+   "remember": "A celebrity face is like a loud friend who introduces you to a new shop.",
+   "why": "For FMCG brands, a star can help a product stand out in a crowded shelf.",
+   "details": [
+    "The same listing shows other new ads, including a Shalimar Paints wedding-themed campaign and airpay's 'Do Meher' campaign."
+   ],
+   "sources": [
+    {
+     "name": "afaqs",
+     "url": "https://www.afaqs.com/news/advertising"
+    }
+   ]
+  },
+  {
+   "id": "qcom-fees",
+   "category": "brands",
+   "title": "Quick commerce apps are charging more fees as speed becomes a habit",
+   "scene": "delivery-race",
+   "labels": [
+    "Blinkit",
+    "Zepto",
+    "Instamart"
+   ],
+   "simple": "Storyboard18 reports that Blinkit, Zepto and Instamart are raising consumer fees as ultra-fast delivery goes mainstream. Earlier these apps used heavy discounts to win users; now they charge platform, handling and delivery fees to move toward profit.",
+   "remember": "First the pizza is free to get you in; later the delivery boy has a fee.",
+   "why": "Customers may see higher bills, while brands keep shifting ad money toward these apps.",
+   "details": [
+    "Zepto introduced a platform fee in 2024, charging ₹2 per order.",
+    "The Storyboard18 article's date is not clear in the search result, so treat it as recent background."
+   ],
+   "sources": [
+    {
+     "name": "Storyboard18",
+     "url": "https://www.storyboard18.com/brand-marketing/blinkit-zepto-instamart-raise-fees-as-quick-commerce-goes-mainstream-ws-l-99758.htm"
+    }
+   ]
+  },
+  {
+   "id": "d2c-offline-stores",
+   "category": "brands",
+   "title": "D2C brands are opening physical stores as online ads get costlier",
+   "scene": "shop",
+   "labels": [
+    "D2C",
+    "Offline stores",
+    "Costlier ads"
+   ],
+   "simple": "Storyboard18 reports that online-first D2C (direct-to-consumer) brands are putting crores into physical stores because customer acquisition costs online have risen, in some cases by up to 35%. Stores can also build trust and repeat buyers.",
+   "remember": "A brand that began on Instagram now wants a shop you can walk into, like a street vendor opening a showroom.",
+   "why": "For retail jobs and mall space, this means online brands are becoming offline brands too.",
+   "details": [
+    "The article is about a few days old in the search result; exact brand-by-brand numbers are in the full article."
+   ],
+   "sources": [
+    {
+     "name": "Storyboard18",
+     "url": "https://www.storyboard18.com/amp/brand-marketing/why-india-digital-brands-are-betting-big-on-physical-stores-ws-l-115731.htm"
+    }
+   ]
+  },
+  {
+   "id": "navi-mumbai-flights",
+   "category": "brands",
+   "title": "IndiGo and Air India group start shifting flights to Navi Mumbai airport",
+   "scene": "launch",
+   "labels": [
+    "Navi Mumbai",
+    "IndiGo",
+    "Air India Express"
+   ],
+   "simple": "IndiGo and the Air India Group plan to move some flights to the new Navi Mumbai airport. Air India Express begins with four daily domestic flights in December 2026, and IndiGo plans to shift 12 daily international departures between February and July 2027.",
+   "remember": "Like a big city opening a second railway station so the first one is not crowded.",
+   "why": "A second airport can ease crowding in Mumbai and give airlines room to grow.",
+   "details": [
+    "IndiGo is also adding a daily Delhi-Kuala Lumpur flight from 20 December.",
+    "The exact start dates should be checked on the airlines' own notices."
+   ],
+   "sources": [
+    {
+     "name": "Swarajya",
+     "url": "https://swarajyamag.com/news-brief/indigo-and-air-india-group-to-shift-12-international-flights-to-navi-mumbai-airport-from-december-2026"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/industry/aviation/indigo-expands-southeast-asia-flights-from-delhi-ahead-of-year-end-holidays-126112000098_1.html"
+    }
+   ]
+  },
+  {
+   "id": "jio-ai-10-lakh-crore",
+   "category": "tech",
+   "title": "Reliance and Jio promise ₹10 lakh crore for AI over seven years",
+   "scene": "phone",
+   "labels": [
+    "Jio",
+    "₹10 lakh cr",
+    "7 years"
+   ],
+   "simple": "Mukesh Ambani said at the India AI Impact Summit 2026 that Reliance and Jio will invest ₹10 lakh crore over seven years in AI. Telecom companies are also bundling AI tools into mobile plans to attract users. This is background from earlier this year.",
+   "remember": "A telecom company now wants to be the road that AI travels on in India.",
+   "why": "Telcos with huge user bases can make AI tools mainstream and create jobs in data centres and software.",
+   "details": [
+    "Reports say Jio offers a Google collaboration while Airtel works with Adobe on bundled AI tools."
+   ],
+   "sources": [
+    {
+     "name": "DD News",
+     "url": "https://ddnews.gov.in/en/reliance-and-jio-to-invest-rs-10-lakh-crore-over-seven-years-for-indias-ai-transformation-mukesh-ambani/"
+    },
+    {
+     "name": "inkl",
+     "url": "https://www.inkl.com/news/how-telecom-giants-are-turning-indias-mobile-networks-into-ai-distribution-channels"
+    }
+   ]
+  },
+  {
+   "id": "rocket-new-shutdown",
+   "category": "tech",
+   "title": "Surat AI startup Rocket New will shut its platform on 31 December",
+   "scene": "money-out",
+   "labels": [
+    "Rocket New",
+    "Shutdown",
+    "31 Dec"
+   ],
+   "simple": "Analytics India Magazine's roundup of AI shutdowns says Surat-based Rocket New is set to shut its platform on 31 December. It is a reminder that many AI startups launch fast but not all find paying customers.",
+   "remember": "A shop can open with lots of buzz but still close if too few customers come back.",
+   "why": "Founders and job seekers should check if an AI startup has real revenue, not just hype.",
+   "details": [
+    "The roundup also mentions Zeda.io winding down in 2026."
+   ],
+   "sources": [
+    {
+     "name": "Analytics India Magazine",
+     "url": "https://analyticsindiamag.com/ai-features/the-ai-graveyard-startups-that-shut-down-and-big-tech-products-that-fell-short-in-2026"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What is the repo rate?",
+   "options": [
+    "The interest rate at which banks borrow from the RBI",
+    "The price of petrol",
+    "A bank's savings rate for customers",
+    "India's GST rate"
+   ],
+   "answer": 0,
+   "explain": "Repo rate is the rate at which banks borrow from the RBI; it was 5.50% before today's decision."
+  },
+  {
+   "q": "Gross GST collection in November 2026 was about how much?",
+   "options": [
+    "₹1.16 lakh crore",
+    "₹2.16 lakh crore",
+    "₹3.16 lakh crore",
+    "₹16 lakh crore"
+   ],
+   "answer": 1,
+   "explain": "Gross GST was about ₹2.16 lakh crore, up 27.2% year on year."
+  },
+  {
+   "q": "In an OFS, who gets the money from the IPO?",
+   "options": [
+    "The company",
+    "The government",
+    "The selling shareholders",
+    "The stock exchange"
+   ],
+   "answer": 2,
+   "explain": "An offer for sale lets existing shareholders sell, so the company does not receive the money, as with Encube Ethicals."
+  },
+  {
+   "q": "Fevicol's famous 'Egg' ad worked because it showed what idea?",
+   "options": [
+    "A very cheap glue",
+    "An unbreakably strong bond told with humour",
+    "A celebrity using glue",
+    "A glue for kids"
+   ],
+   "answer": 1,
+   "explain": "The egg ad used humour to show how strong the bond is; Fevicol built its brand on funny strength stories."
+  },
+  {
+   "q": "What does GMP mean in an IPO?",
+   "options": [
+    "Gross Market Price",
+    "Grey Market Premium",
+    "Government Margin Plan",
+    "Global Market Pulse"
+   ],
+   "answer": 1,
+   "explain": "GMP is the unofficial premium of shares in the grey market over the issue price; it is only a rough hint."
+  }
+ ]
+}
