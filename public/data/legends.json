@@ -261,5 +261,60 @@
     "url": "https://www.storyboard18.com/advertising/how-fevicol-egg-advertisement-was-a-turning-point-in-the-brands-creative-journey-51815.htm"
    }
   ]
+ },
+ {
+  "id": "lijjat-papad",
+  "name": "Lijjat Papad",
+  "era": "1959 – today",
+  "tagline": "Seven women, ₹80 and a terrace turned into a household name.",
+  "added": "2026-12-05",
+  "acts": [
+   {
+    "title": "The situation",
+    "scene": "bicycle",
+    "labels": [
+     "1959",
+     "Girgaum"
+    ],
+    "text": "In March 1959, seven women from a Girgaum building in Mumbai wanted to earn money from home."
+   },
+   {
+    "title": "The big idea",
+    "scene": "idea",
+    "labels": [
+     "₹80 loan",
+     "Papad"
+    ],
+    "text": "They borrowed ₹80 to buy ingredients and began making papads on their building terrace."
+   },
+   {
+    "title": "What happened",
+    "scene": "market-up",
+    "labels": [
+     "~45,000 women"
+    ],
+    "text": "The group grew into Shri Mahila Griha Udyog Lijjat Papad, registered once members passed 25, and reportedly reached about 45,000 women."
+   },
+   {
+    "title": "The lesson",
+    "scene": "campaign",
+    "labels": [
+     "Shared ownership"
+    ],
+    "text": "Trust, quality and shared ownership turned a home skill into a national brand."
+   }
+  ],
+  "lesson": "A trusted product, made consistently, can scale from a tiny start when the people making it share in the success.",
+  "steal": "Start small with a skill you already have, keep quality high, and build a group that shares the upside.",
+  "sources": [
+   {
+    "name": "Wikipedia: Shri Mahila Griha Udyog Lijjat Papad",
+    "url": "https://en.wikipedia.org/wiki/Shri_Mahila_Griha_Udyog_Lijjat_Papad"
+   },
+   {
+    "name": "Zee Business",
+    "url": "https://zeenews.india.com/companies/lijjat-papad-success-story-how-seven-women-created-an-iconic-brand-loved-by-millions-of-indians-with-just-rs-80-2661675.html"
+   }
+  ]
  }
 ]

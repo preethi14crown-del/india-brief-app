@@ -145,5 +145,18 @@
   "simple": "The extra price people unofficially pay for IPO shares over the issue price before they list. For example, a ₹200 issue with a ₹50 GMP hints at a listing near ₹250.",
   "example": "It is like people paying extra for a movie ticket outside the cinema before the show begins.",
   "whyNow": "Many IPOs are open this week, such as Swara Baby (GMP about ₹1) and Monomark, and trackers show very different GMPs. It is unofficial and not a guarantee."
+ },
+ {
+  "id": "basis-points",
+  "word": "Basis points (bps)",
+  "scene": "bank",
+  "labels": [
+   "1 bps = 0.01%",
+   "50 bps = 0.5%"
+  ],
+  "added": "2026-12-05",
+  "simple": "A basis point is one hundredth of a percentage point; 100 bps equal 1 percentage point.",
+  "example": "If a pizza shop raises its 5.50% interest to 6.00%, that is 50 bps, half a point, not 50%.",
+  "whyNow": "The RBI raised the repo rate by 50 bps, from 5.50% to 6.00%, on 4 December."
  }
 ]

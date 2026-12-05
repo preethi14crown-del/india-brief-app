@@ -1,0 +1,571 @@
+{
+ "date": "2026-12-05",
+ "summary": [
+  "The RBI raised the repo rate by 50 bps to 6% as retail inflation crossed 6%.",
+  "The Sensex and Nifty rebounded; the rupee stayed near 93 per dollar with Brent crude past $95.",
+  "Start-ups raised $202M in a week, and Travelstack and TMC Transformers opened IPOs."
+ ],
+ "marketMood": {
+  "mood": "up",
+  "text": "Sensex closed at 83,796.94 (+0.52%) and Nifty at 25,698.90 (+0.20%) on Friday 4 December, per Kotak Neo."
+ },
+ "featuredLegend": "lijjat-papad",
+ "featuredWord": "basis-points",
+ "stories": [
+  {
+   "id": "rbi-hikes-50",
+   "category": "economy",
+   "title": "RBI hikes the repo rate by a big 50 bps to 6%",
+   "scene": "bank",
+   "labels": [
+    "RBI",
+    "Repo 6.00%",
+    "+50 bps"
+   ],
+   "simple": "On 4 December the RBI raised the repo rate (the interest rate at which banks borrow from the RBI) from 5.50% to 6.00%. A basis point (bps) is one hundredth of a percentage point, so 50 bps is half a percentage point. Most economists had expected only 25 bps, so this was a bigger move than the market guessed.",
+   "remember": "Like a teacher who was expected to add one extra homework page and handed out two.",
+   "why": "Higher repo rates can make home, car and business loans costlier, and the RBI is signalling it will keep fighting inflation.",
+   "details": [
+    "It is the second hike in a row; total increases since October add up to 75 bps, according to the reports.",
+    "Reports say the RBI kept its 'calibrated tightening' stance and raised its FY27 GDP growth forecast to 7.5%.",
+    "Sources differ on whether the vote was unanimous; check the RBI's own press release for the exact vote and the Bank Rate."
+   ],
+   "sources": [
+    {
+     "name": "The Statesman",
+     "url": "https://www.thestatesman.com/business/rbi-monetary-policy-december-2026-repo-rate-raised-by-50-bps-to-6-gdp-forecast-upgraded-1503670520.html"
+    },
+    {
+     "name": "Angel One",
+     "url": "https://www.angelone.in/news/research/rbi-monetary-policy-review-report-december-2026-repo-rate-hiked-by-50-bps-to-6-growth-and-inflation-projections"
+    }
+   ]
+  },
+  {
+   "id": "inflation-over-6",
+   "category": "economy",
+   "title": "Retail inflation crossed 6%, the reason behind the RBI's hike",
+   "scene": "bank",
+   "labels": [
+    "CPI 6.09%",
+    "Food 8.94%",
+    "Oct 2026"
+   ],
+   "simple": "Retail inflation (how fast everyday prices rise) went above 6% in October, the first time in about two years, reports say. The RBI is supposed to keep it within a 2-6% comfort band. Food prices rose even faster, at 8.94% per one report.",
+   "remember": "Your monthly chai-samosa budget quietly grows, and the RBI is the parent who notices first.",
+   "why": "When prices rise faster than salaries, people spend less, and brands feel it in sales and pricing decisions.",
+   "details": [
+    "The RBI policy report cited October inflation of 6.09%, crossing the upper tolerance limit.",
+    "One report put average inflation in July-September at about 4.9%, so the jump is recent.",
+    "Crisil's Dipti Deshpande expects growth to ease in the second half as costs rise and farm output suffers (per Forbes India)."
+   ],
+   "sources": [
+    {
+     "name": "Forbes India",
+     "url": "https://www.forbesindia.com/business/economy/indias-gdp-grows-7-9-percent-in-q2-as-inflation-risks-build-article/3001166"
+    },
+    {
+     "name": "Angel One",
+     "url": "https://www.angelone.in/news/research/rbi-monetary-policy-review-report-december-2026-repo-rate-hiked-by-50-bps-to-6-growth-and-inflation-projections"
+    }
+   ]
+  },
+  {
+   "id": "gdp-79",
+   "category": "economy",
+   "title": "India's economy grew 7.9% in July-September",
+   "scene": "market-up",
+   "labels": [
+    "GDP 7.9%",
+    "Mfg 9.3%",
+    "Farm 2.1%"
+   ],
+   "simple": "GDP (the total value of everything the country makes and sells) grew 7.9% in the second quarter of FY27, beating the RBI's own estimate of 7.2%. Manufacturing did the heavy lifting at 9.3%, while farming grew just 2.1%.",
+   "remember": "The factory kid topped the class while the farm kid barely scraped through.",
+   "why": "Strong growth means more jobs and demand, but weak farm income can hurt rural sales of FMCG and two-wheelers.",
+   "details": [
+    "Nominal GDP (not adjusted for price rises) grew about 12.5%, reported as a series high.",
+    "Growth was a bit lower than the 8.1% of a year earlier.",
+    "Reports say economists had expected growth close to 8%."
+   ],
+   "sources": [
+    {
+     "name": "Forbes India",
+     "url": "https://www.forbesindia.com/business/economy/indias-gdp-grows-7-9-percent-in-q2-as-inflation-risks-build-article/3001166"
+    },
+    {
+     "name": "The Daily Pioneer",
+     "url": "https://dailypioneer.com/business/india-gdp-growth-q2-fy27-rbi-policy-outlook"
+    }
+   ]
+  },
+  {
+   "id": "sensex-rebound",
+   "category": "markets",
+   "title": "Sensex and Nifty bounce back even after the surprise hike",
+   "scene": "market-up",
+   "labels": [
+    "Sensex 83,797",
+    "Nifty 25,699",
+    "+0.52%"
+   ],
+   "simple": "After three days of falling, the Sensex closed 429.57 points higher at 83,796.94 on Friday and the Nifty ended 50.40 points up at 25,698.90. This happened even though the RBI raised rates more than expected. Mid-caps were flat and small-caps rose slightly.",
+   "remember": "The market flinched at the exam paper, then realised it was easier than feared.",
+   "why": "Markets often react to the signal, not just the number: a firm RBI can reassure investors that inflation is being handled.",
+   "details": [
+    "Early trade was weak ahead of the RBI decision.",
+    "The Nifty Midcap 100 fell 0.04% while the Smallcap 100 rose 0.13%.",
+    "These are closing numbers reported by Kotak Neo."
+   ],
+   "sources": [
+    {
+     "name": "Kotak Neo market wrap",
+     "url": "https://wellstrack.com/news/article/166557/market-wrap-4-december-2026-sensex-and-nifty-end-losing-streak-and-end-on-a-high"
+    },
+    {
+     "name": "Kotak Neo",
+     "url": "https://www.kotakneo.com/news/market-news/stock-market-rebounds-as-sensex-nifty-break-losing-streak/"
+    }
+   ]
+  },
+  {
+   "id": "rupee-crude",
+   "category": "global",
+   "title": "Rupee near 93 as Brent crude climbs past $95",
+   "scene": "oil-global",
+   "labels": [
+    "₹92.97/$",
+    "Brent $95+",
+    "Oil bill"
+   ],
+   "simple": "The rupee closed at about 92.97 per US dollar on Thursday (provisional), down 2 paise, as oil prices rose. India buys most of its oil abroad and pays in dollars, so costlier crude means more dollar demand and a weaker rupee.",
+   "remember": "Every time oil gets pricier, India's wallet gets lighter and the dollar gets heavier.",
+   "why": "A weaker rupee makes imports like fuel, gadgets and raw materials costlier, which can push up prices on shelves.",
+   "details": [
+    "Brent crude futures went past $95 a barrel, per Hindusthan Samachar.",
+    "Analyst Amit Pabari said sustained high crude could widen India's import bill.",
+    "Reports also link the rupee's weakness to the RBI letting oil companies buy part of their dollars in the open market."
+   ],
+   "sources": [
+    {
+     "name": "The Daily Pioneer",
+     "url": "https://dailypioneer.com/business/rupee-settles-2-paise-lower-at-9297-against-us-dollar-amid-rising-dollar-demand"
+    },
+    {
+     "name": "Hindusthan Samachar",
+     "url": "https://english.hindusthansamachar.in/Encyc/2026/12/2/Rupee-Slips-Against-Dollar.php"
+    }
+   ]
+  },
+  {
+   "id": "blinkit-profit",
+   "category": "startups",
+   "title": "Blinkit makes money while rivals still bleed",
+   "scene": "delivery-race",
+   "labels": [
+    "Blinkit ₹184 cr",
+    "NOV ₹20,940 cr",
+    "Q2 FY27"
+   ],
+   "simple": "Blinkit reported adjusted EBITDA (operating profit before some costs) of ₹184 crore in July-September, up from ₹102 crore in the previous quarter and a loss a year ago. Its net order value, the total value of orders after discounts, grew 79.3% to ₹20,940 crore.",
+   "remember": "Blinkit is the one kid in the race who has started earning pocket money while others still borrow.",
+   "why": "Profit shows that 10-minute delivery can work, which pressures rivals and may reshape retail jobs and brand sales.",
+   "details": [
+    "Eternal (Blinkit's parent) reported net profit of ₹125 crore, up 92%, on revenue of ₹24,138 crore, which analysts' estimates had put higher.",
+    "Results were announced on 21 October 2026.",
+    "Zepto was reported in July to be planning a pre-IPO round of about ₹1,000 crore at roughly a $4.5 billion valuation, down from $7 billion in October 2025; the company has not confirmed this."
+   ],
+   "sources": [
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/10/eternal-q2-net-profit-rises-92-fy27-revenue-up-78-percent"
+    },
+    {
+     "name": "YourStory: Zepto",
+     "url": "https://yourstory.com/2026/07/zepto-rs-1000-cr-pre-ipo-round-prepublic-listing-delayed"
+    }
+   ]
+  },
+  {
+   "id": "qcom-hfss",
+   "category": "brands",
+   "title": "Survey: Blinkit lists most 'junk-style' food, 58%",
+   "scene": "delivery-race",
+   "labels": [
+    "Blinkit 58%",
+    "Zepto 54%",
+    "HFSS"
+   ],
+   "simple": "A LocalCircles survey published on 3 December found 58% of food listings on Blinkit were HFSS, meaning high in fat, sugar or salt, versus 54% on Zepto. Quick-commerce apps are under growing pressure over what they push to customers.",
+   "remember": "The app's shelves look like a snack aisle with a salad hiding in the corner.",
+   "why": "Brands may need healthier ranges and clearer labels as shoppers and regulators watch what is promoted.",
+   "details": [
+    "The figure comes from a survey, not a government audit.",
+    "Other apps in the survey were not detailed in the source summary.",
+    "Treat it as an indicator of listings, not of what people actually buy."
+   ],
+   "sources": [
+    {
+     "name": "Retail News Asia",
+     "url": "https://retailnews.asia/blinkit-tops-quick-commerce-platforms-with-58-hfss-food-listings"
+    }
+   ]
+  },
+  {
+   "id": "astrobase-75m",
+   "category": "startups",
+   "title": "Astrobase raises $75M to build reusable rockets",
+   "scene": "money-in",
+   "labels": [
+    "Astrobase",
+    "$75M",
+    "Series A"
+   ],
+   "simple": "Bengaluru's Astrobase raised $75 million in a Series A round (an early funding round) led by Peak XV Partners. It wants to build reusable rockets, like SpaceX's, and aims for a first orbital launch in 2029.",
+   "remember": "A rocket that comes back for a refill, like a returnable cola bottle for space.",
+   "why": "Big cheques for space start-ups show investors betting on deep tech, which can mean new engineering jobs in India.",
+   "details": [
+    "Total equity funding is reported at $84 million.",
+    "Participants include an ADIA subsidiary, Stargazer Fund and All In Capital.",
+    "TechCrunch reportedly put the post-money valuation near $500 million; the company has not disclosed it."
+   ],
+   "sources": [
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/11/astrobase-space-technologies-raises-75m-series-a-led-by-peak-xv"
+    },
+    {
+     "name": "Inc42",
+     "url": "https://inc42.com/buzz/coindcx-cofounders-astrobase-raises-75-mn-to-build-reusable-rockets/"
+    }
+   ]
+  },
+  {
+   "id": "funding-week",
+   "category": "startups",
+   "title": "Start-ups raised $202M in 17 deals this week",
+   "scene": "money-in",
+   "labels": [
+    "$202M",
+    "17 deals",
+    "Weekly"
+   ],
+   "simple": "YourStory says Indian start-ups raised $202 million across 17 deals between 28 November and 4 December, up from $171 million the week before. VC funding has stayed quiet since early October.",
+   "remember": "Money is dripping, not pouring.",
+   "why": "Slow funding means start-ups focus on profits and cost control, which affects hiring.",
+   "details": [
+    "Astrobase's $75 million was the biggest cheque of the week.",
+    "Other trackers give different totals, so treat numbers as approximate.",
+    "Travelstack's IPO opened the same week."
+   ],
+   "sources": [
+    {
+     "name": "YourStory weekly roundup",
+     "url": "https://yourstory.com/2026/12/weekly-funding-roundup-nov-28-dec-4-vc-inflows-indian-startups-modest-rise"
+    }
+   ]
+  },
+  {
+   "id": "travelstack-ipo",
+   "category": "startups",
+   "title": "FabHotels parent Travelstack opens its IPO",
+   "scene": "ipo",
+   "labels": [
+    "Travelstack",
+    "₹166-175",
+    "4-8 Dec"
+   ],
+   "simple": "Travelstack Tech, the company behind FabHotels, is selling shares to the public from 4 to 8 December at ₹166-175 each. An IPO (initial public offering) is when a company lists on the stock exchange for the first time. Part is new shares worth ₹200 crore and part is an offer for sale of ₹462.6 crore by existing holders.",
+   "remember": "A hotel chain opening its doors to every investor, not just the early guests.",
+   "why": "More listings give start-up employees and early investors a way to cash out, and give retail investors new choices.",
+   "details": [
+    "Minimum retail bid is 85 shares, about ₹14,875.",
+    "Listing is proposed for 11 December on BSE and NSE.",
+    "One aggregator showed a grey market premium of about ₹3; that is unofficial and not a guarantee."
+   ],
+   "sources": [
+    {
+     "name": "Inc42",
+     "url": "https://inc42.com/buzz/fabhotels-parent-travelstacks-ipo-to-open-on-december-4-price-band-set-at-₹166-175/"
+    },
+    {
+     "name": "Business Today",
+     "url": "https://www.businesstoday.in/markets/ipo-corner/story/travelstack-tech-ipo-opens-on-december-4-check-price-band-issue-size-key-details-570450-2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "tmc-ipo",
+   "category": "markets",
+   "title": "TMC Transformers launches a ₹550 crore IPO",
+   "scene": "ipo",
+   "labels": [
+    "TMC",
+    "₹611-642",
+    "₹550 cr"
+   ],
+   "simple": "TMC Transformers India opened a ₹550 crore IPO on 4 December with a price band of ₹611-642 per share. At the top price, the company would be valued at about ₹5,099 crore after the issue.",
+   "remember": "A transformer company asking investors for a bit of power.",
+   "why": "Power-equipment makers benefit from India's grid and data-centre build-out, which investors are betting on.",
+   "details": [
+    "Minimum bid is 23 shares in most reports (one aggregator differed).",
+    "It closes on 8 December, and listing is expected around 10 December.",
+    "Grey market figures from aggregators vary and are unofficial."
+   ],
+   "sources": [
+    {
+     "name": "Angel One",
+     "url": "https://www.angelone.in/news/ipos/tmc-transformers-sets-price-band-at-611-642-opens-on-december-4-2026"
+    },
+    {
+     "name": "Business Today",
+     "url": "https://www.businesstoday.in/markets/ipo-corner/story/tmc-transformers-india-ipo-opens-on-december-4-check-all-key-details-570448-2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "matangi-218x",
+   "category": "markets",
+   "title": "Matangi Rubber IPO subscribed over 218 times",
+   "scene": "ipo",
+   "labels": [
+    "Matangi",
+    "218x",
+    "List 8 Dec"
+   ],
+   "simple": "Matangi Rubber's IPO closed on 3 December with an overall subscription of about 218 times, meaning investors bid for 218 times the shares on offer. Its upper price was ₹172, and listing is expected on 8 December.",
+   "remember": "A sale where 218 people queue for every single pair of shoes.",
+   "why": "Heavy oversubscription shows strong appetite, though it does not guarantee a gain on listing day.",
+   "details": [
+    "One report put the grey market premium at about ₹30 on 4 December; it is unofficial.",
+    "An earlier intraday reading was 59.65 times, so numbers change as bidding ends.",
+    "Always check NSE/BSE data for final figures."
+   ],
+   "sources": [
+    {
+     "name": "India Infoline",
+     "url": "https://www.indiainfoline.com/news/ipo/matangi-rubber-ipo-allotment-status-check-online-steps-gmp-listing-expectations"
+    }
+   ]
+  },
+  {
+   "id": "sugarfit-sachin",
+   "category": "brands",
+   "title": "Sachin Tendulkar plays the strict 'Meany' for Sugarfit",
+   "scene": "campaign",
+   "labels": [
+    "Sugarfit",
+    "Tendulkar",
+    "#SugarfitMeany"
+   ],
+   "simple": "Health-tech start-up Sugarfit launched a campaign with Sachin Tendulkar urging Indians to take care of metabolic health (how your body turns food into energy). In the film he is a humorous strict disciplinarian. The line is 'be the #SugarfitMeany today'.",
+   "remember": "Your school-teacher cricket idol now checks your lunchbox.",
+   "why": "A trusted face and humour is a classic way for health brands to talk about a serious topic.",
+   "details": [
+    "Tendulkar joined Sugar.fit as brand ambassador and investor in September 2024.",
+    "The film ends with him saying he cannot watch everyone's food, exercise and sleep, and that is where Sugarfit comes in.",
+    "Reported around 24-26 November 2026."
+   ],
+   "sources": [
+    {
+     "name": "Media News4U",
+     "url": "https://www.medianews4u.com/sugarfit-ropes-in-sachin-tendulkar-for-sugarfitmeany-campaign-on-metabolic-health-awareness/"
+    },
+    {
+     "name": "Media Infoline",
+     "url": "https://www.mediainfoline.com/advertising/sachin-tendulkar-calls-out-indias-everyday-health-habits-in-new-sugarfit-campaign-film"
+    }
+   ]
+  },
+  {
+   "id": "tariff-hike-2027",
+   "category": "tech",
+   "title": "Brokerage: Jio, Airtel, Vi may raise tariffs 12-15% in 2027",
+   "scene": "phone",
+   "labels": [
+    "Jio",
+    "Airtel",
+    "+12-15%"
+   ],
+   "simple": "Brokerage Equirus Securities expects Jio, Airtel and Vodafone Idea to raise mobile plan prices by 12-15%, in the second half of FY27 (July-December 2027). None of the three has confirmed any hike.",
+   "remember": "A prediction, not a bill: your recharge is safe for now.",
+   "why": "Higher tariffs lift telecom earnings and the money for 5G, but cost users more.",
+   "details": [
+    "The brokerage links it to better revenue per user and returns on 5G.",
+    "One report expected hikes this year; Equirus believes next year.",
+    "Some voice-only plans were recently introduced after a TRAI request."
+   ],
+   "sources": [
+    {
+     "name": "TelecomTalk",
+     "url": "https://telecomtalk.info/jio-airtel-vi-expected-to-hike-tariffs/1014736/"
+    },
+    {
+     "name": "The Hans India",
+     "url": "https://www.thehansindia.com/tech/jio-airtel-and-vi-to-raise-mobile-tarrif-by-12-15-in-2027-1148443"
+    }
+   ]
+  },
+  {
+   "id": "google-vizag",
+   "category": "tech",
+   "title": "Google's $15B Vizag AI hub keeps expanding",
+   "scene": "phone",
+   "labels": [
+    "Google",
+    "$15B",
+    "Vizag"
+   ],
+   "simple": "Google announced its first India AI hub in Visakhapatnam in October 2025 with a planned $15 billion investment over five years, and broke ground on 28 April 2026. A 3 December report says it is expanding work there on AI hardware, energy and logistics.",
+   "remember": "India's data-centre city is getting a giant brain.",
+   "why": "Such hubs can create construction, engineering and cloud jobs, and need lots of power and water.",
+   "details": [
+    "Google describes it as India's first gigawatt-scale AI hub with three campuses.",
+    "Adani and Airtel are partners.",
+    "I could not confirm a December milestone beyond the report of expansion."
+   ],
+   "sources": [
+    {
+     "name": "Open Source For You",
+     "url": "https://www.opensourceforu.com/2026/12/ai-infrastructure-expands-in-india/"
+    },
+    {
+     "name": "Google India blog",
+     "url": "https://blog.google/intl/en-in/company-news/our-first-ai-hub-in-india-powered-by-a-15-billion-investment/"
+    }
+   ]
+  },
+  {
+   "id": "dc-water-energy",
+   "category": "policy",
+   "title": "Think-tank: AI data centres need water and power plans",
+   "scene": "regulator",
+   "labels": [
+    "TERI",
+    "Data centres",
+    "Water+power"
+   ],
+   "simple": "A TERI and Grundfos white paper released on 3 December says India's fast-growing AI data centres need joint planning for water and energy. Data centres use electricity for computing and water for cooling.",
+   "remember": "A giant computer that sweats and needs a cold drink.",
+   "why": "Policy choices on power and water will decide where new data centres and jobs can be built.",
+   "details": [
+    "The paper is a recommendation, not a law.",
+    "Many cities already face summer water and power stress.",
+    "Details beyond the headline were not available to me."
+   ],
+   "sources": [
+    {
+     "name": "ThePrint (ANI release)",
+     "url": "https://theprint.in/ani-press-releases/indias-ai-driven-data-centre-growth-requires-integrated-water-and-energy-planning-finds-teri-grundfos-white-paper/3116837/"
+    }
+   ]
+  },
+  {
+   "id": "indigo-kl",
+   "category": "global",
+   "title": "IndiGo adds Delhi-Kuala Lumpur and more Singapore flights",
+   "scene": "launch",
+   "labels": [
+    "IndiGo",
+    "Delhi-KL",
+    "20 Dec"
+   ],
+   "simple": "IndiGo will start daily non-stop Delhi-Kuala Lumpur flights from 20 December and add another daily Delhi-Singapore frequency the same day. A Delhi-Bangkok increase follows from 28 December.",
+   "remember": "More boarding passes for the year-end holiday rush.",
+   "why": "Airlines add routes when travel demand is high; fares and fuel costs shape whether they stay profitable.",
+   "details": [
+    "The announcement was reported in November.",
+    "Jet fuel costs have risen this year, reports say.",
+    "Check IndiGo's site for the final schedule."
+   ],
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/amp/industry/aviation/indigo-expands-southeast-asia-flights-from-delhi-ahead-of-year-end-holidays-126112000098_1.html"
+    }
+   ]
+  },
+  {
+   "id": "cyber-44-days",
+   "category": "tech",
+   "title": "Hackers now exploit new software bugs in 44 days",
+   "scene": "phone",
+   "labels": [
+    "44 days",
+    "was 745",
+    "DSCI+BCG"
+   ],
+   "simple": "A DSCI and BCG study, covered on 4 December, says attackers now need about 44 days on average to exploit a new software vulnerability (a weak spot in software), down from 745 days five years ago. Indian AI labs are working on home-grown cyber defence tools.",
+   "remember": "The burglars now find the open window in a month, not two years.",
+   "why": "Companies need faster patching and cyber skills, which means demand for security careers.",
+   "details": [
+    "The figure comes from a 2026 study cited by Outlook Business.",
+    "DSCI is the Data Security Council of India.",
+    "Source describes it as an average."
+   ],
+   "sources": [
+    {
+     "name": "Outlook Business",
+     "url": "https://www.outlookbusiness.com/deeptech/facing-ai-powered-attackers-indias-ai-labs-race-to-build-a-sovereign-cyber-shield"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "By how much did the RBI raise the repo rate on 4 December?",
+   "options": [
+    "25 bps",
+    "50 bps",
+    "75 bps",
+    "100 bps"
+   ],
+   "answer": 1,
+   "explain": "It raised it 50 bps (0.5 points) from 5.50% to 6.00%."
+  },
+  {
+   "q": "What was India's GDP growth in July-September (Q2 FY27)?",
+   "options": [
+    "6.2%",
+    "7.2%",
+    "7.9%",
+    "8.5%"
+   ],
+   "answer": 2,
+   "explain": "GDP grew 7.9%, beating the RBI's 7.2% estimate."
+  },
+  {
+   "q": "What does 'HFSS' mean in the Blinkit food survey?",
+   "options": [
+    "High in fat, sugar or salt",
+    "Highly fresh seasonal snacks",
+    "Hot food, small size",
+    "Home-made fast snack"
+   ],
+   "answer": 0,
+   "explain": "HFSS means high in fat, sugar or salt."
+  },
+  {
+   "q": "How much did Lijjat's seven founders borrow to start in 1959?",
+   "options": [
+    "₹80",
+    "₹800",
+    "₹8,000",
+    "₹80,000"
+   ],
+   "answer": 0,
+   "explain": "They borrowed ₹80 to buy ingredients and began on a terrace."
+  },
+  {
+   "q": "What does a basis point equal?",
+   "options": [
+    "1%",
+    "0.1%",
+    "0.01%",
+    "0.001%"
+   ],
+   "answer": 2,
+   "explain": "One basis point is one hundredth of a percentage point."
+  }
+ ]
+}
