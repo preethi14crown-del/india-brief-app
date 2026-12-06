@@ -1,320 +1,373 @@
 [
- {
-  "id": "amul-girl",
-  "name": "The Amul girl",
-  "era": "1966 – today",
-  "tagline": "How a cartoon girl made butter famous by joking about the news.",
-  "added": "2026-12-01",
-  "acts": [
-   {
-    "title": "The situation",
-    "scene": "shop",
-    "labels": [
-     "1966",
-     "Amul butter"
+  {
+    "id": "amul-girl",
+    "name": "The Amul girl",
+    "era": "1966 – today",
+    "tagline": "How a cartoon girl made butter famous by joking about the news.",
+    "added": "2026-12-01",
+    "acts": [
+      {
+        "title": "The situation",
+        "scene": "shop",
+        "labels": [
+          "1966",
+          "Amul butter"
+        ],
+        "text": "In 1966, Amul butter was competing with a rival butter brand that already had a cute mascot girl. Amul needed a way to get noticed and loved."
+      },
+      {
+        "title": "The big idea",
+        "scene": "idea",
+        "labels": [
+          "Topical ads"
+        ],
+        "text": "The ad agency led by Sylvester daCunha created a chubby little girl in a polka-dot frock. Instead of only praising butter, she made jokes about whatever India was talking about that week."
+      },
+      {
+        "title": "What happened",
+        "scene": "campaign",
+        "labels": [
+          "Utterly Butterly"
+        ],
+        "text": "Cricket wins, film hits, politics: each Amul hoarding became a funny little news headline. People started waiting to see 'what will Amul say this time?'. The campaign has run for almost 60 years."
+      },
+      {
+        "title": "The lesson",
+        "scene": "tv",
+        "labels": [
+          "Join the conversation"
+        ],
+        "text": "Talk about what people already care about, and your brand joins the conversation for free. This is called topical marketing."
+      }
     ],
-    "text": "In 1966, Amul butter was competing with a rival butter brand that already had a cute mascot girl. Amul needed a way to get noticed and loved."
-   },
-   {
-    "title": "The big idea",
-    "scene": "idea",
-    "labels": [
-     "Topical ads"
+    "lesson": "Topical marketing: link your brand to the news people are already talking about, with humour and speed.",
+    "steal": "For your next club or project post, connect it to this week's biggest news story. Zomato and Swiggy do this on social media every day.",
+    "sources": [
+      {
+        "name": "Wikipedia: Amul girl",
+        "url": "https://en.wikipedia.org/wiki/Amul_girl"
+      }
+    ]
+  },
+  {
+    "id": "nirma",
+    "name": "Nirma vs Surf",
+    "era": "1969 – 1990s",
+    "tagline": "A chemist on a bicycle took on a giant, and won.",
+    "added": "2026-12-02",
+    "acts": [
+      {
+        "title": "The situation",
+        "scene": "factory",
+        "labels": [
+          "1969",
+          "Gujarat"
+        ],
+        "text": "In 1969, washing powder in India was too costly for most families. Big brands like HUL's Surf were made for richer city homes."
+      },
+      {
+        "title": "The big idea",
+        "scene": "bicycle",
+        "labels": [
+          "₹3 / kg",
+          "Door to door"
+        ],
+        "text": "Karsanbhai Patel, a chemist working for the Gujarat government, made his own simple detergent in his backyard. He rode his bicycle door to door, selling it for about ₹3 a kilo when big brands charged around ₹13."
+      },
+      {
+        "title": "What happened",
+        "scene": "tv",
+        "labels": [
+          "Washing powder Nirma ♪"
+        ],
+        "text": "He named it Nirma after his daughter, Nirupama. Its catchy TV jingle and the girl in the swirling white frock made it a household name. Nirma became one of India's biggest-selling detergents."
+      },
+      {
+        "title": "The lesson",
+        "scene": "handshake",
+        "labels": [
+          "HUL launches Wheel"
+        ],
+        "text": "The giant HUL was so worried that it launched a cheaper brand, Wheel, to fight back. A man on a bicycle had changed the whole market."
+      }
     ],
-    "text": "The ad agency led by Sylvester daCunha created a chubby little girl in a polka-dot frock. Instead of only praising butter, she made jokes about whatever India was talking about that week."
-   },
-   {
-    "title": "What happened",
-    "scene": "campaign",
-    "labels": [
-     "Utterly Butterly"
+    "lesson": "A good-enough product at a price most people can afford can beat a perfect product made for only a few.",
+    "steal": "Before your next idea, ask: 'Who can't afford the current option, and how can I make something good enough for them?'",
+    "sources": [
+      {
+        "name": "Wikipedia: Nirma",
+        "url": "https://en.wikipedia.org/wiki/Nirma"
+      },
+      {
+        "name": "Wikipedia: Karsanbhai Patel",
+        "url": "https://en.wikipedia.org/wiki/Karsanbhai_Patel"
+      }
+    ]
+  },
+  {
+    "id": "jio-free-data",
+    "name": "Jio's free data",
+    "era": "2016 – 2017",
+    "tagline": "How giving everything away for free changed India's internet.",
+    "added": "2026-11-30",
+    "acts": [
+      {
+        "title": "The situation",
+        "scene": "phone",
+        "labels": [
+          "2016",
+          "Costly data"
+        ],
+        "text": "Before 2016, mobile data in India was expensive. Most people used it carefully, and watching videos on a phone felt like a luxury."
+      },
+      {
+        "title": "The big idea",
+        "scene": "idea",
+        "labels": [
+          "Free calls + data"
+        ],
+        "text": "Reliance Jio launched in September 2016 and gave free calls and free 4G data to everyone for months, under its 'Welcome Offer' and then a 'Happy New Year Offer'."
+      },
+      {
+        "title": "What happened",
+        "scene": "market-up",
+        "labels": [
+          "100 Mn users"
+        ],
+        "text": "Jio reached about 100 million users in roughly six months. Rivals had to cut prices sharply, and some telecom companies merged or shut down. Data prices in India became among the cheapest in the world."
+      },
+      {
+        "title": "The lesson",
+        "scene": "phone",
+        "labels": [
+          "Build the habit"
+        ],
+        "text": "Jio paid to build a habit. Once millions of people were used to unlimited data, they stayed and paid. Cheap data also created the boom in UPI, reels and online shopping."
+      }
     ],
-    "text": "Cricket wins, film hits, politics: each Amul hoarding became a funny little news headline. People started waiting to see 'what will Amul say this time?'. The campaign has run for almost 60 years."
-   },
-   {
-    "title": "The lesson",
-    "scene": "tv",
-    "labels": [
-     "Join the conversation"
+    "lesson": "Sometimes you lose money at first to build a habit and a huge customer base. This works only if you have deep pockets.",
+    "steal": "When you launch something, think about what free first taste would get people hooked, like a free trial or free sample.",
+    "sources": [
+      {
+        "name": "Wikipedia: Jio",
+        "url": "https://en.wikipedia.org/wiki/Jio"
+      }
+    ]
+  },
+  {
+    "id": "parle-g",
+    "name": "Parle-G",
+    "era": "1939 – today",
+    "tagline": "The Rs 5 biscuit that fed a nation.",
+    "added": "2026-12-03",
+    "acts": [
+      {
+        "title": "The situation",
+        "scene": "factory",
+        "labels": [
+          "1939"
+        ],
+        "text": "Parle Products already made sweets, and in 1939 it started making Parle Gluco biscuits. Biscuits then were mostly a treat for the rich, often imported."
+      },
+      {
+        "title": "The big idea",
+        "scene": "idea",
+        "labels": [
+          "Cheap",
+          "Everywhere"
+        ],
+        "text": "Make a simple glucose biscuit that is cheap, filling and available in even tiny shops, in small affordable packs."
+      },
+      {
+        "title": "What happened",
+        "scene": "market-up",
+        "labels": [
+          "Parle-G",
+          "Huge sales"
+        ],
+        "text": "The brand was renamed Parle-G and became a household name. Company claims say it is among the world's best-selling biscuits."
+      },
+      {
+        "title": "The lesson",
+        "scene": "campaign",
+        "labels": [
+          "Simple wins"
+        ],
+        "text": "A simple product, a low price and wide distribution can beat fancy rivals and last for decades."
+      }
     ],
-    "text": "Talk about what people already care about, and your brand joins the conversation for free. This is called topical marketing."
-   }
-  ],
-  "lesson": "Topical marketing: link your brand to the news people are already talking about, with humour and speed.",
-  "steal": "For your next club or project post, connect it to this week's biggest news story. Zomato and Swiggy do this on social media every day.",
-  "sources": [
-   {
-    "name": "Wikipedia: Amul girl",
-    "url": "https://en.wikipedia.org/wiki/Amul_girl"
-   }
-  ]
- },
- {
-  "id": "nirma",
-  "name": "Nirma vs Surf",
-  "era": "1969 – 1990s",
-  "tagline": "A chemist on a bicycle took on a giant, and won.",
-  "added": "2026-12-02",
-  "acts": [
-   {
-    "title": "The situation",
-    "scene": "factory",
-    "labels": [
-     "1969",
-     "Gujarat"
+    "lesson": "Affordable pricing plus distribution into every small shop can build a mass brand.",
+    "steal": "Pick one simple product, price it so anyone can try it, and make it easy to find.",
+    "sources": [
+      {
+        "name": "Wikipedia: Parle-G",
+        "url": "https://en.wikipedia.org/wiki/Parle-G"
+      }
+    ]
+  },
+  {
+    "id": "fevicol",
+    "name": "Fevicol",
+    "era": "1959 – today",
+    "tagline": "The glue that made a funny, unbreakable-bond ad famous.",
+    "added": "2026-12-04",
+    "acts": [
+      {
+        "title": "The situation",
+        "scene": "factory",
+        "labels": [
+          "1959",
+          "Carpenters"
+        ],
+        "text": "Balvant Parekh started Pidilite and launched Fevicol in 1959. Many carpenters then used unbranded glues, so a branded white adhesive was a new idea."
+      },
+      {
+        "title": "The big idea",
+        "scene": "idea",
+        "labels": [
+          "Humour",
+          "Strong bond"
+        ],
+        "text": "Working with Ogilvy India and Piyush Pandey, the brand moved from plain product ads to funny stories about how strong the bond is, set in everyday Indian life."
+      },
+      {
+        "title": "What happened",
+        "scene": "tv",
+        "labels": [
+          "Egg ad",
+          "Moochwali"
+        ],
+        "text": "Ads like the 'Egg' film, 'Vagabond', 'Dum Laga Ke Haisha', 'Moochwali', 'Bus' and 'Train' became part of Indian pop culture, and the name Fevicol became close to a word for white glue."
+      },
+      {
+        "title": "The lesson",
+        "scene": "campaign",
+        "labels": [
+          "One idea",
+          "Many stories"
+        ],
+        "text": "Fevicol kept one simple promise, a bond that will not break, and told it in many funny ways."
+      }
     ],
-    "text": "In 1969, washing powder in India was too costly for most families. Big brands like HUL's Surf were made for richer city homes."
-   },
-   {
-    "title": "The big idea",
-    "scene": "bicycle",
-    "labels": [
-     "₹3 / kg",
-     "Door to door"
+    "lesson": "A boring product can become famous when one clear promise is told through fresh, funny stories again and again.",
+    "steal": "Pick one promise for your own idea or project and make three different small stories that prove it.",
+    "sources": [
+      {
+        "name": "Social Samosa: Fevicol advertising journey",
+        "url": "https://www.socialsamosa.com/2021/04/brand-saga-fevicol-advertising-journey"
+      },
+      {
+        "name": "Storyboard18: the Egg ad",
+        "url": "https://www.storyboard18.com/advertising/how-fevicol-egg-advertisement-was-a-turning-point-in-the-brands-creative-journey-51815.htm"
+      }
+    ]
+  },
+  {
+    "id": "lijjat-papad",
+    "name": "Lijjat Papad",
+    "era": "1959 – today",
+    "tagline": "Seven women, ₹80 and a terrace turned into a household name.",
+    "added": "2026-12-05",
+    "acts": [
+      {
+        "title": "The situation",
+        "scene": "bicycle",
+        "labels": [
+          "1959",
+          "Girgaum"
+        ],
+        "text": "In March 1959, seven women from a Girgaum building in Mumbai wanted to earn money from home."
+      },
+      {
+        "title": "The big idea",
+        "scene": "idea",
+        "labels": [
+          "₹80 loan",
+          "Papad"
+        ],
+        "text": "They borrowed ₹80 to buy ingredients and began making papads on their building terrace."
+      },
+      {
+        "title": "What happened",
+        "scene": "market-up",
+        "labels": [
+          "~45,000 women"
+        ],
+        "text": "The group grew into Shri Mahila Griha Udyog Lijjat Papad, registered once members passed 25, and reportedly reached about 45,000 women."
+      },
+      {
+        "title": "The lesson",
+        "scene": "campaign",
+        "labels": [
+          "Shared ownership"
+        ],
+        "text": "Trust, quality and shared ownership turned a home skill into a national brand."
+      }
     ],
-    "text": "Karsanbhai Patel, a chemist working for the Gujarat government, made his own simple detergent in his backyard. He rode his bicycle door to door, selling it for about ₹3 a kilo when big brands charged around ₹13."
-   },
-   {
-    "title": "What happened",
-    "scene": "tv",
-    "labels": [
-     "Washing powder Nirma ♪"
+    "lesson": "A trusted product, made consistently, can scale from a tiny start when the people making it share in the success.",
+    "steal": "Start small with a skill you already have, keep quality high, and build a group that shares the upside.",
+    "sources": [
+      {
+        "name": "Wikipedia: Shri Mahila Griha Udyog Lijjat Papad",
+        "url": "https://en.wikipedia.org/wiki/Shri_Mahila_Griha_Udyog_Lijjat_Papad"
+      },
+      {
+        "name": "Zee Business",
+        "url": "https://zeenews.india.com/companies/lijjat-papad-success-story-how-seven-women-created-an-iconic-brand-loved-by-millions-of-indians-with-just-rs-80-2661675.html"
+      }
+    ]
+  },
+  {
+    "id": "maggi-comeback",
+    "name": "Maggi's comeback",
+    "era": "1983 – today",
+    "tagline": "The noodles that were banned, then won everyone back.",
+    "added": "2026-12-06",
+    "acts": [
+      {
+        "title": "The situation",
+        "scene": "factory",
+        "labels": [
+          "1983",
+          "2-minute noodles"
+        ],
+        "text": "Nestlé launched Maggi 2-minute noodles in India in 1983, and it became a snack that nearly every household knew."
+      },
+      {
+        "title": "The big idea",
+        "scene": "regulator",
+        "labels": [
+          "June 2015",
+          "FSSAI ban"
+        ],
+        "text": "In June 2015 India's food regulator FSSAI banned Maggi after tests reported lead above limits, and Nestlé pulled the product."
+      },
+      {
+        "title": "What happened",
+        "scene": "shop",
+        "labels": [
+          "Nov 2015",
+          "Relaunch"
+        ],
+        "text": "After a court overturned the ban, Maggi relaunched in November 2015 and sold quickly through online flash sales."
+      },
+      {
+        "title": "The lesson",
+        "scene": "campaign",
+        "labels": [
+          "Trust",
+          "Comeback"
+        ],
+        "text": "Nestlé kept communicating and went back to the market, and the brand won shoppers back over time."
+      }
     ],
-    "text": "He named it Nirma after his daughter, Nirupama. Its catchy TV jingle and the girl in the swirling white frock made it a household name. Nirma became one of India's biggest-selling detergents."
-   },
-   {
-    "title": "The lesson",
-    "scene": "handshake",
-    "labels": [
-     "HUL launches Wheel"
-    ],
-    "text": "The giant HUL was so worried that it launched a cheaper brand, Wheel, to fight back. A man on a bicycle had changed the whole market."
-   }
-  ],
-  "lesson": "A good-enough product at a price most people can afford can beat a perfect product made for only a few.",
-  "steal": "Before your next idea, ask: 'Who can't afford the current option, and how can I make something good enough for them?'",
-  "sources": [
-   {
-    "name": "Wikipedia: Nirma",
-    "url": "https://en.wikipedia.org/wiki/Nirma"
-   },
-   {
-    "name": "Wikipedia: Karsanbhai Patel",
-    "url": "https://en.wikipedia.org/wiki/Karsanbhai_Patel"
-   }
-  ]
- },
- {
-  "id": "jio-free-data",
-  "name": "Jio's free data",
-  "era": "2016 – 2017",
-  "tagline": "How giving everything away for free changed India's internet.",
-  "added": "2026-11-30",
-  "acts": [
-   {
-    "title": "The situation",
-    "scene": "phone",
-    "labels": [
-     "2016",
-     "Costly data"
-    ],
-    "text": "Before 2016, mobile data in India was expensive. Most people used it carefully, and watching videos on a phone felt like a luxury."
-   },
-   {
-    "title": "The big idea",
-    "scene": "idea",
-    "labels": [
-     "Free calls + data"
-    ],
-    "text": "Reliance Jio launched in September 2016 and gave free calls and free 4G data to everyone for months, under its 'Welcome Offer' and then a 'Happy New Year Offer'."
-   },
-   {
-    "title": "What happened",
-    "scene": "market-up",
-    "labels": [
-     "100 Mn users"
-    ],
-    "text": "Jio reached about 100 million users in roughly six months. Rivals had to cut prices sharply, and some telecom companies merged or shut down. Data prices in India became among the cheapest in the world."
-   },
-   {
-    "title": "The lesson",
-    "scene": "phone",
-    "labels": [
-     "Build the habit"
-    ],
-    "text": "Jio paid to build a habit. Once millions of people were used to unlimited data, they stayed and paid. Cheap data also created the boom in UPI, reels and online shopping."
-   }
-  ],
-  "lesson": "Sometimes you lose money at first to build a habit and a huge customer base. This works only if you have deep pockets.",
-  "steal": "When you launch something, think about what free first taste would get people hooked, like a free trial or free sample.",
-  "sources": [
-   {
-    "name": "Wikipedia: Jio",
-    "url": "https://en.wikipedia.org/wiki/Jio"
-   }
-  ]
- },
- {
-  "id": "parle-g",
-  "name": "Parle-G",
-  "era": "1939 – today",
-  "tagline": "The Rs 5 biscuit that fed a nation.",
-  "added": "2026-12-03",
-  "acts": [
-   {
-    "title": "The situation",
-    "scene": "factory",
-    "labels": [
-     "1939"
-    ],
-    "text": "Parle Products already made sweets, and in 1939 it started making Parle Gluco biscuits. Biscuits then were mostly a treat for the rich, often imported."
-   },
-   {
-    "title": "The big idea",
-    "scene": "idea",
-    "labels": [
-     "Cheap",
-     "Everywhere"
-    ],
-    "text": "Make a simple glucose biscuit that is cheap, filling and available in even tiny shops, in small affordable packs."
-   },
-   {
-    "title": "What happened",
-    "scene": "market-up",
-    "labels": [
-     "Parle-G",
-     "Huge sales"
-    ],
-    "text": "The brand was renamed Parle-G and became a household name. Company claims say it is among the world's best-selling biscuits."
-   },
-   {
-    "title": "The lesson",
-    "scene": "campaign",
-    "labels": [
-     "Simple wins"
-    ],
-    "text": "A simple product, a low price and wide distribution can beat fancy rivals and last for decades."
-   }
-  ],
-  "lesson": "Affordable pricing plus distribution into every small shop can build a mass brand.",
-  "steal": "Pick one simple product, price it so anyone can try it, and make it easy to find.",
-  "sources": [
-   {
-    "name": "Wikipedia: Parle-G",
-    "url": "https://en.wikipedia.org/wiki/Parle-G"
-   }
-  ]
- },
- {
-  "id": "fevicol",
-  "name": "Fevicol",
-  "era": "1959 – today",
-  "tagline": "The glue that made a funny, unbreakable-bond ad famous.",
-  "added": "2026-12-04",
-  "acts": [
-   {
-    "title": "The situation",
-    "scene": "factory",
-    "labels": [
-     "1959",
-     "Carpenters"
-    ],
-    "text": "Balvant Parekh started Pidilite and launched Fevicol in 1959. Many carpenters then used unbranded glues, so a branded white adhesive was a new idea."
-   },
-   {
-    "title": "The big idea",
-    "scene": "idea",
-    "labels": [
-     "Humour",
-     "Strong bond"
-    ],
-    "text": "Working with Ogilvy India and Piyush Pandey, the brand moved from plain product ads to funny stories about how strong the bond is, set in everyday Indian life."
-   },
-   {
-    "title": "What happened",
-    "scene": "tv",
-    "labels": [
-     "Egg ad",
-     "Moochwali"
-    ],
-    "text": "Ads like the 'Egg' film, 'Vagabond', 'Dum Laga Ke Haisha', 'Moochwali', 'Bus' and 'Train' became part of Indian pop culture, and the name Fevicol became close to a word for white glue."
-   },
-   {
-    "title": "The lesson",
-    "scene": "campaign",
-    "labels": [
-     "One idea",
-     "Many stories"
-    ],
-    "text": "Fevicol kept one simple promise, a bond that will not break, and told it in many funny ways."
-   }
-  ],
-  "lesson": "A boring product can become famous when one clear promise is told through fresh, funny stories again and again.",
-  "steal": "Pick one promise for your own idea or project and make three different small stories that prove it.",
-  "sources": [
-   {
-    "name": "Social Samosa: Fevicol advertising journey",
-    "url": "https://www.socialsamosa.com/2021/04/brand-saga-fevicol-advertising-journey"
-   },
-   {
-    "name": "Storyboard18: the Egg ad",
-    "url": "https://www.storyboard18.com/advertising/how-fevicol-egg-advertisement-was-a-turning-point-in-the-brands-creative-journey-51815.htm"
-   }
-  ]
- },
- {
-  "id": "lijjat-papad",
-  "name": "Lijjat Papad",
-  "era": "1959 – today",
-  "tagline": "Seven women, ₹80 and a terrace turned into a household name.",
-  "added": "2026-12-05",
-  "acts": [
-   {
-    "title": "The situation",
-    "scene": "bicycle",
-    "labels": [
-     "1959",
-     "Girgaum"
-    ],
-    "text": "In March 1959, seven women from a Girgaum building in Mumbai wanted to earn money from home."
-   },
-   {
-    "title": "The big idea",
-    "scene": "idea",
-    "labels": [
-     "₹80 loan",
-     "Papad"
-    ],
-    "text": "They borrowed ₹80 to buy ingredients and began making papads on their building terrace."
-   },
-   {
-    "title": "What happened",
-    "scene": "market-up",
-    "labels": [
-     "~45,000 women"
-    ],
-    "text": "The group grew into Shri Mahila Griha Udyog Lijjat Papad, registered once members passed 25, and reportedly reached about 45,000 women."
-   },
-   {
-    "title": "The lesson",
-    "scene": "campaign",
-    "labels": [
-     "Shared ownership"
-    ],
-    "text": "Trust, quality and shared ownership turned a home skill into a national brand."
-   }
-  ],
-  "lesson": "A trusted product, made consistently, can scale from a tiny start when the people making it share in the success.",
-  "steal": "Start small with a skill you already have, keep quality high, and build a group that shares the upside.",
-  "sources": [
-   {
-    "name": "Wikipedia: Shri Mahila Griha Udyog Lijjat Papad",
-    "url": "https://en.wikipedia.org/wiki/Shri_Mahila_Griha_Udyog_Lijjat_Papad"
-   },
-   {
-    "name": "Zee Business",
-    "url": "https://zeenews.india.com/companies/lijjat-papad-success-story-how-seven-women-created-an-iconic-brand-loved-by-millions-of-indians-with-just-rs-80-2661675.html"
-   }
-  ]
- }
+    "lesson": "A trusted brand can recover from a crisis by being transparent and patient.",
+    "steal": "If your project hits a setback, respond openly and show proof, not just promises.",
+    "sources": [
+      {
+        "name": "Wikipedia: Maggi",
+        "url": "https://en.wikipedia.org/wiki/Maggi"
+      }
+    ]
+  }
 ]

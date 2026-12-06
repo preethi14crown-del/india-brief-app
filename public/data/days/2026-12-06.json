@@ -1,0 +1,608 @@
+{
+  "date": "2026-12-06",
+  "summary": [
+    "The RBI's hike to 6% is still shaping markets, loans and the rupee near ₹93.",
+    "Start-ups raised about $219M in a week, with Astrobase, Soket AI and a string of deals.",
+    "A busy IPO week, car sales up 10.5% and fresh brand campaigns round it out."
+  ],
+  "marketMood": {
+    "mood": "up",
+    "text": "Sensex closed at 83,796.94 (+0.52%) and Nifty at 25,698.90 (+0.20%) on Friday 4 December (markets closed on the weekend)."
+  },
+  "featuredLegend": "maggi-comeback",
+  "featuredWord": "series-a",
+  "stories": [
+    {
+      "id": "rbi-hike-recap",
+      "category": "economy",
+      "title": "RBI's rate hike to 6%: what changed",
+      "scene": "bank",
+      "labels": [
+        "Repo 6%",
+        "+50 bps"
+      ],
+      "simple": "The RBI raised the repo rate (the interest rate at which banks borrow from the RBI) to 6% in its 2-4 December meeting, led by Governor Sanjay Malhotra. The aim is to cool inflation, which was above the RBI's 6% upper limit in October.",
+      "remember": "It is like a parent turning the AC up when the house gets too hot: costly, but it cools things down.",
+      "why": "Loans such as home, car and business loans can get costlier, which matters for anyone planning to borrow or hire.",
+      "details": [
+        "One report says the committee voted 5-1 for the hike, with one member preferring 25 bps (a smaller step).",
+        "The same report puts October retail inflation at 6.09%.",
+        "Outlets differ on earlier rate history, so check rbi.org.in for the full path."
+      ],
+      "sources": [
+        {
+          "name": "Shoonya",
+          "url": "https://shoonya.com/blog/rbi-repo-rate-hike-2026/"
+        },
+        {
+          "name": "Drishti IAS",
+          "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/rbi-monetary-policy-review-december-2026"
+        }
+      ]
+    },
+    {
+      "id": "sme-impact",
+      "category": "policy",
+      "title": "What the hike means for small businesses (MSMEs)",
+      "scene": "regulator",
+      "labels": [
+        "MSME loans",
+        "Costlier credit"
+      ],
+      "simple": "Small and medium businesses (MSMEs) often borrow on floating rates, so a higher repo rate usually pushes their loan costs up. SMEStreet looked at what the December hike means for them.",
+      "remember": "Imagine your chai stall's rent going up just when sugar also got costlier.",
+      "why": "Small firms are big employers, so costlier credit can slow hiring and expansion plans.",
+      "details": [
+        "Floating-rate loans usually reset after a repo rate change.",
+        "Exact impact depends on each bank's pass-through."
+      ],
+      "sources": [
+        {
+          "name": "SMEStreet",
+          "url": "https://smestreet.in/banking/rbi-mpc-december-2026-repo-rate-hiked-to-6-msme-impact-12866340"
+        }
+      ]
+    },
+    {
+      "id": "sensex-week",
+      "category": "markets",
+      "title": "Sensex: three down days, then a bounce",
+      "scene": "market-up",
+      "labels": [
+        "Sensex 83,797",
+        "+0.52%"
+      ],
+      "simple": "The Sensex fell on 1, 2 and 3 December, then rose on Friday 4 December to close at 83,796.94 (+0.52%). The Nifty 50 closed at 25,698.90 (+0.20%). One report links the rebound to relief after the RBI decision.",
+      "remember": "The market sulked for three days, then perked up once it heard the news, even though it was a hike.",
+      "why": "Daily moves reflect mood as much as numbers, so one day rarely tells the full story.",
+      "details": [
+        "1 Dec: Sensex 84,483.08, hit by higher crude.",
+        "2 Dec: Sensex 83,630.69 (-1.01%).",
+        "3 Dec: Sensex 83,367.37, a third straight loss before the RBI outcome.",
+        "Figures are from market-wrap sites, not checked against the exchanges."
+      ],
+      "sources": [
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/market-news/stock-market-rebounds-as-sensex-nifty-break-losing-streak/"
+        },
+        {
+          "name": "The Hawk",
+          "url": "https://www.thehawk.in/share-market-today/2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "rupee-93",
+      "category": "global",
+      "title": "Rupee slips to about 93 even after the hike",
+      "scene": "oil-global",
+      "labels": [
+        "₹93/$",
+        "Dollar strong"
+      ],
+      "simple": "The rupee slipped about 3 paise to 93.00 per US dollar after the RBI hike, as the dollar hit a 21-month high. One report also says the RBI scaled back a special dollar window for state-run oil companies, which raised dollar demand.",
+      "remember": "A weaker rupee is like a sale in reverse: everything we import gets pricier.",
+      "why": "A weak rupee makes imported goods, fuel and foreign travel costlier, and helps exporters.",
+      "details": [
+        "Report headline: rate hike failed to offset the dollar's strength.",
+        "Figures come from intraday trading, not the final close."
+      ],
+      "sources": [
+        {
+          "name": "HDFC Sky",
+          "url": "https://hdfcsky.com/news/rupee-slips-3-paise-to-93-00-as-rbis-50-bps-hike-fails-to-offset-dollars-21-month-high"
+        },
+        {
+          "name": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/business/rupee-slides-38-paise-to-9280-against-us-dollar-crude-oil-rally-rbi-rate-jitters-fuel-pressure"
+        }
+      ]
+    },
+    {
+      "id": "crude-cheaper",
+      "category": "economy",
+      "title": "Cheaper crude could help India in the second half",
+      "scene": "oil-global",
+      "labels": [
+        "Basket $89.29",
+        "Oct avg $120"
+      ],
+      "simple": "The price of the 'Indian basket' of crude fell to $89.29 a barrel from $90, after averaging $120 in October. A report says this could cut inflation, the current account deficit and pressure on government finances in October-March of FY2027.",
+      "remember": "Cheaper oil is like a lower electricity bill for the whole country.",
+      "why": "Lower oil costs can ease prices of transport, food and goods, helping consumers and brands.",
+      "details": [
+        "Wholesale inflation was reported at 11.4% in September after the energy price spike.",
+        "The current account deficit is the gap between what India earns from and pays to the world.",
+        "This is a media estimate, not an official forecast."
+      ],
+      "sources": [
+        {
+          "name": "Speaks",
+          "url": "https://speaks.co.in/business/crude-oil-became-cheaper-a-boon-for-india-economy-will-accelerate-in-second-half-of-fy-2027-know-what-will-be-the-impact/"
+        }
+      ]
+    },
+    {
+      "id": "funding-week",
+      "category": "startups",
+      "title": "Indian start-ups raise about $219M in a week",
+      "scene": "money-in",
+      "labels": [
+        "$219M",
+        "+49%"
+      ],
+      "simple": "Inc42 reports Indian start-ups raised about $219 million in the week ending 4 December, up 49% from $147 million the week before. YourStory, using a different window, counts $202 million across 17 deals.",
+      "remember": "Same race, two stopwatches: the trackers count slightly differently.",
+      "why": "Funding shows where investors bet, which tells job seekers and founders which sectors are hot.",
+      "details": [
+        "Pre-seed and seed start-ups raised $33.4 million.",
+        "Trackers use different weeks and methods, so totals differ."
+      ],
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week/"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/weekly-funding-roundup-nov-28-dec-4-vc-inflows-indian-startups-modest-rise"
+        }
+      ]
+    },
+    {
+      "id": "astrobase",
+      "category": "startups",
+      "title": "Astrobase raises $75M Series A for rockets",
+      "scene": "money-in",
+      "labels": [
+        "Astrobase",
+        "$75M"
+      ],
+      "simple": "Space start-up Astrobase raised $75 million in a Series A (an early funding round after the seed stage) led by Peak XV Partners, per the Localsamosa roundup.",
+      "remember": "Investors are buying a ticket to the Moon before the rocket is built.",
+      "why": "Big cheques for space tech show deeptech is becoming a real career path.",
+      "details": [
+        "Peak XV Partners is the lead investor.",
+        "FarMart ($35M) and Ripik.ai ($14M Series B) also raised money this week."
+      ],
+      "sources": [
+        {
+          "name": "Localsamosa",
+          "url": "https://www.localsamosa.com/news/startup-roundup-first-week-of-december-2026-12865126"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week/"
+        }
+      ]
+    },
+    {
+      "id": "soket-ai",
+      "category": "tech",
+      "title": "Soket AI raises $27M, mostly government-backed",
+      "scene": "phone",
+      "labels": [
+        "Soket AI",
+        "$27M"
+      ],
+      "simple": "Soket AI raised a $27 million seed round, of which about $21 million is government support through the IndiaAI Mission, per Localsamosa.",
+      "remember": "The government is not just a referee here; it is also buying a jersey for the team.",
+      "why": "Public money for home-grown AI suggests India wants its own models, creating AI jobs.",
+      "details": [
+        "YourStory also reports the $27M figure.",
+        "IndiaAI Mission is a government programme to build AI capacity."
+      ],
+      "sources": [
+        {
+          "name": "Localsamosa",
+          "url": "https://www.localsamosa.com/news/startup-roundup-first-week-of-december-2026-12865126"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/weekly-funding-roundup-nov-28-dec-4-vc-inflows-indian-startups-modest-rise"
+        }
+      ]
+    },
+    {
+      "id": "itc-vahdam",
+      "category": "brands",
+      "title": "ITC in talks to buy tea brand Vahdam",
+      "scene": "handshake",
+      "labels": [
+        "ITC",
+        "Vahdam ~₹1,200 cr"
+      ],
+      "simple": "ITC is reportedly in advanced talks to buy tea and wellness brand Vahdam India at a valuation of about ₹1,200 crore. A definitive agreement is expected within a month. This is a report, not a confirmed deal.",
+      "remember": "A big FMCG company wants to add a premium tea to its pantry.",
+      "why": "Big firms buying D2C brands is a major route for founders to exit and for brands to grow.",
+      "details": [
+        "Valuation figure comes from reports.",
+        "No official confirmation yet."
+      ],
+      "sources": [
+        {
+          "name": "Localsamosa",
+          "url": "https://www.localsamosa.com/news/startup-roundup-first-week-of-december-2026-12865126"
+        }
+      ]
+    },
+    {
+      "id": "pw-deals",
+      "category": "startups",
+      "title": "PhysicsWallah plans two acquisitions",
+      "scene": "handshake",
+      "labels": [
+        "PW",
+        "TeamLease 51%"
+      ],
+      "simple": "PhysicsWallah's board approved buying a 30% stake in Blackboard E-Learning (College Vidya) for ₹60 crore and a 51% controlling stake in TeamLease for ₹74.1 crore.",
+      "remember": "The tuition teacher is now shopping for a jobs and skills campus too.",
+      "why": "Edtech firms are moving from teaching into careers, which touches placements and skilling.",
+      "details": [
+        "Board approval is not completion.",
+        "Figures from the Localsamosa roundup."
+      ],
+      "sources": [
+        {
+          "name": "Localsamosa",
+          "url": "https://www.localsamosa.com/news/startup-roundup-first-week-of-december-2026-12865126"
+        }
+      ]
+    },
+    {
+      "id": "eternal-adonmo",
+      "category": "startups",
+      "title": "Eternal swaps adtech stake for Mygate shares",
+      "scene": "handshake",
+      "labels": [
+        "Eternal",
+        "Adonmo→Mygate"
+      ],
+      "simple": "Eternal swapped its stake in adtech start-up Adonmo for shares in Mygate, completed on 3 December. It also opened its enterprise AI platform Ether to outside organisations.",
+      "remember": "A stake swap is trading Pokémon cards instead of paying cash.",
+      "why": "Share swaps let companies reshape portfolios without spending cash.",
+      "details": [
+        "Mygate is a society-management app.",
+        "Deal terms were not in the roundup."
+      ],
+      "sources": [
+        {
+          "name": "Localsamosa",
+          "url": "https://www.localsamosa.com/news/startup-roundup-first-week-of-december-2026-12865126"
+        }
+      ]
+    },
+    {
+      "id": "premji-fund",
+      "category": "founders",
+      "title": "Azim Premji's firm announces a $1.5B fund",
+      "scene": "money-in",
+      "labels": [
+        "$1.5B fund",
+        "Hardware + AI"
+      ],
+      "simple": "Azim Premji's investment firm announced a US$1.5 billion fund focused on hardware, AI and other emerging technologies.",
+      "remember": "Wealthy families are betting on chips and machines, not just apps.",
+      "why": "Hardware and AI funds can fuel manufacturing jobs and start-ups in India.",
+      "details": [
+        "Reported in the Localsamosa roundup.",
+        "Fund details beyond focus areas were not given."
+      ],
+      "sources": [
+        {
+          "name": "Localsamosa",
+          "url": "https://www.localsamosa.com/news/startup-roundup-first-week-of-december-2026-12865126"
+        }
+      ]
+    },
+    {
+      "id": "instamart-layoffs",
+      "category": "startups",
+      "title": "Instamart reported to lay off about 340",
+      "scene": "money-out",
+      "labels": [
+        "Instamart",
+        "−340 jobs"
+      ],
+      "simple": "Swiggy's Instamart was reported to be set to lay off around 340 employees in a restructuring aimed at new ways of working and more use of generative AI.",
+      "remember": "The robot is joining the team, and some chairs are going away.",
+      "why": "AI and cost cutting are changing quick-commerce jobs.",
+      "details": [
+        "Reported in the 23-28 November week.",
+        "Number is from reports, not a company filing."
+      ],
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-nov-23-nov-28-12848137"
+        },
+        {
+          "name": "Localsamosa",
+          "url": "https://www.localsamosa.com/news/startup-roundup-first-week-of-december-2026-12865126"
+        }
+      ]
+    },
+    {
+      "id": "qcom-race",
+      "category": "startups",
+      "title": "Quick commerce: Blinkit leads, Zepto defers IPO",
+      "scene": "delivery-race",
+      "labels": [
+        "Blinkit leads",
+        "Zepto IPO deferred"
+      ],
+      "simple": "Reports put Blinkit well ahead in quick commerce, with Zepto and Instamart fighting for second. Per Wikipedia, Zepto deferred its IPO plans in August 2026, and in October UP's food regulator suspended licences of four dark stores.",
+      "remember": "Three delivery riders race for 10 minutes; one is ahead and the others are still pedalling.",
+      "why": "Quick commerce shapes how brands sell, so the winner affects FMCG shelf deals.",
+      "details": [
+        "Market-share numbers differ between reports.",
+        "Dark stores are small warehouses used for fast delivery."
+      ],
+      "sources": [
+        {
+          "name": "Wikipedia: Zepto",
+          "url": "https://en.wikipedia.org/wiki/Zepto_(company)"
+        },
+        {
+          "name": "Startupfeed",
+          "url": "https://startupfeed.in/quick-commerce-war-2026-blinkit-zepto-instamart-amazon-flipkart/"
+        }
+      ]
+    },
+    {
+      "id": "auto-nov",
+      "category": "brands",
+      "title": "Car sales up 10.5% in November",
+      "scene": "factory",
+      "labels": [
+        "PV +10.5%",
+        "Maruti 1.92 lakh"
+      ],
+      "simple": "Passenger-vehicle wholesale (cars sent from factories to dealers) grew 10.5% in November to over 4.6 lakh units. Maruti led with 1,92,021 domestic units, Tata second with 60,358 and Mahindra third with 56,424.",
+      "remember": "Dealers' parking lots got a lot busier even as festive demand cooled.",
+      "why": "Car demand is a good signal of consumer confidence.",
+      "details": [
+        "Tata's EV sales roughly doubled to 15,892 units, per one report.",
+        "Retail registration figures differ between sources."
+      ],
+      "sources": [
+        {
+          "name": "Autocar India",
+          "url": "https://www.autocarindia.com/industry/november-2026-car-sales-pv-sales-grow-105-percent-yoy-441469"
+        },
+        {
+          "name": "Zee Business",
+          "url": "https://www.zeebiz.com/automobile/news-car-sales-november-2026-maruti-hyundai-mahindra-tata-motors-force-who-gained-who-lagged-406277"
+        }
+      ]
+    },
+    {
+      "id": "ipo-week",
+      "category": "markets",
+      "title": "A busy IPO week ahead",
+      "scene": "ipo",
+      "labels": [
+        "Encube ₹657",
+        "Dec 8 closes"
+      ],
+      "simple": "Encube Ethicals closes 7 December, while TMC Transformers, Integris Medtech and Travelstack close 8 December. Mehta Hitech and Milestone Gears are listed to open 8 December.",
+      "remember": "IPOs are like popular restaurant openings: the queue does not always mean the food is good.",
+      "why": "IPOs let companies raise money from the public and let you own a small piece.",
+      "details": [
+        "Grey market premium (GMP) is an unofficial price, not a guarantee.",
+        "Dates and price bands can change; check exchange pages."
+      ],
+      "sources": [
+        {
+          "name": "IPO Market",
+          "url": "https://www.ipomarket.in/"
+        },
+        {
+          "name": "Investorgain",
+          "url": "https://www.investorgain.com/report/ipo-gmp-live/331/"
+        }
+      ]
+    },
+    {
+      "id": "oyo-ipo",
+      "category": "startups",
+      "title": "OYO's parent PRISM reportedly eyes IPO next week",
+      "scene": "ipo",
+      "labels": [
+        "PRISM",
+        "IPO next week"
+      ],
+      "simple": "PRISM, the parent company of OYO, is reportedly planning an IPO next week. This is a report, not an official announcement.",
+      "remember": "The hotel company may soon list its name on the stock exchange.",
+      "why": "A big consumer-tech listing would be a data point for the IPO market.",
+      "details": [
+        "Not officially confirmed in the source.",
+        "Details like size and price were not given."
+      ],
+      "sources": [
+        {
+          "name": "Localsamosa",
+          "url": "https://www.localsamosa.com/news/startup-roundup-first-week-of-december-2026-12865126"
+        }
+      ]
+    },
+    {
+      "id": "taco-bell",
+      "category": "brands",
+      "title": "Taco Bell's fan-voted taco lands in India",
+      "scene": "launch",
+      "labels": [
+        "Taco Bell",
+        "Dec 10"
+      ],
+      "simple": "After a fan vote, Taco Bell will launch the Cheesy Double Decker Taco in India and a Butter Chicken Taco in the US from 10 December, per afaqs' marketing listing.",
+      "remember": "Customers voted, and the menu listened.",
+      "why": "Fan voting turns customers into co-creators and builds buzz.",
+      "details": [
+        "Details are from a headline listing.",
+        "Launch date is 10 December."
+      ],
+      "sources": [
+        {
+          "name": "afaqs",
+          "url": "https://www.afaqs.com/news/mktg"
+        }
+      ]
+    },
+    {
+      "id": "nykaa-vaseline",
+      "category": "brands",
+      "title": "Nykaa and Vaseline launch new campaigns",
+      "scene": "campaign",
+      "labels": [
+        "Nykaa Waali Shaadi",
+        "Flip the Ick"
+      ],
+      "simple": "afaqs lists a new 'Nykaa Waali Shaadi' campaign about wedding sisterhood (5 December) and a 'Flip the Ick' campaign by Vaseline India with Flipkart Beauty (2 December). Details beyond the headlines were not available.",
+      "remember": "Wedding season means beauty brands start telling love stories.",
+      "why": "Seasonal campaigns show how brands time messages to moments.",
+      "details": [
+        "Only headlines seen.",
+        "Agency details unknown."
+      ],
+      "sources": [
+        {
+          "name": "afaqs",
+          "url": "https://www.afaqs.com/news/advertising"
+        },
+        {
+          "name": "afaqs Marketing",
+          "url": "https://www.afaqs.com/news/mktg"
+        }
+      ]
+    },
+    {
+      "id": "ai-infra",
+      "category": "tech",
+      "title": "India's AI data centre push: background",
+      "scene": "phone",
+      "labels": [
+        "Reliance $110B",
+        "OpenAI-TCS 100MW"
+      ],
+      "simple": "Background: in February 2026 Reliance said it would spend $110 billion over seven years on data centres and AI, and OpenAI and TCS announced an AI infrastructure partnership starting with 100 megawatts. No new December announcement was found.",
+      "remember": "Data centres are the factories of AI: big sheds full of computers.",
+      "why": "This is a major source of future tech and construction jobs.",
+      "details": [
+        "TCS's HyperVault is the data centre unit.",
+        "This is background, not today's news."
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/02/18/openai-taps-tata-for-100mw-ai-data-center-capacity-in-india-eyes-1gw/"
+        },
+        {
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/reliance-to-invest-110bn-in-ai-as-india-s-data-center-sector-heats-up"
+        }
+      ]
+    },
+    {
+      "id": "emversity",
+      "category": "startups",
+      "title": "Emversity buys aviation trainer DFLY",
+      "scene": "handshake",
+      "labels": [
+        "Emversity",
+        "₹25-30 cr"
+      ],
+      "simple": "Bengaluru edtech Emversity acquired aviation and hospitality training firm DFLY International in a cash-and-stock deal worth ₹25-30 crore, adding nine training centres.",
+      "remember": "A skilling platform just bought its own runway.",
+      "why": "Skilling deals show demand for job-ready training.",
+      "details": [
+        "Cash-and-stock means part cash and part shares.",
+        "Deal value is a range."
+      ],
+      "sources": [
+        {
+          "name": "Localsamosa",
+          "url": "https://www.localsamosa.com/news/startup-roundup-first-week-of-december-2026-12865126"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "To what level did the RBI raise the repo rate in December 2026, per reports?",
+      "options": [
+        "5%",
+        "5.5%",
+        "6%",
+        "6.5%"
+      ],
+      "answer": 2,
+      "explain": "Multiple outlets report a hike to 6%."
+    },
+    {
+      "q": "Which firm is reportedly in talks to buy Vahdam India?",
+      "options": [
+        "Tata Consumer",
+        "ITC",
+        "HUL",
+        "Dabur"
+      ],
+      "answer": 1,
+      "explain": "Reports say ITC in advanced talks at about ₹1,200 crore."
+    },
+    {
+      "q": "What did Astrobase raise?",
+      "options": [
+        "$25M seed",
+        "$75M Series A",
+        "$202M IPO",
+        "$10M grant"
+      ],
+      "answer": 1,
+      "explain": "A $75M Series A led by Peak XV Partners."
+    },
+    {
+      "q": "What happened to Maggi in 2015?",
+      "options": [
+        "Banned by FSSAI then relaunched",
+        "Sold to Parle",
+        "Renamed",
+        "Nothing"
+      ],
+      "answer": 0,
+      "explain": "FSSAI banned it in June 2015; it returned in November 2015."
+    },
+    {
+      "q": "In a Series A, what does the money usually fund?",
+      "options": [
+        "A start-up's IPO",
+        "Early growth after seed",
+        "A bank loan",
+        "A tax refund"
+      ],
+      "answer": 1,
+      "explain": "It is an early round after the seed stage."
+    }
+  ]
+}
