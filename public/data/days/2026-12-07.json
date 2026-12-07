@@ -1,0 +1,600 @@
+{
+ "date": "2026-12-07",
+ "summary": [
+  "India–US trade talks near a first tranche, and the RBI’s hike to 6% still shapes loans and markets.",
+  "Cheaper crude has not reached your petrol pump; telecom plans may get pricier in 2027.",
+  "Start-ups raised about $219M, a busy IPO week, and new rules and campaigns for December."
+ ],
+ "marketMood": {
+  "mood": "up",
+  "text": "Sensex 83,796.94 (+0.52%) and Nifty 50 25,698.90 (+0.20%) at the close on Fri 4 Dec 2026."
+ },
+ "featuredLegend": "dabbawalas",
+ "featuredWord": "arpu",
+ "stories": [
+  {
+   "id": "india-us-trade-first-tranche",
+   "category": "policy",
+   "title": "Goyal: India–US trade deal \"first tranche\" is close",
+   "scene": "handshake",
+   "labels": [
+    "India–US",
+    "First tranche"
+   ],
+   "simple": "Commerce Minister Piyush Goyal said on 6 December that India and the US are close to finishing the first part of their trade agreement. A US team had three days of talks in New Delhi (30 Nov to 2 Dec). No signing date has been announced.",
+   "remember": "It is like agreeing on the starters first and arguing about the main course later.",
+   "why": "Lower tariffs would help exporters (textiles, gems, shrimp) and the jobs tied to them. Goyal says farm and dairy interests will be protected.",
+   "details": [
+    "Goyal blamed changing US policies for earlier delays.",
+    "The framework covers tariffs, farm goods and digital trade; H-1B visas are not part of it.",
+    "Talks with Canada are running in parallel, and PM Modi is reported to visit Canada on 11–12 December."
+   ],
+   "sources": [
+    {
+     "name": "ANI",
+     "url": "https://aninews.in/news/business/india-us-trade-deal-finalised-multiple-times-but-changing-us-policies-delayed-progress-piyush-goyal20261203210814/"
+    },
+    {
+     "name": "Nation Press",
+     "url": "https://www.nationpress.com/national/goyal-india-us-trade-pact-first-tranche-near"
+    }
+   ]
+  },
+  {
+   "id": "rbi-repo-6-percent-recap",
+   "category": "economy",
+   "title": "RBI hikes repo rate by 0.5 points to 6%",
+   "scene": "bank",
+   "labels": [
+    "Repo 6%",
+    "+50 bps"
+   ],
+   "simple": "On 4 December the RBI raised the repo rate (the interest rate at which banks borrow from the RBI) from 5.50% to 6.00%. Reports say all six committee members voted for it. Retail inflation had gone above the RBI’s 6% upper limit.",
+   "remember": "The RBI turned the price of money up a notch so that everything else stops getting pricier.",
+   "why": "Home and car loan EMIs can go up, and companies pay more to borrow. Savers may see better deposit rates over time.",
+   "details": [
+    "The Standing Deposit Facility rate moved to 5.75%; the MSF and Bank Rate to 6.25%.",
+    "One report says growth is projected at 7.5% for FY27.",
+    "Figures are from secondary reports, not checked against the RBI’s own release."
+   ],
+   "sources": [
+    {
+     "name": "TaxGuru",
+     "url": "https://taxguru.in/chartered-accountant/rbi-monetary-policy-december-2026-repo-rate-raised-6-percent-key-regulatory-measures.html"
+    },
+    {
+     "name": "Angel One",
+     "url": "https://www.angelone.in/news/research/rbi-monetary-policy-review-report-december-2026-repo-rate-hiked-by-50-bps-to-6-growth-and-inflation-projections"
+    }
+   ]
+  },
+  {
+   "id": "sensex-week-recap",
+   "category": "markets",
+   "title": "Sensex ends the week with a 430-point bounce",
+   "scene": "market-up",
+   "labels": [
+    "Sensex 83,797",
+    "Nifty 25,699"
+   ],
+   "simple": "The market fell on 1, 2 and 3 December, then bounced on Friday 4 December after the RBI decision. The Sensex closed at 83,796.94 (up 0.52%) and the Nifty 50 at 25,698.90 (up 0.20%).",
+   "remember": "Three days of nervous nail-biting, then one day of relief.",
+   "why": "Share prices move on interest-rate news; banks and borrowers watch the Sensex closely.",
+   "details": [
+    "On 1 December the Sensex closed at 84,483.08, so it ended the week lower than it began.",
+    "Crude oil prices and the rate decision were the main worries.",
+    "These are closing numbers from market-wrap sites."
+   ],
+   "sources": [
+    {
+     "name": "Kotak Neo",
+     "url": "https://www.kotakneo.com/news/market-news/stock-market-rebounds-as-sensex-nifty-break-losing-streak/"
+    },
+    {
+     "name": "The Hawk",
+     "url": "https://www.thehawk.in/share-market-today/2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "crude-falls-pumps-frozen",
+   "category": "economy",
+   "title": "Crude is cheaper, but your petrol price has not moved",
+   "scene": "oil-global",
+   "labels": [
+    "Brent ~$91",
+    "Pumps frozen"
+   ],
+   "simple": "Brent crude (the global oil price benchmark) fell about 20% in November and was in the low $90s on 5 December. Petrol and diesel at Indian pumps have not been cut.",
+   "remember": "The wholesale price drops, but the shop keeps the old price tag.",
+   "why": "Cheap oil helps India’s import bill and inflation. A weaker rupee can eat into the benefit.",
+   "details": [
+    "One report says pump prices have been frozen for 13 months.",
+    "Quotes for Brent differ across sites ($91–95).",
+    "Reasons given: strong Middle East exports and less geopolitical worry."
+   ],
+   "sources": [
+    {
+     "name": "BusinessToday",
+     "url": "https://www.businesstoday.in/latest/economy/story/brent-crude-falls-nearly-20-in-a-month-will-indian-consumers-finally-get-cheaper-petrol-and-diesel-571443-2026-12-05"
+    },
+    {
+     "name": "HDFC Sky",
+     "url": "https://hdfcsky.com/news/brent-crude-falls-4percent-to-91-39-as-3-3-million-barrel-us-inventory-build-counters-hormuz-attacks"
+    }
+   ]
+  },
+  {
+   "id": "telecom-tariff-hike-2027",
+   "category": "tech",
+   "title": "Jio, Airtel, Vi may raise mobile plans 12–15%",
+   "scene": "phone",
+   "labels": [
+    "Tariff +12–15%",
+    "H2 FY27"
+   ],
+   "simple": "A brokerage report (Equirus) expects Jio, Airtel and Vi to raise prepaid and postpaid prices by 12–15%. None of the three has announced anything yet, so this is a forecast.",
+   "remember": "Your recharge plan may soon cost like a slightly fancier chai.",
+   "why": "Telecom firms earn more per customer, and users may pick cheaper plans or a second SIM.",
+   "details": [
+    "The forecast is for the second half of FY 2026-27.",
+    "Different outlets give slightly different timing.",
+    "In October 2026 the industry added roughly 6 million wireless users, per one report."
+   ],
+   "sources": [
+    {
+     "name": "India TV",
+     "url": "https://www.indiatvnews.com/technology/news/jio-airtel-vi-tariff-hike-expected-in-second-half-of-2027-here-s-what-we-know-2026-12-06-1061232"
+    },
+    {
+     "name": "The Hans India",
+     "url": "https://www.thehansindia.com/tech/jio-airtel-and-vi-to-raise-mobile-tarrif-by-12-15-in-2027-1148443"
+    }
+   ]
+  },
+  {
+   "id": "telecom-outage-compensation",
+   "category": "policy",
+   "title": "Telcos must give extra validity after big outages",
+   "scene": "regulator",
+   "labels": [
+    "From 1 Jan 2027",
+    "Outage rule"
+   ],
+   "simple": "Amended Quality of Service rules, in force from 1 January 2027, require operators to compensate customers for significant network outages, for example with extra validity.",
+   "remember": "If the network naps, the company owes you bonus days.",
+   "why": "Telcos will invest more in reliability, or pay for failures.",
+   "details": [
+    "The rule covers Airtel, Jio, Vi and BSNL.",
+    "Exact outage thresholds were not in the snippets I saw."
+   ],
+   "sources": [
+    {
+     "name": "Trak.in",
+     "url": "https://trak.in/stories/airtel-jio-vi-bsnl-ordered-to-offer-extra-validity-in-case-of-network-outage/"
+    },
+    {
+     "name": "TelecomLead",
+     "url": "https://telecomlead.com/5g/how-telecom-operators-are-monetizing-ai-orange-jio-airtel-t-mobile-sk-telecom-and-other-global-players-129001"
+    }
+   ]
+  },
+  {
+   "id": "jio-google-airtel-ibm-ai",
+   "category": "tech",
+   "title": "Telecom giants chase AI revenue: Jio–Google, Airtel–IBM",
+   "scene": "phone",
+   "labels": [
+    "Google AI Pro",
+    "IBM cloud"
+   ],
+   "simple": "Jio’s AI push is for consumers: eligible users get 18 months of Google AI Pro at no extra cost. Airtel is aiming at businesses through a partnership with IBM for cloud and AI.",
+   "remember": "Jio hands out AI like free samples; Airtel sells it by the truckload to companies.",
+   "why": "With plan prices flat, telecom firms want new ways to earn money per user.",
+   "details": [
+    "Airtel’s first focus areas: banking, healthcare and government.",
+    "TRAI has also proposed an AI governance framework for telecom networks."
+   ],
+   "sources": [
+    {
+     "name": "TelecomLead",
+     "url": "https://telecomlead.com/5g/how-telecom-operators-are-monetizing-ai-orange-jio-airtel-t-mobile-sk-telecom-and-other-global-players-129001"
+    },
+    {
+     "name": "inkl",
+     "url": "https://www.inkl.com/news/beyond-the-sim-inside-jio-and-airtels-high-stakes-ai-pivot"
+    }
+   ]
+  },
+  {
+   "id": "pune-fda-quick-commerce",
+   "category": "policy",
+   "title": "Pune: FDA suspends licences of 12 quick-commerce outlets",
+   "scene": "regulator",
+   "labels": [
+    "12 licences",
+    "Pune FDA"
+   ],
+   "simple": "After hearings, Maharashtra’s Food and Drug Administration reportedly suspended food licences of 12 outlets of Blinkit, Zepto, Swiggy and BigBasket in Pune on 3 December, following complaints about storage and hygiene.",
+   "remember": "Fast delivery is great, but a clean shelf is non-negotiable.",
+   "why": "Quick-commerce firms must spend on food safety, not just speed. Repeat actions can hurt trust.",
+   "details": [
+    "The action is against specific outlets, not a ban on the companies.",
+    "Maharashtra’s FDA also acted in August and November 2026, per other reports."
+   ],
+   "sources": [
+    {
+     "name": "Free Press Journal",
+     "url": "https://freepressjournal.in/pune/fda-suspends-licences-of-12-blinkit-zepto-swiggy-bigbasket-outlets-in-pune"
+    },
+    {
+     "name": "Business Upturn",
+     "url": "https://businessupturn.com/lifestyle/food-drinks/blinkit-zepto-swiggy-outlets-face-fda-action-after-food-safety-checks-in-pune/"
+    }
+   ]
+  },
+  {
+   "id": "startup-funding-219m",
+   "category": "startups",
+   "title": "Indian start-ups raise about $219M in a week, up 49%",
+   "scene": "money-in",
+   "labels": [
+    "$219M",
+    "18 deals"
+   ],
+   "simple": "Inc42 counts about $219 million raised by Indian start-ups from 30 Nov to 4 Dec, up roughly 49% from $147 million the week before. Deal count rose to 18 from 15.",
+   "remember": "The money tap was turned up by half a turn.",
+   "why": "More funding means more hiring and bigger marketing budgets.",
+   "details": [
+    "Pre-seed and seed rounds rose to about $33.4M, per one outlet.",
+    "Figures vary slightly across outlets."
+   ],
+   "sources": [
+    {
+     "name": "Inc42",
+     "url": "https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week/"
+    },
+    {
+     "name": "Peepal’s Global",
+     "url": "https://peepalsglobal.com/bharat/article/indian-startup-funding-219-million-week-november-30-december-4-astrobase-farmart-2026-12-06"
+    }
+   ]
+  },
+  {
+   "id": "astrobase-series-a",
+   "category": "startups",
+   "title": "Space start-up Astrobase gets $75M from Peak XV",
+   "scene": "money-in",
+   "labels": [
+    "$75M",
+    "Series A"
+   ],
+   "simple": "Space-tech start-up Astrobase raised a $75 million Series A (an early funding round after the seed round), led by Peak XV Partners, according to reports. It was the biggest deal of the week.",
+   "remember": "Investors are paying for a ticket to orbit.",
+   "why": "Space and deep-tech roles are growing in India.",
+   "details": [
+    "Most of the week’s hardware funding came from this one round.",
+    "Details come from news aggregators citing Inc42."
+   ],
+   "sources": [
+    {
+     "name": "Memesita",
+     "url": "https://www.memesita.com/indian-startups-raise-219m-in-week-up-49-astrobase-tops-with-75m/"
+    },
+    {
+     "name": "Inc42",
+     "url": "https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week/"
+    }
+   ]
+  },
+  {
+   "id": "ai-chips-seed-deals",
+   "category": "startups",
+   "title": "AI and chip start-ups: Soket AI, Ixana raise rounds",
+   "scene": "phone",
+   "labels": [
+    "6 AI deals",
+    "~$55.6M"
+   ],
+   "simple": "Six AI deals raised about $55.6 million that week. They included Soket AI’s seed round (reported at $23 million; other outlets differ) and a $16 million round for chip start-up Ixana.",
+   "remember": "AI gold rush, with pickaxes made in India.",
+   "why": "Homegrown AI and chips can reduce dependence on imports.",
+   "details": [
+    "Reported numbers for Soket vary by outlet.",
+    "Ixana works on semiconductors, per the report."
+   ],
+   "sources": [
+    {
+     "name": "News USA Today",
+     "url": "https://news-usa.today/indian-startup-funding-jumps-49-to-219m-led-by-astrobases-75m-series/"
+    }
+   ]
+  },
+  {
+   "id": "ripik-ambak-rounds",
+   "category": "startups",
+   "title": "Ripik.ai $14M Series B; Ambak $15M Series A",
+   "scene": "money-in",
+   "labels": [
+    "Ripik $14M",
+    "Ambak $15M"
+   ],
+   "simple": "Ripik.ai raised a $14 million Series B and Ambak raised a $15 million Series A in the same week, per a funding roundup.",
+   "remember": "Not all big cheques make headlines, but they build companies.",
+   "why": "Mid-sized rounds show investors still back start-ups with real customers.",
+   "details": [
+    "Series B is a later round than Series A.",
+    "Source is an aggregator citing weekly funding data."
+   ],
+   "sources": [
+    {
+     "name": "Memesita",
+     "url": "https://www.memesita.com/indian-startups-raise-219m-in-week-up-49-astrobase-tops-with-75m/"
+    }
+   ]
+  },
+  {
+   "id": "itc-vahdam-talks",
+   "category": "brands",
+   "title": "ITC reportedly in advanced talks to buy tea brand Vahdam",
+   "scene": "handshake",
+   "labels": [
+    "ITC",
+    "~₹1,200 cr"
+   ],
+   "simple": "ITC is reportedly in advanced talks to acquire Vahdam India, a D2C tea brand, at about ₹1,200 crore. It is a report, not a confirmed deal.",
+   "remember": "The cigarette-to-biscuits giant wants a cup of premium tea too.",
+   "why": "Big FMCG firms buy D2C brands to enter premium categories faster.",
+   "details": [
+    "PRISM, OYO’s parent, also plans an IPO soon, per the same roundup."
+   ],
+   "sources": [
+    {
+     "name": "Inc42",
+     "url": "https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week/"
+    }
+   ]
+  },
+  {
+   "id": "ipo-week-ahead",
+   "category": "markets",
+   "title": "IPO calendar: Encube, TMC Transformers and more",
+   "scene": "ipo",
+   "labels": [
+    "Encube GMP ~35%",
+    "6 IPOs"
+   ],
+   "simple": "Encube Ethicals (₹625–657 a share, open 3–7 Dec) had a grey market premium (GMP, an unofficial price in unlisted trades) of about 27–35% depending on tracker. TMC Transformers (₹611–642) opens 4–8 Dec with a much smaller GMP.",
+   "remember": "GMP is the street-corner whisper about a price, not the price.",
+   "why": "GMP is a mood signal, not a guarantee; listing can go either way.",
+   "details": [
+    "Trackers disagree on GMP numbers.",
+    "Other issues this week: Travelstack Tech, Integris Medtech, Milestone Gears and Incred Holdings."
+   ],
+   "sources": [
+    {
+     "name": "India.com",
+     "url": "https://www.india.com/business/upcoming-ipo-matangi-rubber-a-j-packaging-swara-baby-products-monomark-engineering-vishwas-refoil-consumer-integris-medtech-8548935/"
+    },
+    {
+     "name": "IPO Market",
+     "url": "https://www.ipomarket.in/"
+    }
+   ]
+  },
+  {
+   "id": "matangi-rubber-218x",
+   "category": "markets",
+   "title": "Matangi Rubber IPO reportedly subscribed about 218 times",
+   "scene": "ipo",
+   "labels": [
+    "218x",
+    "Lists 8 Dec"
+   ],
+   "simple": "Matangi Rubber’s IPO was reportedly subscribed about 218 times, meaning investors asked for 218 times the shares on offer. Listing is expected on 8 December.",
+   "remember": "Everyone queued for one plate of biryani.",
+   "why": "Heavy demand can lead to a pop on listing, but not always.",
+   "details": [
+    "Monomark Engineering reportedly saw about 140x and lists around 9 December.",
+    "Swara Baby Products was subscribed only around 0.66x in one report."
+   ],
+   "sources": [
+    {
+     "name": "India.com",
+     "url": "https://www.india.com/business/upcoming-ipo-matangi-rubber-a-j-packaging-swara-baby-products-monomark-engineering-vishwas-refoil-consumer-integris-medtech-8548935/"
+    }
+   ]
+  },
+  {
+   "id": "navi-mumbai-air-india-express",
+   "category": "brands",
+   "title": "Air India Express starts flying more from Navi Mumbai",
+   "scene": "launch",
+   "labels": [
+    "4 daily flights",
+    "Dec 2026"
+   ],
+   "simple": "Air India Express says it will operate four daily domestic flights from Navi Mumbai airport from December 2026. West Asia routes are due to follow from January 2027. The aim is to ease crowding at Mumbai’s old airport.",
+   "remember": "Mumbai is getting a second front door.",
+   "why": "Airlines get room to grow and passengers may face new commutes.",
+   "details": [
+    "The transition is expected to finish by summer 2027.",
+    "Dates may change; check the airport on your ticket."
+   ],
+   "sources": [
+    {
+     "name": "Khaleej Times",
+     "url": "https://www.khaleejtimes.com/uae/uae-india-travel-air-india-express-to-shift-sharjah-flights-to-navi-mumbai-airport"
+    },
+    {
+     "name": "Air India",
+     "url": "https://www.airindia.com/in/en/newsroom/press-release/Air-India-Group-operations-from-Navi-Mumbai-International-Airport.html"
+    }
+   ]
+  },
+  {
+   "id": "new-airlines-cleared",
+   "category": "policy",
+   "title": "Three new Indian airlines cleared to take on IndiGo–Air India",
+   "scene": "regulator",
+   "labels": [
+    "3 new carriers",
+    "Duopoly"
+   ],
+   "simple": "Al Hind Air, FlyExpress and Shankh Air have reportedly received government clearance. This follows IndiGo’s December 2025 disruption, when cancellations affected about 9.82 lakh passengers.",
+   "remember": "More players join a two-horse race.",
+   "why": "Competition could mean more routes and lower fares.",
+   "details": [
+    "Cleared does not mean flying; launch dates were not in the source.",
+    "Source is Wikipedia, so verify with official notices."
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia: Al Hind Air",
+     "url": "https://en.wikipedia.org/wiki/Al_Hind_Air"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/industry/news/indigo-flight-cancellations-impacted-nearly-1-million-passengers-in-dec-dgca-data-126020401588_1.html"
+    }
+   ]
+  },
+  {
+   "id": "sebi-gst-december-changes",
+   "category": "policy",
+   "title": "December rule changes: SEBI margins, NRI KYC, GST tweaks",
+   "scene": "regulator",
+   "labels": [
+    "SEBI",
+    "GST"
+   ],
+   "simple": "Reports say new SEBI margin rules for commodity derivatives start in December, eligible NRIs can do KYC remotely from 3 December, and GST changes include automatic processing of eligible cancellations.",
+   "remember": "December brings fine print, not fireworks.",
+   "why": "Traders, NRIs and small businesses get new compliance rules.",
+   "details": [
+    "GSTR-1 for November is due 11 December and GSTR-3B 20 December.",
+    "Sources disagree on one effective date; check the official circulars."
+   ],
+   "sources": [
+    {
+     "name": "Sunday Guardian",
+     "url": "https://sundayguardianlive.com/india/december-1-2026-rule-changes-check-major-updates-in-lpg-price-pan-aadhaar-new-gst-update-sebi-margins-atm-charges-railway-tickets-da-hike-nps-salary-tax-deadlines-all-you-need-to-know-329794/"
+    },
+    {
+     "name": "Arthzo",
+     "url": "https://arthzo.com/financial-changes-december-2026/"
+    }
+   ]
+  },
+  {
+   "id": "cii-fmcg-summit",
+   "category": "brands",
+   "title": "CII FMCG Summit asks how India’s shoppers are changing",
+   "scene": "factory",
+   "labels": [
+    "CII",
+    "7 Dec"
+   ],
+   "simple": "The 17th CII National FMCG Summit is on 7 December at ITC Grand Central, Mumbai, with the theme \"Reimagining the Consumption Economy\".",
+   "remember": "Where the biscuit-makers go for a group chat.",
+   "why": "Hints at how small-town growth and new channels like quick commerce shape brands.",
+   "details": [
+    "Topics include new consumers and a changing media landscape.",
+    "D2C brands are reportedly moving back to offline distribution as ad costs rise."
+   ],
+   "sources": [
+    {
+     "name": "CII FMCG Summit",
+     "url": "https://ciifmcgsummit.in/"
+    },
+    {
+     "name": "BestMediaInfo",
+     "url": "https://bestmediainfo.com/mediainfo/mediainfo-marketing/indian-fmcg-industry-expects-margin-improvement-and-volume-recovery-in-2026-10939515"
+    }
+   ]
+  },
+  {
+   "id": "thumpn-december-campaign",
+   "category": "brands",
+   "title": "thumpN launches \"DecemBRRRING IT\" live-entertainment campaign",
+   "scene": "campaign",
+   "labels": [
+    "thumpN",
+    "All December"
+   ],
+   "simple": "Ticketing platform thumpN launched a month-long, multi-city campaign called DecemBRRRING IT to promote December concerts and live events.",
+   "remember": "A pun with a shiver, because December is cold and loud.",
+   "why": "Winter is peak season for live shows.",
+   "details": [
+    "Other early-December launches include Dove x Reebok \"Crack The Code\" and boAt \"The Next Wave Fund\", per a roundup."
+   ],
+   "sources": [
+    {
+     "name": "MediaNews4U",
+     "url": "https://www.medianews4u.com/thumpn-launches-decembrrring-it-campaign-to-celebrate-indias-december-entertainment-ecosystem/"
+    },
+    {
+     "name": "Local Samosa",
+     "url": "https://www.localsamosa.com/business/brand-announcements-first-week-of-december-2026-12863554"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "By how much did the RBI raise the repo rate in December 2026?",
+   "options": [
+    "0.25 points",
+    "0.50 points",
+    "1 point",
+    "It cut the rate"
+   ],
+   "answer": 1,
+   "explain": "It rose 50 basis points from 5.50% to 6.00%."
+  },
+  {
+   "q": "What does \"GMP\" mean in the IPO world?",
+   "options": [
+    "Government market price",
+    "Grey market premium",
+    "Gross margin profit",
+    "Global market plan"
+   ],
+   "answer": 1,
+   "explain": "GMP is an unofficial price in unlisted trades. It is a mood signal."
+  },
+  {
+   "q": "Why did petrol prices not fall when Brent crude fell about 20%?",
+   "options": [
+    "Pump prices were not cut and stayed frozen",
+    "Petrol is free",
+    "Brent is not oil",
+    "The RBI banned cuts"
+   ],
+   "answer": 0,
+   "explain": "Reports say retail prices have been frozen for 13 months."
+  },
+  {
+   "q": "What is the telecom forecast from the brokerage report?",
+   "options": [
+    "Plans 12–15% cheaper",
+    "Plans 12–15% costlier",
+    "No change ever",
+    "Only Vi raises"
+   ],
+   "answer": 1,
+   "explain": "Equirus expects Jio, Airtel and Vi to raise plans 12–15%, but nothing is announced."
+  },
+  {
+   "q": "In what year did the Mumbai dabbawalas’ tiffin system begin?",
+   "options": [
+    "1890",
+    "1947",
+    "1975",
+    "2001"
+   ],
+   "answer": 0,
+   "explain": "The system dates to around 1890."
+  }
+ ]
+}

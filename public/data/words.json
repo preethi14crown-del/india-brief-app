@@ -1,175 +1,187 @@
 [
-  {
-    "id": "repo-rate",
-    "word": "Repo rate",
-    "scene": "bank",
-    "labels": [
-      "Repo 5.50%"
-    ],
-    "added": "2026-12-02",
-    "simple": "The interest rate at which banks borrow money from the RBI. When it goes up, banks charge you more for loans too.",
-    "example": "If your friend lends you money but starts charging more interest, you'll borrow less and spend less. That's what a higher repo rate does to the whole country.",
-    "whyNow": "The RBI is expected to raise it to 5.75% on 4 December 2026 to fight high prices."
-  },
-  {
-    "id": "inflation",
-    "word": "Inflation",
-    "scene": "bank",
-    "labels": [
-      "6.09%"
-    ],
-    "added": "2026-12-02",
-    "simple": "How fast prices are rising. 6% inflation means something that cost ₹100 last year now costs about ₹106.",
-    "example": "Your ₹20 samosa becoming ₹22 next year is inflation in action.",
-    "whyNow": "India's retail inflation hit 6.09% in October 2026, above the RBI's 6% limit."
-  },
-  {
-    "id": "sensex",
-    "word": "Sensex",
-    "scene": "market-up",
-    "labels": [
-      "30 companies"
-    ],
-    "added": "2026-12-02",
-    "simple": "A number that shows how the shares of 30 of India's biggest companies on the Bombay Stock Exchange are doing. The Nifty 50 is a similar number for 50 companies.",
-    "example": "Like a class average: if most toppers score lower, the class average drops.",
-    "whyNow": "It fell over 1,000 points during trading on 2 December 2026."
-  },
-  {
-    "id": "price-war",
-    "word": "Price war",
-    "scene": "delivery-race",
-    "labels": [
-      "Discounts!"
-    ],
-    "added": "2026-12-02",
-    "simple": "When competitors keep cutting prices to steal customers from each other, often losing money in the process.",
-    "example": "Two chai stalls side by side: one drops to ₹8, the other to ₹7, and soon both are barely making money.",
-    "whyNow": "Quick-commerce apps like Blinkit, Zepto and Instamart are in a price war."
-  },
-  {
-    "id": "ipo",
-    "word": "IPO",
-    "scene": "ipo",
-    "labels": [
-      "First public sale"
-    ],
-    "added": "2026-12-02",
-    "simple": "Initial Public Offering: the first time a company sells its shares to the public on the stock market.",
-    "example": "A family shop that suddenly lets the whole town buy a small piece of it.",
-    "whyNow": "Seven IPOs are opening in the first week of December 2026."
-  },
-  {
-    "id": "unit-economics",
-    "word": "Unit economics",
-    "scene": "idea",
-    "labels": [
-      "Profit per order"
-    ],
-    "added": "2026-12-02",
-    "simple": "How much a company earns or loses on a single unit, such as one order, one customer or one product.",
-    "example": "If you sell a lemonade for ₹20 but the lemon, sugar and cup cost ₹25, every glass loses ₹5. Selling more only loses more!",
-    "whyNow": "It's why quick-commerce companies are cutting costs: many orders still lose money."
-  },
-  {
-    "id": "d2c",
-    "word": "D2C (Direct to consumer)",
-    "scene": "launch",
-    "labels": [
-      "Own website"
-    ],
-    "added": "2026-12-02",
-    "simple": "A brand that sells directly to you through its own website or app, instead of through shops or distributors.",
-    "example": "Buying lipstick on the brand's own website instead of at a chemist shop.",
-    "whyNow": "Huma Qureshi's new brand Riceē sells only through its own website."
-  },
-  {
-    "id": "delimitation",
-    "word": "Delimitation",
-    "scene": "people-map",
-    "labels": [
-      "Seats",
-      "Census"
-    ],
-    "added": "2026-12-02",
-    "simple": "Redrawing election constituencies based on population, which decides how many MPs each state gets. The seat count has been frozen since 1976, and a 2001 amendment kept it frozen until the first census after 2026.",
-    "example": "If your class gets more students, it might get more class representatives. States with more people could get more MPs.",
-    "whyNow": "Southern states like Tamil Nadu fear losing their share of seats because they controlled population growth better."
-  },
-  {
-    "id": "seed-round",
-    "word": "Seed round",
-    "scene": "money-in",
-    "labels": [
-      "First money"
-    ],
-    "added": "2026-12-02",
-    "simple": "One of the first rounds of money a startup raises from investors, usually to build its first product. Next come Series A, B, C and so on.",
-    "example": "Like getting your first pocket money to start a small business at a school fair.",
-    "whyNow": "AI startup SoketAI raised a $27 million seed round in December 2026."
-  },
-  {
-    "id": "brand-ambassador",
-    "word": "Brand ambassador",
-    "scene": "campaign",
-    "labels": [
-      "Famous face"
-    ],
-    "added": "2026-12-02",
-    "simple": "A famous person paid to represent a brand in its ads and events.",
-    "example": "When a cricketer shows up in every ad for one energy drink, that's a brand ambassador.",
-    "whyNow": "Aeroplane Rice signed Rashmika Mandanna as its brand ambassador."
-  },
-  {
-    "id": "block-deal",
-    "word": "Block deal",
-    "scene": "money-out",
-    "labels": [
-      "₹5,965 cr",
-      "Paytm, Meesho"
-    ],
-    "added": "2026-12-03",
-    "simple": "A big one-time sale of shares between large investors, done on a special window of the stock exchange.",
-    "example": "Like selling 50 sofas to one furniture shop instead of one sofa at a time to many customers.",
-    "whyNow": "On 2 December block deals of about ₹5,965 crore were seen in Paytm, Meesho and Lenskart shares."
-  },
-  {
-    "id": "grey-market-premium",
-    "word": "Grey Market Premium (GMP)",
-    "scene": "ipo",
-    "labels": [
-      "Unofficial",
-      "Rumour price"
-    ],
-    "added": "2026-12-04",
-    "simple": "The extra price people unofficially pay for IPO shares over the issue price before they list. For example, a ₹200 issue with a ₹50 GMP hints at a listing near ₹250.",
-    "example": "It is like people paying extra for a movie ticket outside the cinema before the show begins.",
-    "whyNow": "Many IPOs are open this week, such as Swara Baby (GMP about ₹1) and Monomark, and trackers show very different GMPs. It is unofficial and not a guarantee."
-  },
-  {
-    "id": "basis-points",
-    "word": "Basis points (bps)",
-    "scene": "bank",
-    "labels": [
-      "1 bps = 0.01%",
-      "50 bps = 0.5%"
-    ],
-    "added": "2026-12-05",
-    "simple": "A basis point is one hundredth of a percentage point; 100 bps equal 1 percentage point.",
-    "example": "If a pizza shop raises its 5.50% interest to 6.00%, that is 50 bps, half a point, not 50%.",
-    "whyNow": "The RBI raised the repo rate by 50 bps, from 5.50% to 6.00%, on 4 December."
-  },
-  {
-    "id": "series-a",
-    "word": "Series A",
-    "scene": "money-in",
-    "labels": [
-      "Series A",
-      "$75M"
-    ],
-    "added": "2026-12-06",
-    "simple": "The first big funding round after the seed stage, used to grow a proven idea.",
-    "example": "Seed is buying the cake ingredients; Series A is renting the bakery.",
-    "whyNow": "Astrobase raised a $75M Series A this week."
-  }
+ {
+  "id": "repo-rate",
+  "word": "Repo rate",
+  "scene": "bank",
+  "labels": [
+   "Repo 5.50%"
+  ],
+  "added": "2026-12-02",
+  "simple": "The interest rate at which banks borrow money from the RBI. When it goes up, banks charge you more for loans too.",
+  "example": "If your friend lends you money but starts charging more interest, you'll borrow less and spend less. That's what a higher repo rate does to the whole country.",
+  "whyNow": "The RBI is expected to raise it to 5.75% on 4 December 2026 to fight high prices."
+ },
+ {
+  "id": "inflation",
+  "word": "Inflation",
+  "scene": "bank",
+  "labels": [
+   "6.09%"
+  ],
+  "added": "2026-12-02",
+  "simple": "How fast prices are rising. 6% inflation means something that cost ₹100 last year now costs about ₹106.",
+  "example": "Your ₹20 samosa becoming ₹22 next year is inflation in action.",
+  "whyNow": "India's retail inflation hit 6.09% in October 2026, above the RBI's 6% limit."
+ },
+ {
+  "id": "sensex",
+  "word": "Sensex",
+  "scene": "market-up",
+  "labels": [
+   "30 companies"
+  ],
+  "added": "2026-12-02",
+  "simple": "A number that shows how the shares of 30 of India's biggest companies on the Bombay Stock Exchange are doing. The Nifty 50 is a similar number for 50 companies.",
+  "example": "Like a class average: if most toppers score lower, the class average drops.",
+  "whyNow": "It fell over 1,000 points during trading on 2 December 2026."
+ },
+ {
+  "id": "price-war",
+  "word": "Price war",
+  "scene": "delivery-race",
+  "labels": [
+   "Discounts!"
+  ],
+  "added": "2026-12-02",
+  "simple": "When competitors keep cutting prices to steal customers from each other, often losing money in the process.",
+  "example": "Two chai stalls side by side: one drops to ₹8, the other to ₹7, and soon both are barely making money.",
+  "whyNow": "Quick-commerce apps like Blinkit, Zepto and Instamart are in a price war."
+ },
+ {
+  "id": "ipo",
+  "word": "IPO",
+  "scene": "ipo",
+  "labels": [
+   "First public sale"
+  ],
+  "added": "2026-12-02",
+  "simple": "Initial Public Offering: the first time a company sells its shares to the public on the stock market.",
+  "example": "A family shop that suddenly lets the whole town buy a small piece of it.",
+  "whyNow": "Seven IPOs are opening in the first week of December 2026."
+ },
+ {
+  "id": "unit-economics",
+  "word": "Unit economics",
+  "scene": "idea",
+  "labels": [
+   "Profit per order"
+  ],
+  "added": "2026-12-02",
+  "simple": "How much a company earns or loses on a single unit, such as one order, one customer or one product.",
+  "example": "If you sell a lemonade for ₹20 but the lemon, sugar and cup cost ₹25, every glass loses ₹5. Selling more only loses more!",
+  "whyNow": "It's why quick-commerce companies are cutting costs: many orders still lose money."
+ },
+ {
+  "id": "d2c",
+  "word": "D2C (Direct to consumer)",
+  "scene": "launch",
+  "labels": [
+   "Own website"
+  ],
+  "added": "2026-12-02",
+  "simple": "A brand that sells directly to you through its own website or app, instead of through shops or distributors.",
+  "example": "Buying lipstick on the brand's own website instead of at a chemist shop.",
+  "whyNow": "Huma Qureshi's new brand Riceē sells only through its own website."
+ },
+ {
+  "id": "delimitation",
+  "word": "Delimitation",
+  "scene": "people-map",
+  "labels": [
+   "Seats",
+   "Census"
+  ],
+  "added": "2026-12-02",
+  "simple": "Redrawing election constituencies based on population, which decides how many MPs each state gets. The seat count has been frozen since 1976, and a 2001 amendment kept it frozen until the first census after 2026.",
+  "example": "If your class gets more students, it might get more class representatives. States with more people could get more MPs.",
+  "whyNow": "Southern states like Tamil Nadu fear losing their share of seats because they controlled population growth better."
+ },
+ {
+  "id": "seed-round",
+  "word": "Seed round",
+  "scene": "money-in",
+  "labels": [
+   "First money"
+  ],
+  "added": "2026-12-02",
+  "simple": "One of the first rounds of money a startup raises from investors, usually to build its first product. Next come Series A, B, C and so on.",
+  "example": "Like getting your first pocket money to start a small business at a school fair.",
+  "whyNow": "AI startup SoketAI raised a $27 million seed round in December 2026."
+ },
+ {
+  "id": "brand-ambassador",
+  "word": "Brand ambassador",
+  "scene": "campaign",
+  "labels": [
+   "Famous face"
+  ],
+  "added": "2026-12-02",
+  "simple": "A famous person paid to represent a brand in its ads and events.",
+  "example": "When a cricketer shows up in every ad for one energy drink, that's a brand ambassador.",
+  "whyNow": "Aeroplane Rice signed Rashmika Mandanna as its brand ambassador."
+ },
+ {
+  "id": "block-deal",
+  "word": "Block deal",
+  "scene": "money-out",
+  "labels": [
+   "₹5,965 cr",
+   "Paytm, Meesho"
+  ],
+  "added": "2026-12-03",
+  "simple": "A big one-time sale of shares between large investors, done on a special window of the stock exchange.",
+  "example": "Like selling 50 sofas to one furniture shop instead of one sofa at a time to many customers.",
+  "whyNow": "On 2 December block deals of about ₹5,965 crore were seen in Paytm, Meesho and Lenskart shares."
+ },
+ {
+  "id": "grey-market-premium",
+  "word": "Grey Market Premium (GMP)",
+  "scene": "ipo",
+  "labels": [
+   "Unofficial",
+   "Rumour price"
+  ],
+  "added": "2026-12-04",
+  "simple": "The extra price people unofficially pay for IPO shares over the issue price before they list. For example, a ₹200 issue with a ₹50 GMP hints at a listing near ₹250.",
+  "example": "It is like people paying extra for a movie ticket outside the cinema before the show begins.",
+  "whyNow": "Many IPOs are open this week, such as Swara Baby (GMP about ₹1) and Monomark, and trackers show very different GMPs. It is unofficial and not a guarantee."
+ },
+ {
+  "id": "basis-points",
+  "word": "Basis points (bps)",
+  "scene": "bank",
+  "labels": [
+   "1 bps = 0.01%",
+   "50 bps = 0.5%"
+  ],
+  "added": "2026-12-05",
+  "simple": "A basis point is one hundredth of a percentage point; 100 bps equal 1 percentage point.",
+  "example": "If a pizza shop raises its 5.50% interest to 6.00%, that is 50 bps, half a point, not 50%.",
+  "whyNow": "The RBI raised the repo rate by 50 bps, from 5.50% to 6.00%, on 4 December."
+ },
+ {
+  "id": "series-a",
+  "word": "Series A",
+  "scene": "money-in",
+  "labels": [
+   "Series A",
+   "$75M"
+  ],
+  "added": "2026-12-06",
+  "simple": "The first big funding round after the seed stage, used to grow a proven idea.",
+  "example": "Seed is buying the cake ingredients; Series A is renting the bakery.",
+  "whyNow": "Astrobase raised a $75M Series A this week."
+ },
+ {
+  "id": "arpu",
+  "word": "ARPU",
+  "scene": "phone",
+  "labels": [
+   "Revenue per user"
+  ],
+  "added": "2026-12-07",
+  "simple": "ARPU means Average Revenue Per User: total revenue divided by the number of users. Telecom firms track it.",
+  "example": "If a chai stall earns ₹1,000 from 50 customers, ARPU is ₹20 per customer.",
+  "whyNow": "Reports expect Jio, Airtel and Vi to raise plan prices 12–15%, which would lift ARPU."
+ }
 ]
