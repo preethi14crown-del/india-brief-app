@@ -422,5 +422,62 @@
     "url": "https://en.wikipedia.org/wiki/Dabbawala"
    }
   ]
+ },
+ {
+  "id": "royal-enfield",
+  "name": "Royal Enfield revival",
+  "era": "2000 – today",
+  "tagline": "A sleepy Bullet maker nearly shut down, then became a global lifestyle brand.",
+  "added": "2026-12-08",
+  "acts": [
+   {
+    "title": "The situation",
+    "scene": "money-out",
+    "labels": [
+     "2000",
+     "Near shutdown"
+    ],
+    "text": "Around 2000, Royal Enfield was making continuous losses and the company was weighing a shutdown."
+   },
+   {
+    "title": "The big idea",
+    "scene": "idea",
+    "labels": [
+     "Focus",
+     "13 of 15 sold"
+    ],
+    "text": "Siddhartha Lal, son of Eicher's CEO, took over. Eicher sold 13 of its 15 businesses and kept two, trucks and Royal Enfield."
+   },
+   {
+    "title": "What happened",
+    "scene": "market-up",
+    "labels": [
+     "Classic 350",
+     "UCE engine"
+    ],
+    "text": "The Classic 350 arrived with a new, more reliable UCE engine. Volumes grew about 22% a year between 2010 and 2018, according to one report."
+   },
+   {
+    "title": "The lesson",
+    "scene": "campaign",
+    "labels": [
+     "Focus",
+     "Reliability"
+    ],
+    "text": "Lal is widely credited with one of India's great auto turnarounds, and was named Eicher's executive chairman in February 2025."
+   }
+  ],
+  "lesson": "Focus on what you do best and fix the basics, like reliability, before adding glamour.",
+  "steal": "If your project is stretched thin, cut it down to its best one or two ideas and make those excellent.",
+  "sources": [
+   {
+    "name": "Outlook Business: Siddhartha Lal",
+    "url": "https://www.outlookbusiness.com/the-big-story/lead-story/siddhartha-lal-an-indian-powerhouse-on-two-wheels-6676"
+   },
+   {
+    "name": "Wikipedia: Siddhartha Lal",
+    "url": "https://en.wikipedia.org/wiki/Siddhartha_Lal"
+   }
+  ]
  }
 ]

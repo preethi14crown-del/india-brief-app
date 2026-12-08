@@ -1,0 +1,572 @@
+{
+ "date": "2026-12-08",
+ "summary": [
+  "The RBI hike to 6% and 6.09% inflation keep loans and prices in focus.",
+  "Sensex closed at 84,478 and a busy IPO week continues with Travelstack and Fibe.",
+  "Instamart job cuts, Pune food-safety action and new brand campaigns lead business news."
+ ],
+ "marketMood": {
+  "mood": "up",
+  "text": "Sensex 84,478.13 (+0.81%) and Nifty 50 25,921.20 (+0.87%) at the close on Mon 7 Dec 2026."
+ },
+ "featuredLegend": "royal-enfield",
+ "featuredWord": "anchor-investor",
+ "stories": [
+  {
+   "id": "rbi-hike-6",
+   "category": "economy",
+   "title": "RBI raises the repo rate to 6%",
+   "scene": "bank",
+   "labels": [
+    "Repo 6%",
+    "+50 bps"
+   ],
+   "simple": "On 4 December the RBI raised the repo rate (the interest rate at which banks borrow from the RBI) by 50 basis points, from 5.50% to 6.00%. It kept its \"calibrated tightening\" stance, meaning more hikes are possible if inflation stays high.",
+   "remember": "It is like the RBI turning the tap of cheap money down a notch because the kitchen is getting too hot.",
+   "why": "Home, car and business loans can get costlier over time, and companies may slow expansion plans.",
+   "details": [
+    "This is reported as the second hike in a row, after a 25 bps rise in October (about 75 bps in total).",
+    "Reports say the RBI raised its Oct–Dec inflation forecast to 6.3% and sees FY27 growth at 7.5%.",
+    "Reports differ on the MPC vote split; check rbi.org.in for the exact vote."
+   ],
+   "sources": [
+    {
+     "name": "TaxGuru",
+     "url": "https://taxguru.in/chartered-accountant/rbi-monetary-policy-december-2026-repo-rate-raised-6-percent-key-regulatory-measures.html"
+    },
+    {
+     "name": "Finnovate",
+     "url": "https://www.finnovate.in/learn/blog/rbi-repo-rate-hike-december-2026"
+    }
+   ]
+  },
+  {
+   "id": "cpi-october-609",
+   "category": "economy",
+   "title": "Retail inflation crossed 6% in October",
+   "scene": "bank",
+   "labels": [
+    "CPI 6.09%",
+    "Oct 2026"
+   ],
+   "simple": "Retail inflation (CPI, how fast everyday prices rise) was reported at 6.09% in October, up from 5.54% in September. That is above the 6% upper comfort limit the RBI works with. The November number is due on 14 December.",
+   "remember": "Your monthly grocery bill quietly grew a size bigger, like a samosa that costs more every month.",
+   "why": "Rising prices eat into savings and push the RBI to keep rates high, which affects loans and EMIs.",
+   "details": [
+    "Figure comes from Trading Economics; confirm with MoSPI data.",
+    "India recently moved to new base years for its price and growth data (CPI base 2024)."
+   ],
+   "sources": [
+    {
+     "name": "Trading Economics: India inflation",
+     "url": "https://tradingeconomics.com/india/inflation-cpi"
+    }
+   ]
+  },
+  {
+   "id": "sensex-dec7",
+   "category": "markets",
+   "title": "Sensex and Nifty rally as IT stocks surge",
+   "scene": "market-up",
+   "labels": [
+    "Sensex 84,478",
+    "Nifty IT +4.6%"
+   ],
+   "simple": "On Monday 7 December the Sensex closed at 84,478.13, up 681 points (0.81%), and the Nifty 50 ended at 25,921.20, up 0.87%. IT companies led, with the Nifty IT index up about 4.6%.",
+   "remember": "IT stocks were the star student who suddenly topped the class and pulled the whole average up.",
+   "why": "IT firms employ lakhs of freshers, so a strong IT market is good news for campus hiring sentiment.",
+   "details": [
+    "Closing figures are from news reports; breadth was roughly flat (about as many shares fell as rose).",
+    "The previous close (Fri 4 Dec) was Sensex 83,796.94."
+   ],
+   "sources": [
+    {
+     "name": "BusinessToday",
+     "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-rises-681-pts-nifty-closes-above-25900-it-shares-lead-gainers-571664-2026-12-07"
+    },
+    {
+     "name": "HDFC Sky",
+     "url": "https://hdfcsky.com/news/market-close-report-today-december-7-2026-nifty-sensex-extend-gains-as-asia-slide-inspires-it"
+    }
+   ]
+  },
+  {
+   "id": "crude-petrol-pump",
+   "category": "global",
+   "title": "Crude is cheaper, but your petrol price has not moved",
+   "scene": "oil-global",
+   "labels": [
+    "Brent ~$92",
+    "Mumbai ₹111.21"
+   ],
+   "simple": "Brent crude was around $92 a barrel on 7 December after falling nearly 20% during November. Yet petrol in Mumbai stayed at ₹111.21 a litre with no change that day, and Delhi was about ₹102.12 on 4 December.",
+   "remember": "Crude fell like a bargain sale, but the petrol pump forgot to put up the discount board.",
+   "why": "Fuel prices feed into transport and food costs; if pump prices stay high, inflation stays sticky.",
+   "details": [
+    "Rupee was quoted around 93 per dollar by one site; no dated 8 December rate was found.",
+    "Pump prices also include central and state taxes, which is why they move slowly."
+   ],
+   "sources": [
+    {
+     "name": "Goodreturns: crude price",
+     "url": "https://www.goodreturns.in/crude-oil-price.html"
+    },
+    {
+     "name": "Goodreturns: petrol price",
+     "url": "https://www.goodreturns.in/petrol-price.html"
+    }
+   ]
+  },
+  {
+   "id": "india-us-trade-tranche",
+   "category": "policy",
+   "title": "Goyal: India–US trade deal \"first tranche\" is close",
+   "scene": "handshake",
+   "labels": [
+    "India–US",
+    "First tranche"
+   ],
+   "simple": "Commerce Minister Piyush Goyal said India is confident of finalising a \"good first tranche\" of a trade deal with the US soon, after three days of talks in New Delhi. He said the deal was agreed more than once before, but changing US circumstances delayed it.",
+   "remember": "Agreeing on the starters first and arguing about the main course later.",
+   "why": "Lower tariffs would help exporters and the jobs tied to them, such as textiles and gems.",
+   "details": [
+    "Reports conflict on the current tariff rate (17%, 18% or 25% are mentioned in different reports).",
+    "The US is India's largest trading partner, with bilateral trade of about $191 billion.",
+    "Goyal also said India will keep its regulatory space on digital trade."
+   ],
+   "sources": [
+    {
+     "name": "The Indian Eye",
+     "url": "https://theindianeye.com/2026/12/04/piyush-goyal-cites-changing-us-policies-for-delay-in-india-us-trade-deal/"
+    },
+    {
+     "name": "MediaNama",
+     "url": "https://medianama.com/2026/12/223-piyush-goyal-india-regulatory-space-digital-trade"
+    }
+   ]
+  },
+  {
+   "id": "travelstack-ipo",
+   "category": "startups",
+   "title": "FabHotels parent Travelstack's IPO closes today",
+   "scene": "ipo",
+   "labels": [
+    "₹166–175",
+    "₹663 cr IPO"
+   ],
+   "simple": "Travelstack, the company behind FabHotels, opened a roughly ₹663 crore IPO on 4 December with a price band of ₹166–175 per share. The issue closes 8 December and listing is planned for 11 December. Early subscription on day one was slow, around 15%.",
+   "remember": "A hotel opening its doors to the public, and day one the lobby was only a little crowded.",
+   "why": "Travel-tech IPOs show whether investors will back start-ups that are now making profits.",
+   "details": [
+    "It reportedly raised ₹298 crore from anchor investors before the issue opened.",
+    "Reports say it turned profitable in FY26 with a profit of about ₹43 crore.",
+    "Subscription numbers were early snapshots; check the final figures."
+   ],
+   "sources": [
+    {
+     "name": "Inc42",
+     "url": "https://inc42.com/buzz/travelstack-ipo-subscribed-15-on-day-1-till-now/"
+    },
+    {
+     "name": "Entrackr",
+     "url": "https://entrackr.com/news/fabhotels-parent-travelstack-to-open-ipo-on-december-4-sets-price-band-at-rs-166-175-12856205"
+    }
+   ]
+  },
+  {
+   "id": "fibe-ipo",
+   "category": "startups",
+   "title": "Fibe joins the year-end IPO rush",
+   "scene": "ipo",
+   "labels": [
+    "₹170–179",
+    "Opens 10 Dec"
+   ],
+   "simple": "Lending start-up Fibe (formerly EarlySalary) has set a price band of ₹170–179 per share. Its IPO opens on 10 December and closes 14 December, aiming for a valuation of about ₹6,800 crore at the top of the band.",
+   "remember": "A small loan app is dressing up for the big stage of the stock market.",
+   "why": "It tells you that fintech lenders are now trying to go public, not just raise private money.",
+   "details": [
+    "The issue has a ₹750 crore fresh issue plus an offer for sale (existing investors selling).",
+    "Anchor bidding is on 9 December and listing is expected around 17 December."
+   ],
+   "sources": [
+    {
+     "name": "Inc42",
+     "url": "https://inc42.com/buzz/lending-tech-startup-fibes-ipo-to-open-on-december-10/"
+    },
+    {
+     "name": "Karostartup",
+     "url": "https://www.karostartup.com/article/fibe-sets-ipo-price-band-at-rs-170-179-seeking-rs-6-800-crore-valuation"
+    }
+   ]
+  },
+  {
+   "id": "astrobase-75m",
+   "category": "startups",
+   "title": "Space start-up Astrobase raises $75M",
+   "scene": "money-in",
+   "labels": [
+    "Astrobase",
+    "$75M Series A"
+   ],
+   "simple": "Bengaluru-based Astrobase Space Technologies raised $75 million (about ₹700 crore) in a Series A round led by Peak XV Partners. The money is for a hot-fire test campaign for its EVEREST engine, a first flight vehicle and a factory.",
+   "remember": "A start-up buying a rocket-sized shopping cart, with investors paying at the counter.",
+   "why": "India's private space sector is attracting serious money, which could create engineering jobs.",
+   "details": [
+    "Other investors reportedly include a subsidiary of Abu Dhabi Investment Authority.",
+    "Total equity funding is reported at about $84 million.",
+    "The round was announced around 30 November."
+   ],
+   "sources": [
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/11/astrobase-space-technologies-raises-75m-series-a-led-by-peak-xv"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/companies/start-ups/astrobase-space-technologies-raises-75-million-series-a-funding-126112900436_1.html"
+    }
+   ]
+  },
+  {
+   "id": "instamart-340",
+   "category": "startups",
+   "title": "Instamart cuts about 340 corporate jobs",
+   "scene": "money-out",
+   "labels": [
+    "−340 jobs",
+    "₹895 cr loss"
+   ],
+   "simple": "Swiggy's Instamart reportedly cut about 340 corporate and support roles in a restructuring focused on AI adoption and efficiency. Its adjusted EBITDA loss (loss before interest, tax and some costs) in the September quarter was reported at ₹895 crore.",
+   "remember": "The delivery race is fast, but running it is a very expensive marathon.",
+   "why": "Even fast-growing quick commerce firms are trimming costs, a signal for anyone planning a career there.",
+   "details": [
+    "Reports describe the cuts as corporate and support roles, not delivery partners.",
+    "Details come from a retail news site; check Swiggy's own statements."
+   ],
+   "sources": [
+    {
+     "name": "RetailNews Asia",
+     "url": "https://retailnews.asia/instamart-eliminates-340-positions-amid-corporate-restructuring"
+    }
+   ]
+  },
+  {
+   "id": "pune-fda-qcom",
+   "category": "policy",
+   "title": "Pune FDA suspends licences of quick-commerce outlets",
+   "scene": "regulator",
+   "labels": [
+    "Pune FDA",
+    "12 outlets"
+   ],
+   "simple": "Maharashtra's food regulator (FDA) suspended licences for 12 online food outlets in Pune, including some Blinkit, Swiggy and Zepto outlets, after inspections found hygiene and safety violations. The report was published on 6 December.",
+   "remember": "Fast delivery is nice, but nobody wants a clean app and a messy kitchen.",
+   "why": "Food safety rules are catching up with dark stores, and brands that fail inspections risk losing outlets.",
+   "details": [
+    "These were outlet-level suspensions, not a ban on the whole company.",
+    "Check the FDA for any later reinstatement."
+   ],
+   "sources": [
+    {
+     "name": "Storyboard18",
+     "url": "https://storyboard18.com/brand-makers/fda-suspends-licences-of-blinkit-swiggy-zepto-outlets-in-pune-over-safety-violations-ws-kl-116204.htm"
+    }
+   ]
+  },
+  {
+   "id": "hfss-localcircles",
+   "category": "brands",
+   "title": "Study: Blinkit has most junk-food listings among quick-commerce apps",
+   "scene": "delivery-race",
+   "labels": [
+    "Blinkit 58%",
+    "HFSS"
+   ],
+   "simple": "A Local Circles study found 58% of Blinkit's packaged-food listings were HFSS (high in fat, sugar or salt). Zepto was at 54% and Instamart at 52%.",
+   "remember": "The app shelf looks like a birthday party, mostly chips and cola.",
+   "why": "Health-conscious shoppers and regulators may push apps to promote healthier choices, an opening for brands.",
+   "details": [
+    "The study was released on Friday 4 December.",
+    "HFSS stands for high in fat, sugar and salt."
+   ],
+   "sources": [
+    {
+     "name": "RetailNews Asia",
+     "url": "https://retailnews.asia/blinkit-tops-quick-commerce-platforms-with-58-hfss-listings"
+    }
+   ]
+  },
+  {
+   "id": "brand-identities-dec",
+   "category": "brands",
+   "title": "L&T Realty, Angel One and Nykaa try new ways to be remembered",
+   "scene": "campaign",
+   "labels": [
+    "New identity",
+    "Sonic logo"
+   ],
+   "simple": "L&T Realty launched a new brand identity around \"Emotion Meets Engineering\" on 4 December. Angel One launched a sonic identity (a signature sound), \"The Sound of Investing\". Nykaa ran a wedding-sisterhood campaign called \"Nykaa Waali Shaadi\".",
+   "remember": "Brands are teaching you to recognise them with your eyes, your ears and your emotions.",
+   "why": "Sound logos and identity refreshes are cheap ways to stay memorable in crowded categories.",
+   "details": [
+    "These are from the afaqs marketing news page; open the individual articles for details."
+   ],
+   "sources": [
+    {
+     "name": "afaqs: Marketing",
+     "url": "https://www.afaqs.com/news/mktg"
+    }
+   ]
+  },
+  {
+   "id": "fuze-taco-bell",
+   "category": "brands",
+   "title": "Fuze Tea comes to India via McDonald's; Taco Bell tries a fan-voted taco",
+   "scene": "launch",
+   "labels": [
+    "Fuze Tea",
+    "Taco Bell 10 Dec"
+   ],
+   "simple": "Coca-Cola is bringing Fuze Tea to India through a McDonald's partnership, reported on 7 December. Taco Bell will launch the Cheesy Double Decker Taco in India from 10 December after a fan vote, with a Diljit Dosanjh tie-up.",
+   "remember": "Let the crowd choose the menu, then ask a pop star to say \"try it\".",
+   "why": "Partnerships and fan voting lower the risk of launching new products.",
+   "details": [
+    "Details are from afaqs headlines; verify specifics before relying on them."
+   ],
+   "sources": [
+    {
+     "name": "afaqs: Marketing",
+     "url": "https://www.afaqs.com/news/mktg"
+    }
+   ]
+  },
+  {
+   "id": "indigo-kl-sg",
+   "category": "tech",
+   "title": "IndiGo adds Delhi–Kuala Lumpur and more Singapore flights",
+   "scene": "launch",
+   "labels": [
+    "Delhi–KL",
+    "From 20 Dec"
+   ],
+   "simple": "IndiGo will start daily non-stop Delhi–Kuala Lumpur flights and add more Delhi–Singapore frequency from 20 December, ahead of the year-end holidays.",
+   "remember": "More seats to the beach, just when everyone wants a beach.",
+   "why": "More routes raise competition and can pull fares down on popular holiday sectors.",
+   "details": [
+    "The announcement was made on 20 November."
+   ],
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/industry/aviation/indigo-expands-southeast-asia-flights-from-delhi-ahead-of-year-end-holidays-126112000098_1.html"
+    }
+   ]
+  },
+  {
+   "id": "navi-mumbai-flights",
+   "category": "policy",
+   "title": "IndiGo and Air India to move flights to Navi Mumbai airport",
+   "scene": "factory",
+   "labels": [
+    "Navi Mumbai",
+    "12 intl flights"
+   ],
+   "simple": "IndiGo and the Air India Group plan to shift some flights from Mumbai's main airport to the new Navi Mumbai airport. Air India Express is set to start four daily domestic flights from there in December. IndiGo's 12 daily international departures are planned to move between February and July 2027.",
+   "remember": "Mumbai is getting a second front door so the first one stops being jammed.",
+   "why": "A second airport can ease congestion and open new job and real-estate clusters.",
+   "details": [
+    "Schedules can change; check airline announcements."
+   ],
+   "sources": [
+    {
+     "name": "Swarajya",
+     "url": "https://swarajyamag.com/news-brief/indigo-and-air-india-group-to-shift-12-international-flights-to-navi-mumbai-airport-from-december-2026"
+    },
+    {
+     "name": "ChannelIAM",
+     "url": "https://en.channeliam.com/2026/10/26/indigo-air-india-navi-mumbai-airport-flights/"
+    }
+   ]
+  },
+  {
+   "id": "jio-airtel-ai-bundles",
+   "category": "tech",
+   "title": "Jio and Airtel bundle AI tools to keep customers",
+   "scene": "phone",
+   "labels": [
+    "Google AI Pro",
+    "Perplexity Pro"
+   ],
+   "simple": "Jio offers eligible users 18 months of Google AI Pro, and Airtel offers 12 months of Perplexity Pro to mobile, broadband and DTH customers. The aim is to reduce churn (customers leaving).",
+   "remember": "Buy a SIM and get a free AI tutor, like a free notebook with every pen.",
+   "why": "Telecom firms are becoming AI gatekeepers, and bundles shape what AI tools millions of Indians try first.",
+   "details": [
+    "Reliance said Jio and Reliance will invest ₹10 lakh crore over seven years in AI.",
+    "Accenture and Jio plan a joint company for autonomous AI.",
+    "An Opensignal report (Nov 2026) said Jio led on 5G download speed and Airtel on upload."
+   ],
+   "sources": [
+    {
+     "name": "Whalesbook",
+     "url": "https://www.whalesbook.com/news/English/telecom/Jio-And-Airtel-Use-AI-Bundles-To-Drive-User-Loyalty/6abc9a715aacb956d085b298"
+    },
+    {
+     "name": "DD News",
+     "url": "https://ddnews.gov.in/en/reliance-and-jio-to-invest-rs-10-lakh-crore-over-seven-years-for-indias-ai-transformation-mukesh-ambani/"
+    }
+   ]
+  },
+  {
+   "id": "accenture-jio-ai",
+   "category": "tech",
+   "title": "Accenture and Jio plan a new company for autonomous AI",
+   "scene": "handshake",
+   "labels": [
+    "Accenture × Jio",
+    "Equal partners"
+   ],
+   "simple": "Accenture and Jio have agreed to set up a new equal-partnership company to take autonomous AI solutions global, initially targeting telecom, retail and energy.",
+   "remember": "A consulting giant and a telecom giant are starting an AI side business together.",
+   "why": "It signals Indian firms are building AI products for export.",
+   "details": [
+    "Terms and timelines were not detailed in the search snippet; read the full report."
+   ],
+   "sources": [
+    {
+     "name": "TelecomTalk",
+     "url": "https://telecomtalk.info/accenture-jio-company-autonomous-ai-solutions-global/1014826/"
+    }
+   ]
+  },
+  {
+   "id": "ev-3-lakh",
+   "category": "markets",
+   "title": "Electric car sales cross 3 lakh in a year for the first time",
+   "scene": "factory",
+   "labels": [
+    "EV 3 lakh+",
+    "Tata ~40%"
+   ],
+   "simple": "Reports say India's electric passenger vehicle sales crossed 300,000 units in calendar 2026 for the first time. Tata Motors holds about 40% of the market, Mahindra about 23% and Maruti about 4%.",
+   "remember": "EVs went from \"rare sight\" to \"oh, another one\" on Indian roads.",
+   "why": "The shift opens jobs in batteries and charging, and challenges petrol-focused suppliers.",
+   "details": [
+    "Registrations rose about 86.6% in the first eleven months, per a 4 December analysis.",
+    "Sources differ on exact counts, so treat figures as approximate."
+   ],
+   "sources": [
+    {
+     "name": "Autocar India",
+     "url": "https://www.autocarindia.com/car-news/annual-ev-sales-cross-3-lakh-mark-for-the-first-time-in-2026-441297"
+    }
+   ]
+  },
+  {
+   "id": "sebi-nri-kyc",
+   "category": "policy",
+   "title": "SEBI lets NRIs finish KYC from abroad by video call",
+   "scene": "regulator",
+   "labels": [
+    "SEBI",
+    "NRI KYC"
+   ],
+   "simple": "From 3 December, NRIs and OCIs in FATF-compliant countries can complete SEBI digital KYC (identity checks for investing) from abroad by video call. SEBI also revised commodity derivative margins from 1 December.",
+   "remember": "Investing in India without booking a flight to prove who you are.",
+   "why": "Easier KYC can bring more NRI money into Indian markets.",
+   "details": [
+    "The NRI circular was issued on 4 November 2026.",
+    "KYC done earlier stays under old rules."
+   ],
+   "sources": [
+    {
+     "name": "ANI",
+     "url": "https://aninews.in/news/business/sebi-revises-minimum-margin-requirements-for-commodity-derivatives-new-norms-effective-december-120261117190112/"
+    },
+    {
+     "name": "Investmates",
+     "url": "https://investmates.io/blog/sebi-digital-kyc-nri"
+    }
+   ]
+  },
+  {
+   "id": "fmcg-rally",
+   "category": "markets",
+   "title": "FMCG shares hit a three-month high as crude falls",
+   "scene": "market-up",
+   "labels": [
+    "Nifty FMCG +2.6%",
+    "HUL +4%"
+   ],
+   "simple": "In a late-November session the Nifty FMCG index rose about 2.6% to a three-month high. HUL rose about 4%, Tata Consumer about 3.9%, ITC about 3% and Nestle India about 2.1%, helped by foreign buying and lower crude.",
+   "remember": "When fuel gets cheaper, the soap and biscuit sellers smile first.",
+   "why": "Cheaper crude cuts packaging and transport costs for FMCG firms.",
+   "details": [
+    "This is from late November, not today."
+   ],
+   "sources": [
+    {
+     "name": "Kotak Neo",
+     "url": "https://www.kotakneo.com/news/sectors/fmcg-stocks-hit-three-month-high-as-hul-tata-consumer-itc-rally-amid-foreign-buying-and-lower-crude/"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What is the RBI repo rate after the 4 December policy?",
+   "options": [
+    "5.50%",
+    "5.75%",
+    "6.00%",
+    "6.50%"
+   ],
+   "answer": 2,
+   "explain": "The RBI raised it by 50 bps from 5.50% to 6.00%."
+  },
+  {
+   "q": "Which index led the Sensex rally on 7 December?",
+   "options": [
+    "Nifty IT",
+    "Nifty FMCG",
+    "Nifty Bank",
+    "Nifty Auto"
+   ],
+   "answer": 0,
+   "explain": "Nifty IT rose about 4.6%."
+  },
+  {
+   "q": "Which company announced about 340 corporate job cuts?",
+   "options": [
+    "Blinkit",
+    "Instamart",
+    "Zepto",
+    "Nykaa"
+   ],
+   "answer": 1,
+   "explain": "Instamart reportedly cut about 340 corporate and support roles."
+  },
+  {
+   "q": "Who took over Royal Enfield in 2000 and turned it around?",
+   "options": [
+    "Siddhartha Lal",
+    "Ratan Tata",
+    "Mukesh Ambani",
+    "Anand Mahindra"
+   ],
+   "answer": 0,
+   "explain": "Siddhartha Lal of Eicher took over and kept Royal Enfield going."
+  },
+  {
+   "q": "What do anchor investors do in an IPO?",
+   "options": [
+    "Buy shares a day before the public issue opens",
+    "Sell shares after listing",
+    "Set the RBI repo rate",
+    "Print the prospectus"
+   ],
+   "answer": 0,
+   "explain": "Large institutions buy before the issue opens, as in Travelstack's ₹298 crore."
+  }
+ ]
+}

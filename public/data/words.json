@@ -183,5 +183,18 @@
   "simple": "ARPU means Average Revenue Per User: total revenue divided by the number of users. Telecom firms track it.",
   "example": "If a chai stall earns ₹1,000 from 50 customers, ARPU is ₹20 per customer.",
   "whyNow": "Reports expect Jio, Airtel and Vi to raise plan prices 12–15%, which would lift ARPU."
+ },
+ {
+  "id": "anchor-investor",
+  "word": "Anchor investor",
+  "scene": "ipo",
+  "labels": [
+   "Buys before IPO",
+   "₹298 cr"
+  ],
+  "added": "2026-12-08",
+  "simple": "A large institution, like a mutual fund, that is allowed to buy IPO shares a day before the issue opens to the public.",
+  "example": "It is the first guest who sits at the party so others feel it is safe to enter.",
+  "whyNow": "Travelstack reportedly raised ₹298 crore from anchors before its IPO, and Fibe's anchor bidding is on 9 December."
  }
 ]
