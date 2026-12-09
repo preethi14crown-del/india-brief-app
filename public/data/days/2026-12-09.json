@@ -1,0 +1,626 @@
+{
+  "date": "2026-12-09",
+  "summary": [
+    "The Sensex edged lower and the rupee hit a one-week high as markets await the US Fed.",
+    "Oyo's parent and Atomberg set IPO prices, while Navi and slice raise $100 million each.",
+    "Modi's four-nation tour begins with US and EU trade deals in focus."
+  ],
+  "marketMood": {
+    "mood": "flat",
+    "text": "Sensex about 84,407 (−71 pts) at the close on Tue 8 Dec 2026; Nifty near 25,900 (reports differ slightly)."
+  },
+  "featuredLegend": "titan",
+  "featuredWord": "down-round",
+  "stories": [
+    {
+      "id": "markets-flat-dec8",
+      "category": "markets",
+      "title": "Sensex slips a hair as the market waits for the Fed",
+      "scene": "market-down",
+      "labels": [
+        "Sensex ~84,407",
+        "Profit booking"
+      ],
+      "simple": "On Tuesday 8 December the Sensex ended a little lower, at about 84,407 (down roughly 71 points), after two days of gains. Traders booked profits (sold shares to lock in gains) and waited for the US Federal Reserve's interest rate decision. Reports differ slightly on the exact Nifty close, but it stayed near 25,900.",
+      "remember": "Like a cricket crowd going quiet just before the last ball: nobody wants to make a big move until the umpire (the Fed) signals.",
+      "why": "Small moves before big global events show how much Indian markets watch US rates, which can pull foreign money in or out.",
+      "details": [
+        "Figures vary between news reports, so treat the Nifty level as approximate.",
+        "One analyst note called 26,100 a key hurdle for the Nifty.",
+        "The Fed decision lands in India's early hours of 10 December."
+      ],
+      "sources": [
+        {
+          "name": "NewsMobile",
+          "url": "https://www.newsmobile.in/business/sensex-ends-lower-nifty-closes-higher-as-markets-remain-cautious/"
+        },
+        {
+          "name": "The Reader",
+          "url": "https://thereader.ai/news/market/nifty-outlook-for-december-9-26100-remains-key-hurdle-ahead-of-fed-rate-decision-6b1823ba9b9280974b639ff2"
+        }
+      ]
+    },
+    {
+      "id": "rupee-oneweek-high",
+      "category": "economy",
+      "title": "Rupee hits a one-week high as oil falls below $90",
+      "scene": "oil-global",
+      "labels": [
+        "₹92.54/$",
+        "Brent <$90"
+      ],
+      "simple": "The rupee closed at 92.54 per US dollar on 8 December, its best close in a week. Brent crude (the global oil price benchmark) slipped below $90 a barrel. India imports most of its oil and pays in dollars, so cheaper oil means fewer dollars needed.",
+      "remember": "Oil is the family's biggest monthly bill, paid in dollars. When the bill shrinks, the rupee breathes easier.",
+      "why": "A steadier rupee helps importers, airlines and anyone planning foreign travel or study, and eases pressure on inflation.",
+      "details": [
+        "Foreign fund inflows and dollar sales by exporters also helped.",
+        "Early in the day the rupee had risen 24 paise to 92.48.",
+        "Foreign outflows and weak equities capped the gains."
+      ],
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://business-standard.com/amp/economy/news/rupee-hits-one-week-closing-high-of-92-54-on-inflows-lower-crude-prices-126120801121_1.html"
+        },
+        {
+          "name": "Daily Pioneer",
+          "url": "https://dailypioneer.com/business/rupee-gains-24-paise-92-48-against-us-dollar-crude-oil-prices-ease"
+        }
+      ]
+    },
+    {
+      "id": "fed-decision-watch",
+      "category": "global",
+      "title": "All eyes on the US Fed: why its decision moves your rupee",
+      "scene": "oil-global",
+      "labels": [
+        "US Fed",
+        "9 Dec (US time)"
+      ],
+      "simple": "The US central bank, the Federal Reserve, announces its rate decision on 9 December US time, around 12:30 am IST on 10 December. When US rates are high, global investors may move money from India to US bonds, which can weaken the rupee and shares.",
+      "remember": "Think of India as a shop and foreign funds as shoppers. If the US shop offers a better discount (higher interest), shoppers may walk across the road.",
+      "why": "It affects your education loan costs, the price of imports and the share prices in your investments.",
+      "details": [
+        "Analysts also point to bond yields and gold as things to watch.",
+        "Some previews say hike risk is on the table; the result was not known when this was written."
+      ],
+      "sources": [
+        {
+          "name": "Axis Direct",
+          "url": "https://www.axisdirect.in/blogs/us-fed-rate-decision-dec-9-will-a-hike-shake-sensex-rupee-and-fpi-flows"
+        },
+        {
+          "name": "Goodreturns",
+          "url": "https://www.goodreturns.in/news/us-fed-meeting-date-time-will-interest-rates-rise-in-december-2026-check-key-expectations-impacts-1552139.html"
+        }
+      ]
+    },
+    {
+      "id": "modi-tour-trade",
+      "category": "policy",
+      "title": "Modi's 4-nation tour: US trade deal and EU pact in focus",
+      "scene": "people-map",
+      "labels": [
+        "Dec 10–17",
+        "US + EU deals"
+      ],
+      "simple": "Prime Minister Modi starts an eight-day tour on 10 December: Czech Republic, Canada, the US (G20 summit in Miami, 14–15 Dec) and Belgium. Commerce minister Piyush Goyal said on 8 December the India–US trade deal could be done in coming days, but India does not negotiate with deadlines. One report says the India–EU trade deal may be signed in Brussels around 16 December; that is expected, not confirmed.",
+      "remember": "A trade deal is a giant menu negotiation: each country says which dishes it will sell cheaper to the other.",
+      "why": "Trade deals decide tariffs on what India exports (textiles, gems, IT) and what Indian shoppers can buy more cheaply.",
+      "details": [
+        "Goyal said India has only shared an 'intention' to buy US goods, not a $500 billion commitment.",
+        "Reports say India offered no duty cuts on items like rice, wheat, dairy or sugar."
+      ],
+      "sources": [
+        {
+          "name": "Nation Press",
+          "url": "https://www.nationpress.com/business/india-us-trade-deal-nears-finish-line-goyal"
+        },
+        {
+          "name": "ANI News",
+          "url": "https://www.aninews.in/news/world/asia/pm-modi-to-embark-on-four-nation-visit-focus-on-trade-investment-g20-summit-in-us20261207185356/"
+        },
+        {
+          "name": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/india/pm-modi-to-begin-four-nation-tour-on-december-10-india-eu-mega-trade-deal-expected-to-be-signed-on-december-16"
+        }
+      ]
+    },
+    {
+      "id": "sebi-closing-auction",
+      "category": "markets",
+      "title": "SEBI changes how derivatives settle and adds a closing auction",
+      "scene": "regulator",
+      "labels": [
+        "SEBI",
+        "Last 30-min VWAP"
+      ],
+      "simple": "New SEBI rules reported to start from 7 December add a closing-auction session for certain shares and change expiry-day trading windows. For derivatives, the final settlement price is based on the volume-weighted average price (VWAP, the average price weighted by how much traded) of the last 30 minutes, not just the last trade.",
+      "remember": "Instead of judging a whole match by the last ball, they now judge by the last over's average.",
+      "why": "It aims to make closing prices harder to manipulate, which matters for anyone trading futures and options.",
+      "details": [
+        "Details come from a secondary news site; check sebi.gov.in for the official circular.",
+        "Separate changes to KYC for NRIs were also reported this month."
+      ],
+      "sources": [
+        {
+          "name": "BizzBuzz",
+          "url": "https://www.bizzbuzz.news/markets/stock-market/sebi-new-fo-rules-from-december-7-how-trading-timings-and-expiry-settlement-will-change-1419372"
+        },
+        {
+          "name": "Business League",
+          "url": "https://www.businessleague.in/sebi-to-introduce-closing-auction-and-new-settlement-rules-from/"
+        }
+      ]
+    },
+    {
+      "id": "oyo-prism-ipo",
+      "category": "startups",
+      "title": "Oyo's parent PRISM sets IPO price at ₹12–13",
+      "scene": "ipo",
+      "labels": [
+        "₹3,350 cr IPO",
+        "~$2.5 bn value"
+      ],
+      "simple": "PRISM, the parent of hotel brand Oyo, set its IPO price band at ₹12–13 per share. It wants to raise ₹3,350 crore through fresh shares, valuing the company at about ₹22,957 crore (roughly $2.5 billion) at the top of the band. The issue opens 11 December and closes 15 December.",
+      "remember": "Oyo is the friend who shrinks his own price tag to get picked: the IPO is about half the ₹6,650 crore size once planned.",
+      "why": "A big consumer-tech IPO tests whether investors will still pay up for hospitality startups.",
+      "details": [
+        "Minimum bid is 1,153 shares (about ₹14,989 at the top price).",
+        "One report says listing is expected on 18 December.",
+        "The issue is entirely fresh shares, with no offer for sale."
+      ],
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/news/oyo-parent-prism-fixes-ipo-price-band-at-rs-12-13-per-share-issue-to-open-on-dec-11-12872469"
+        },
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/ipos/oyo-parent-prism-sets-ipo-price-band-rs-3350-crore-offer-opens-11-december/"
+        }
+      ]
+    },
+    {
+      "id": "atomberg-ipo",
+      "category": "startups",
+      "title": "Atomberg, the fan maker, opens its IPO on 11 December",
+      "scene": "ipo",
+      "labels": [
+        "₹120–127 band",
+        "₹1,329 cr issue"
+      ],
+      "simple": "Atomberg, known for energy-saving BLDC ceiling fans, set a price band of ₹120–127. The ₹1,329 crore issue mixes ₹425 crore of new shares with an offer for sale (existing investors selling) of about ₹904 crore. It values the company near ₹6,969 crore.",
+      "remember": "Fans that sip electricity like a straw instead of gulping it like a bucket.",
+      "why": "It shows how an Indian D2C-style hardware brand beats older fan makers on features, and now goes public.",
+      "details": [
+        "One lot is 118 shares (about ₹14,986).",
+        "About ₹130 crore of the new money goes to brand building and marketing.",
+        "Reports say the co-founders are not selling in the offer."
+      ],
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/news/atomberg-sets-ipo-price-band-at-rs-120-127-eyes-rs-6969-cr-valuation-12876353"
+        },
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/ipos/atomberg-ipo-opens-on-11-december-at-120-127-price-band-with-1329-crore-offer-and-9-percent-employee-discount/"
+        }
+      ]
+    },
+    {
+      "id": "ipo-rush-inc-veritas",
+      "category": "markets",
+      "title": "IPO rush: InCred and Veritas Finance open as Travelstack sees weak retail demand",
+      "scene": "ipo",
+      "labels": [
+        "InCred ~₹1,494 cr",
+        "Veritas ₹1,184 cr"
+      ],
+      "simple": "An IPO tracker lists InCred Holdings (about ₹1,494 crore) and Veritas Finance (₹1,184 crore) bidding from 9 to 11 December. Another report says FabHotels parent Travelstack's ₹662.65 crore IPO was only 65% subscribed in the afternoon of its last day, with retail investors bidding for just 41% of their share.",
+      "remember": "An IPO is a party invitation: when fewer ordinary guests turn up, the host looks nervous.",
+      "why": "Retail demand signals how much risk everyday investors will take on new-age companies.",
+      "details": [
+        "Details vary across sources, so check the offer documents.",
+        "Institutional buyers fully subscribed their quota in Travelstack."
+      ],
+      "sources": [
+        {
+          "name": "India IPO daily update, 8 Dec",
+          "url": "https://www.indiaipo.in/daily-reporter/india-ipo-daily-market-ipo-updates-08th-december-2026"
+        },
+        {
+          "name": "Inc42 IPO tracker",
+          "url": "https://inc42.com/features/indian-startup-ipo-tracker-2026/"
+        }
+      ]
+    },
+    {
+      "id": "navi-series-b",
+      "category": "startups",
+      "title": "Navi raises $100M Series B led by Elevation and Prosus",
+      "scene": "money-in",
+      "labels": [
+        "Navi",
+        "$100M"
+      ],
+      "simple": "Fintech company Navi closed a $100 million Series B round led by Elevation Capital and Prosus. Elevation joins as a new institutional investor, and the round follows Prosus's $100 million investment announced in August.",
+      "remember": "Investors pour fuel into the tank, hoping the car (Navi) reaches the highway of profits.",
+      "why": "Fresh money into lending and payments apps shows investors still back Indian fintech.",
+      "details": [
+        "A Series B is a later funding round, after seed and Series A.",
+        "Eight funding rounds were announced in India on 8 December."
+      ],
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/companies/start-ups/navi-raises-100-mn-in-series-b-round-led-by-elevation-capital-prosus-126120800410_1.html"
+        },
+        {
+          "name": "StartupTalky",
+          "url": "https://startuptalky.com/news/daily-indian-funding-roundup-key-news-8-december-2026/"
+        }
+      ]
+    },
+    {
+      "id": "slice-down-round",
+      "category": "startups",
+      "title": "slice raises $100M, but at a valuation far below its peak",
+      "scene": "money-in",
+      "labels": [
+        "slice",
+        "~$570M value"
+      ],
+      "simple": "slice raised $100 million in two tranches (parts), with the second priced at about ₹5,300 crore (roughly $570 million). One outlet says that is 54% below its earlier $1.25 billion valuation. Reports note completion of one tranche needs regulatory and shareholder approvals.",
+      "remember": "Like selling your phone for less than you paid, but still getting cash to buy a better one.",
+      "why": "Many Indian startups raised at very high valuations in 2021; resets show the market is pricing them more carefully.",
+      "details": [
+        "Valuation figures differ across outlets ($450–470M for the first tranche in one report).",
+        "slice describes plans to build an AI-native bank."
+      ],
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/slice-raises-100-mn-at-570-mn-valuation-to-build-ai-native-bank/"
+        },
+        {
+          "name": "Particle",
+          "url": "https://particle.news/story/slice-raises-100-million-at-5300-crore-valuation-to-build-ainative-bank"
+        }
+      ]
+    },
+    {
+      "id": "bharat-forge-amca",
+      "category": "policy",
+      "title": "Bharat Forge-led group reportedly wins ₹15,000 cr stealth jet deal",
+      "scene": "factory",
+      "labels": [
+        "AMCA jets",
+        "₹15,000 cr"
+      ],
+      "simple": "A consortium led by Bharat Forge reportedly won the contract to build prototypes of India's AMCA (Advanced Medium Combat Aircraft) stealth fighter, worth about ₹15,000 crore. It would build five prototypes in around four years. The shares jumped about 8.6% during trading on the news. This is based on reports; I did not see an official announcement.",
+      "remember": "A car-parts maker getting the keys to build the country's most advanced fighter jet.",
+      "why": "Private companies entering defence manufacturing means new jobs and a new category of Indian industry leaders.",
+      "details": [
+        "Reported to have beaten Tata Advanced Systems and an L&T-led group.",
+        "Reports disagree on partner stakes (BEML and Data Patterns also named)."
+      ],
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/bharat-forge-led-group-wins-bid-to-make-india-fighter-jet-models"
+        },
+        {
+          "name": "Daily Pioneer",
+          "url": "https://dailypioneer.com/business/bharat-forge-led-group-wins-rs-15000-crore-contract-to-build-indias-stealth-fighter"
+        }
+      ]
+    },
+    {
+      "id": "instamart-340-cuts",
+      "category": "startups",
+      "title": "Instamart trims about 340 jobs in a restructuring",
+      "scene": "money-out",
+      "labels": [
+        "−340 jobs",
+        "Instamart"
+      ],
+      "simple": "Swiggy's quick-commerce arm Instamart is reportedly cutting about 340 roles, mostly corporate and support jobs, to streamline work and speed up decisions. Reports say severance and health cover until May 2027 are offered. Swiggy had not formally confirmed it in the reports I saw.",
+      "remember": "Fewer cooks in the office kitchen, while the delivery bikes keep zooming.",
+      "why": "Quick commerce is shifting from growing at any cost to making each order profitable, which changes hiring.",
+      "details": [
+        "Rivals include Blinkit, Zepto, Flipkart Minutes and Amazon Now.",
+        "Some outlets link the cuts to generative AI adoption."
+      ],
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/swiggy-instamart-lays-off-340-employees-amid-organisational-restructuring/"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/11/swiggy-instamart-let-go-over-300-employees-ai-led-restructuring-move"
+        }
+      ]
+    },
+    {
+      "id": "bigbasket-bbdaily",
+      "category": "startups",
+      "title": "BigBasket shuts bbDaily subscriptions in 18 cities from 11 December",
+      "scene": "delivery-race",
+      "labels": [
+        "bbDaily",
+        "18 cities"
+      ],
+      "simple": "Tata Digital's BigBasket will end its bbDaily subscription service (daily milk and grocery delivery) in 18 cities from 11 December as it moves towards quick commerce.",
+      "remember": "The morning milk-packet subscription gives way to the 10-minute snack run.",
+      "why": "It shows consumers' habits are moving from planned deliveries to instant ones.",
+      "details": [
+        "Storyboard18 reported the news; BigBasket is owned by Tata Digital."
+      ],
+      "sources": [
+        {
+          "name": "Storyboard18",
+          "url": "https://www.storyboard18.com/brand-marketing/bigbasket-shuts-down-bbdaily-subscription-service-across-18-cities-ws-l-116271.htm"
+        }
+      ]
+    },
+    {
+      "id": "spicejet-raise",
+      "category": "startups",
+      "title": "SpiceJet says money problems hurt operations, plans ₹5,500 cr raise",
+      "scene": "money-out",
+      "labels": [
+        "SpiceJet",
+        "₹5,500 cr raise"
+      ],
+      "simple": "SpiceJet said financial constraints are behind its operational problems and repeated plans to raise up to ₹5,500 crore. This came after its statutory auditor resigned, which the airline disclosed on 7 December.",
+      "remember": "A plane with a full tank of problems and an empty wallet.",
+      "why": "Airline fares and choices depend on carriers staying financially healthy.",
+      "details": [
+        "The auditor resignation was disclosed on 7 December per the report."
+      ],
+      "sources": [
+        {
+          "name": "Storyboard18",
+          "url": "https://storyboard18.com/brand-marketing/spicejet-blames-financial-constraints-for-operational-hurdles-ws-l-116312.htm"
+        }
+      ]
+    },
+    {
+      "id": "tata-air-india-23000",
+      "category": "economy",
+      "title": "Tata Sons reportedly clears ₹23,000 cr for Air India",
+      "scene": "money-in",
+      "labels": [
+        "Air India",
+        "₹23,000 cr"
+      ],
+      "simple": "A report dated 1 December says Tata Sons approved ₹23,000 crore for Air India amid widening losses, part of a larger infusion of over ₹29,000 crore for Tata Group companies. It also said the Tata Sons board cleared moving ahead with listing the holding company.",
+      "remember": "The parent keeps topping up the airline's piggy bank while it learns to fly profitably.",
+      "why": "How much money Tata pumps in shapes Air India's fleet, service and fares.",
+      "details": [
+        "This is from a news report citing sources, not a company statement."
+      ],
+      "sources": [
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/latest/corporate/story/tata-sons-clears-rs23000-crore-for-air-india-amid-widening-losses-report-570476-2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "asian-paints-media-review",
+      "category": "brands",
+      "title": "Asian Paints may put its media mandate up for review",
+      "scene": "campaign",
+      "labels": [
+        "Asian Paints",
+        "Media review"
+      ],
+      "simple": "Storyboard18 reports, citing sources, that Asian Paints' integrated media mandate (the deal with an agency to plan and buy its advertising) is up for review. The publication said it had asked the company for comment and I did not see a reply.",
+      "remember": "Even the biggest brand sometimes checks whether it has the best seat in the cinema.",
+      "why": "Media reviews can move crores of ad money and decide which agencies grow.",
+      "details": [
+        "This is an unconfirmed report, not a company announcement."
+      ],
+      "sources": [
+        {
+          "name": "Storyboard18",
+          "url": "https://www.storyboard18.com/agency-news/asian-paints-considers-media-review-for-integrated-mandate-ws-l-116341.htm"
+        }
+      ]
+    },
+    {
+      "id": "taco-bell-diljit",
+      "category": "brands",
+      "title": "Taco Bell swaps tacos between India and the US with Diljit",
+      "scene": "campaign",
+      "labels": [
+        "Diljit Dosanjh",
+        "Taco swap"
+      ],
+      "simple": "Taco Bell's first Global Taco Exchange starts 10 December. Indian fans voted to bring the US Cheesy Double Decker Taco to India, while India's Butter Chicken Taco goes on sale in the US. Singer Diljit Dosanjh is the global taco ambassador.",
+      "remember": "Samosa-for-burger diplomacy, but with tacos.",
+      "why": "A fan-voted limited-time menu is a cheap way to create buzz and test demand.",
+      "details": [
+        "One report gives ₹149 for the vegetarian variant in India.",
+        "Simultaneous events in New Delhi and New York are planned for 11 December."
+      ],
+      "sources": [
+        {
+          "name": "afaqs",
+          "url": "https://www.afaqs.com/news/mktg/diljit-dosanjh-joins-taco-bell-for-india-us-taco-exchange-12865500"
+        },
+        {
+          "name": "Taco Bell",
+          "url": "https://www.tacobell.com/newsroom/two-global-fan-favorite-tacos-one-fan-decision"
+        }
+      ]
+    },
+    {
+      "id": "aeroplane-rice-rashmika",
+      "category": "brands",
+      "title": "Aeroplane Rice signs Rashmika Mandanna as it moves beyond rice",
+      "scene": "campaign",
+      "labels": [
+        "Rashmika",
+        "Aeroplane Rice"
+      ],
+      "simple": "Aeroplane Rice & FMCG named actor Rashmika Mandanna its brand ambassador. The brand is growing from rice into staples like atta, salt, sooji, sugar, besan and maida.",
+      "remember": "From the rice bag to the whole kitchen shelf, with a star as the guide.",
+      "why": "Celebrity faces help older brands stretch into new product categories.",
+      "details": [
+        "Reports say a campaign, 'Aeroplane Khao… Udd Jao!', follows soon.",
+        "Financial terms were not disclosed."
+      ],
+      "sources": [
+        {
+          "name": "exchange4media",
+          "url": "https://www.exchange4media.com/industry-briefing-news/rashmika-mandanna-becomes-brand-ambassador-for-aeroplane-rice-fmcg-160924.html"
+        },
+        {
+          "name": "Social Samosa",
+          "url": "https://www.socialsamosa.com/industry-updates/aeroplane-rice-fmcg-rashmika-mandanna-brand-ambassador-12846162"
+        }
+      ]
+    },
+    {
+      "id": "lt-realty-rebrand",
+      "category": "brands",
+      "title": "L&T Realty unveils a premium new identity",
+      "scene": "launch",
+      "labels": [
+        "L&T Realty",
+        "New identity"
+      ],
+      "simple": "L&T Realty launched a new brand identity, 'Emotion Meets Engineering', for a premium and luxury image. It includes a brand film, new website, a coffee-table book, a signature fragrance and a sound identity. It runs in Mumbai, Gurugram, Delhi NCR and Bengaluru.",
+      "remember": "A builder that now has its own perfume and its own jingle.",
+      "why": "Real-estate brands now compete on feel and trust, not only price.",
+      "details": [
+        "The blue dash in the wordmark is central to the design."
+      ],
+      "sources": [
+        {
+          "name": "exchange4media",
+          "url": "https://www.exchange4media.com/industry-briefing-news/lt-realty-unveils-new-brand-avatar-161032.html"
+        },
+        {
+          "name": "MediaNews4U",
+          "url": "https://www.medianews4u.com/lt-realty-unveils-new-brand-identity-with-emotion-meets-engineering-positioning/"
+        }
+      ]
+    },
+    {
+      "id": "accenture-jio-ai",
+      "category": "tech",
+      "title": "Accenture and Jio form a $480M autonomous-AI company",
+      "scene": "phone",
+      "labels": [
+        "$480M",
+        "50:50 JV"
+      ],
+      "simple": "Accenture and Jio Platforms will each put in $240 million to create an equally owned company building autonomous AI for businesses. It will first serve US and Europe customers in telecom, retail and energy, starting with Reliance group operations. It is expected to be operational by mid-to-late 2027.",
+      "remember": "Hiring a robot manager for company back-offices.",
+      "why": "More AI-run processes could change what entry-level jobs look like.",
+      "details": [
+        "Senthil Ramani is expected to be CEO."
+      ],
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/accenture-jio-to-form-new-company-with-480-mn-investment-for-ai-led-autonomous-offerings"
+        },
+        {
+          "name": "AI Magazine",
+          "url": "https://aimagazine.com/news/why-accenture-and-jio-built-a-us-480m-autonomous-ai-firm"
+        }
+      ]
+    },
+    {
+      "id": "ev-november",
+      "category": "economy",
+      "title": "EVs pass 10% share of India's vehicle sales in 2026",
+      "scene": "factory",
+      "labels": [
+        "10.4% share",
+        "3.45 lakh EVs"
+      ],
+      "simple": "Dealer body FADA says EV retail sales (all types) were about 3.45 lakh in November, up about 51% from a year earlier, and EV penetration crossed 10.4% across January–November 2026. In cars, Tata Motors leads with about 40% of tracked sales, followed by Mahindra and MG.",
+      "remember": "One in every ten vehicles now runs on a plug.",
+      "why": "Carmakers, battery makers and charging firms all chase this growth.",
+      "details": [
+        "Different trackers give different totals, so don't compare them directly.",
+        "Sales dipped about 3% from October in one report."
+      ],
+      "sources": [
+        {
+          "name": "Autocar Professional",
+          "url": "https://www.autocarpro.in/news/electric-car-sales-nearly-double-in-november-cross-3-lakh-units-in-2026-136269"
+        },
+        {
+          "name": "DD India",
+          "url": "https://ddindia.co.in/2026/12/indias-ev-retail-sales-rise-51-in-november-penetration-crosses-10-in-2026-fada/"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What is the IPO price band set by Oyo's parent PRISM?",
+      "options": [
+        "₹120–127",
+        "₹12–13",
+        "₹170–179",
+        "₹1,200–1,300"
+      ],
+      "answer": 1,
+      "explain": "PRISM set ₹12–13 per share for its ₹3,350 crore IPO."
+    },
+    {
+      "q": "Where did the rupee close on 8 December?",
+      "options": [
+        "About 87.76 per dollar",
+        "About 92.54 per dollar",
+        "About 104.7 per dollar",
+        "About 84.4 per dollar"
+      ],
+      "answer": 1,
+      "explain": "It closed at a one-week high of 92.54 per US dollar."
+    },
+    {
+      "q": "Which company's group reportedly won the AMCA stealth jet prototype deal?",
+      "options": [
+        "Bharat Forge-led group",
+        "Tata Advanced Systems",
+        "L&T",
+        "Atomberg"
+      ],
+      "answer": 0,
+      "explain": "Reports say a Bharat Forge-led group won, beating Tata Advanced Systems and an L&T-led group."
+    },
+    {
+      "q": "Who made watches mainstream in India's 1980s market by taking on the government-owned HMT, in today's legend?",
+      "options": [
+        "Titan",
+        "Timex",
+        "Casio",
+        "Fastrack alone"
+      ],
+      "answer": 0,
+      "explain": "Titan, a Tata and TIDCO venture, launched stylish quartz watches in 1987."
+    },
+    {
+      "q": "What is a 'down round'?",
+      "options": [
+        "Funding at a lower valuation than before",
+        "A round of golf",
+        "An IPO with no shares",
+        "A loan repaid early"
+      ],
+      "answer": 0,
+      "explain": "A down round raises money at a lower company valuation than the previous round, like slice's reported reset."
+    }
+  ]
+}
