@@ -1,0 +1,517 @@
+{
+  "date": "2026-12-10",
+  "summary": [
+    "The RBI raised the repo rate to 6% and inflation is forecast near 6.3%.",
+    "OYO opens a ₹3,350 crore IPO while SpiceJet fights a cash crunch.",
+    "EVs cross 10% of vehicle sales and Modi chases trade deals abroad."
+  ],
+  "marketMood": {
+    "mood": "up",
+    "text": "Sensex about 84,512 (+105 pts) and Nifty about 25,963 (+28 pts) at the close on Wed 9 Dec 2026, ahead of the Fed decision."
+  },
+  "featuredLegend": "paper-boat",
+  "featuredWord": "fresh-issue",
+  "stories": [
+    {
+      "id": "rbi-hike-6pc",
+      "category": "economy",
+      "title": "RBI raises the repo rate by 0.50 points to 6%",
+      "scene": "bank",
+      "labels": [
+        "Repo 6.00%",
+        "+50 bps"
+      ],
+      "simple": "The RBI announced on 4 December that it is raising the repo rate (the interest rate at which banks borrow from the RBI) by 50 basis points, from 5.50% to 6.00%. This follows a 25 basis point hike in October. Retail inflation, the rise in everyday prices, has crossed the RBI's 6% upper comfort limit.",
+      "remember": "Like a parent turning the AC up to slow a toddler who has had too much sugar: the economy is being cooled on purpose.",
+      "why": "Loans like home and car EMIs can become costlier, while fixed deposits may pay a bit more. Brands selling big-ticket items on EMI may feel the pinch.",
+      "details": [
+        "Basis point (bps) means one-hundredth of a percentage point, so 50 bps is 0.5%.",
+        "Sources report the RBI also raised its FY27 GDP growth forecast to 7.5%.",
+        "These figures come from secondary news and education sites; sources differ on the vote split, so check the RBI release for details."
+      ],
+      "sources": [
+        {
+          "name": "Drishti IAS",
+          "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/rbi-monetary-policy-review-december-2026"
+        },
+        {
+          "name": "Angel One",
+          "url": "https://www.angelone.in/news/research/rbi-monetary-policy-review-report-december-2026-repo-rate-hiked-by-50-bps-to-6-growth-and-inflation-projections"
+        }
+      ]
+    },
+    {
+      "id": "markets-dec9-fed",
+      "category": "markets",
+      "title": "Sensex and Nifty inch up as traders wait for the Fed",
+      "scene": "market-up",
+      "labels": [
+        "Sensex 84,512",
+        "Nifty 25,963"
+      ],
+      "simple": "On Wednesday 9 December the Sensex closed at about 84,512, up roughly 105 points, and the Nifty at about 25,963, up 28 points, as investors waited for the US Federal Reserve's rate decision. IT stocks and PSU (government-owned) banks led the gains, while realty and consumer durables lagged. One source gives a slightly different Sensex close of 84,507.89, so treat numbers as approximate.",
+      "remember": "A cricket crowd holding its breath before the last ball: small moves, big nerves.",
+      "why": "US interest rate decisions can pull foreign money in or out of Indian shares, affecting every listed brand's share price.",
+      "details": [
+        "The Sensex moved between about 84,222 and 84,926 during the day.",
+        "The Nifty IT index rose about 1.4% and PSU Bank index about 1.2%.",
+        "Analysts say the Nifty has struggled to cross 26,000."
+      ],
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-9-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bank-stocks-today-ipo-today-126120900085_1.html"
+        },
+        {
+          "name": "HDFC Sky",
+          "url": "https://hdfcsky.com/news/market-close-report-today-december-9-2026-sensex-nifty-end-marginally-higher-ahead-of-fed-rate-decision"
+        }
+      ]
+    },
+    {
+      "id": "rupee-oil-dec9",
+      "category": "economy",
+      "title": "Rupee gains 10 paise to 92.54 as crude eases",
+      "scene": "oil-global",
+      "labels": [
+        "₹92.54/$",
+        "Brent ~$90.5"
+      ],
+      "simple": "The rupee closed at 92.54 per US dollar on 9 December, up 10 paise (a paisa is one-hundredth of a rupee), helped by softer crude oil prices. Brent crude, the global oil benchmark, traded around $90.5 a barrel. Petrol and diesel prices were unchanged, with Delhi petrol listed at ₹102.12 a litre.",
+      "remember": "India buys oil like a family buying cooking gas: when the price drops, the whole household budget breathes easier.",
+      "why": "A stronger rupee and cheaper oil can cool inflation and lower costs for airlines, logistics and FMCG firms.",
+      "details": [
+        "Analysts watch crude, foreign fund flows and the Fed's tone for the rupee.",
+        "Provisional closing figures; reports may differ by a paisa or two."
+      ],
+      "sources": [
+        {
+          "name": "Deccan Herald",
+          "url": "https://www.deccanherald.com/business/markets/rupee-rises-10-paise-to-close-at-9254-against-us-dollar-4247858"
+        },
+        {
+          "name": "ETV Bharat",
+          "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-9-2026-enn26120901043"
+        }
+      ]
+    },
+    {
+      "id": "inflation-nov-preview",
+      "category": "economy",
+      "title": "Retail inflation likely at a 39-month high of about 6.3%",
+      "scene": "people-map",
+      "labels": [
+        "Oct: 6.09%",
+        "Nov est. ~6.3%"
+      ],
+      "simple": "Retail inflation was 6.09% in October, with food inflation at 8.94%. Economists expect the November figure, due on 14 December, to rise to about 6.3%. These are forecasts, not official numbers, from polls and a Union Bank of India note.",
+      "remember": "Your thali costs more: dal, cereals and vegetables are quietly raising the bill.",
+      "why": "High inflation squeezes how much shoppers spend on non-essentials, which hits brands and can keep RBI rates high.",
+      "details": [
+        "Reuters poll of 36 economists expects 6.3%, with a food inflation estimate near 9.2%.",
+        "Official release from MoSPI is scheduled for 14 December."
+      ],
+      "sources": [
+        {
+          "name": "DD News",
+          "url": "https://ddnews.gov.in/en/retail-inflation-rises-to-6-09-percent-in-october-food-inflation-at-8-94-percent-goverment-data/"
+        },
+        {
+          "name": "KNN India",
+          "url": "https://knnindia.co.in/news/newsdetails/economy/indias-retail-inflation-may-remain-above-6-in-second-half-of-fy27-ubi"
+        }
+      ]
+    },
+    {
+      "id": "modi-trade-tour",
+      "category": "policy",
+      "title": "Modi's four-nation tour aims at trade deals with the US, Canada and EU",
+      "scene": "handshake",
+      "labels": [
+        "Czechia-Canada-US-EU",
+        "US deal: final details"
+      ],
+      "simple": "PM Modi began a tour from 10 December covering the Czech Republic, Canada, the US (for the G20 summit) and Belgium. Reports say a first-tranche India-US trade announcement may come around 14-15 December, but nothing is signed yet. The Foreign Secretary said only a few details remain.",
+      "remember": "Like exporters waiting for a wedding date: everything is booked, only the final ceremony is pending.",
+      "why": "Trade deals can lower tariffs on Indian goods such as textiles and cut costs of imported inputs, affecting jobs and prices.",
+      "details": [
+        "Piyush Goyal said farmers and domestic industry would be protected.",
+        "These are expectations, not confirmed outcomes."
+      ],
+      "sources": [
+        {
+          "name": "Business Today",
+          "url": "https://businesstoday.in/latest/economy/story/bt-big-story-from-mother-of-all-deals-to-many-deals-six-days-that-could-reshape-indias-trade-572239-2026-12-10"
+        },
+        {
+          "name": "The Thursday Times",
+          "url": "https://thursdaytimes.com/2026/12/09/news/international/modi-begins-four-nation-tour-thursday-misri-says-few-us-deal-details-left/"
+        }
+      ]
+    },
+    {
+      "id": "ev-cross-10pc",
+      "category": "tech",
+      "title": "EVs cross 10% of India's vehicle retail sales for the first time",
+      "scene": "factory",
+      "labels": [
+        "EV share 10.4%",
+        "Nov: 3.45 lakh"
+      ],
+      "simple": "Electric vehicles made up 10.4% of India's vehicle retail sales in January to November 2026, per FADA data, up from 7.9% a year earlier. November set a record of about 3.45 lakh EVs, up 51% year on year. Two-wheelers drive most of the volume.",
+      "remember": "The petrol pump is getting a little lonelier every month.",
+      "why": "Auto brands, battery makers and charging startups are all racing for this fast-growing market.",
+      "details": [
+        "EVs were about 7.3% of passenger vehicle sales, up from 4.1%.",
+        "November was down 2.8% from October."
+      ],
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/amp/industry/auto/evs-cross-10-of-india-s-auto-retail-as-sales-surge-nearly-50-in-jan-nov-126120800769_1.html"
+        },
+        {
+          "name": "Angel One",
+          "url": "https://www.angelone.in/news/economy/india-s-ev-sales-rise-51-to-record-3-45-lakh-units-in-november-2026"
+        }
+      ]
+    },
+    {
+      "id": "bharat-forge-amca",
+      "category": "policy",
+      "title": "Bharat Forge-led group reportedly wins stealth fighter prototype deal",
+      "scene": "handshake",
+      "labels": [
+        "AMCA",
+        "~₹15,000 cr"
+      ],
+      "simple": "Bloomberg reported, citing unnamed sources, that a group led by Bharat Forge won the contract to build prototypes of India's AMCA fifth-generation stealth fighter. Indian outlets put the value near ₹15,000 crore. It is not yet officially confirmed, and reports differ on how the stake is split among the partners.",
+      "remember": "A private company getting a seat at the table where only government labs sat before.",
+      "why": "It shows private firms moving into defence manufacturing, which can create engineering jobs and new supplier businesses.",
+      "details": [
+        "Reports say five prototypes over about four years, with series production targeted for 2035.",
+        "Rival bidders reportedly included Tata Advanced Systems and an L&T-BEL group."
+      ],
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/bharat-forge-led-group-wins-bid-to-make-india-fighter-jet-models"
+        },
+        {
+          "name": "Daily Pioneer",
+          "url": "https://dailypioneer.com/business/bharat-forge-led-group-wins-rs-15000-crore-contract-to-build-indias-stealth-fighter"
+        }
+      ]
+    },
+    {
+      "id": "spicejet-cash-crisis",
+      "category": "brands",
+      "title": "SpiceJet halts scheduled flights amid a deep cash crunch",
+      "scene": "money-out",
+      "labels": [
+        "Flights paused",
+        "Resume 11 Dec?"
+      ],
+      "simple": "SpiceJet said it would suspend all scheduled flights from 5 to 10 December and hopes to resume on 11 December with a revised schedule, subject to approval. Reports say a UK court ruled for lessors over more than $114 million in dues, and its auditor resigned on 7 December. Whether flights restart is the key question.",
+      "remember": "An airline running on fumes: the plane is ready, but the fuel money isn't.",
+      "why": "Fewer airlines means less choice and higher fares for travellers, and fewer aviation jobs.",
+      "details": [
+        "Revival is reported to need more than ₹10,000 crore; the board approved raising up to ₹5,500 crore.",
+        "Reports differ on how dire the outlook is."
+      ],
+      "sources": [
+        {
+          "name": "Migflug",
+          "url": "https://migflug.com/afterburner/spicejet-suspends-scheduled-flights-december-2026-cash-crisis-dgca/"
+        },
+        {
+          "name": "Flightradar24 Blog",
+          "url": "https://www.flightradar24.com/blog/aviation-news/airline-news/spicejet-cancels-all-flights-amid-financial-uncertainty/"
+        }
+      ]
+    },
+    {
+      "id": "duopoly-flags",
+      "category": "policy",
+      "title": "Traders' body flags IndiGo-Air India duopoly, seeks fare caps",
+      "scene": "regulator",
+      "labels": [
+        "90.7% share",
+        "Fare caps asked"
+      ],
+      "simple": "The Chamber of Trade and Industry wrote to the aviation minister on 7 December saying IndiGo and the Air India group hold 90.7% of domestic traffic. It wants fare caps, more airlines and a joint DGCA-CCI probe. These are the body's demands, not findings.",
+      "remember": "When two shops own the whole market street, nobody needs to offer a discount.",
+      "why": "A duopoly (two firms dominating) can mean higher fares for students and business travellers alike.",
+      "details": [
+        "The body cited DGCA data showing IndiGo at 66.2% in October 2026.",
+        "IndiGo extended its Riyadh and Dammam suspension to 31 December, per an aviation site."
+      ],
+      "sources": [
+        {
+          "name": "Outlook India",
+          "url": "https://www.outlookindia.com/national/after-spicejets-troubles-cti-flags-indigo-air-india-duopoly-seeks-fare-caps-and-more-airlines"
+        },
+        {
+          "name": "NewsMobile",
+          "url": "https://newsmobile.in/business/traders-body-flags-indigo-air-india-duopoly-seeks-fare-caps-and-new-airlines"
+        }
+      ]
+    },
+    {
+      "id": "oyo-ipo-opens",
+      "category": "startups",
+      "title": "OYO's parent opens a ₹3,350 crore IPO at ₹12-13 a share",
+      "scene": "ipo",
+      "labels": [
+        "₹12-13",
+        "₹3,350 cr fresh"
+      ],
+      "simple": "Oravel Stays, the parent of OYO, opens its IPO on 11 December and closes it on 15 December, at ₹12 to ₹13 per share. The ₹3,350 crore issue is entirely fresh shares, with no offer for sale. Listing is expected on 18 December. The grey market premium is unofficial and tiny.",
+      "remember": "A hotel chain asking the public to chip in for new rooms, not for the owners to cash out.",
+      "why": "A fresh-issue IPO puts money into the company itself, so watch how OYO uses it.",
+      "details": [
+        "Lot size is 1,153 shares; minimum retail investment about ₹14,989.",
+        "Reports say the company is rebranded as PRISM."
+      ],
+      "sources": [
+        {
+          "name": "Groww",
+          "url": "https://groww.in/blog/oravel-stays-oyo-ipo-opening-on-december-11-2026"
+        },
+        {
+          "name": "Upstox",
+          "url": "https://upstox.com/news/market-news/ipo/oravel-stays-oyo-rooms-ipo-opens-on-december-11-how-its-business-model-differs-from-lemon-tree-chalet-hotels-and-others/article-204707/"
+        }
+      ]
+    },
+    {
+      "id": "ipo-week-dec",
+      "category": "markets",
+      "title": "IPO week: Encube Ethicals draws big demand, InCred Holdings opens",
+      "scene": "ipo",
+      "labels": [
+        "Encube ~86x",
+        "InCred ₹123-130"
+      ],
+      "simple": "Encube Ethicals' IPO was reported to be subscribed about 86 times and listing was expected on 10 December. InCred Holdings opened 9 December at ₹123-130 a share, with weak demand (about 0.5x) on day one. Trackers disagree on figures, so treat them as indicative.",
+      "remember": "IPOs are like concert tickets: some sell out in seconds, others have empty seats.",
+      "why": "Subscription figures hint at investor mood, but grey market premiums are unofficial.",
+      "details": [
+        "InCred listing is expected on 16 December.",
+        "GMP is not a guaranteed listing price."
+      ],
+      "sources": [
+        {
+          "name": "IPO Track",
+          "url": "https://ipotrack.in/blog/ipo-weekly-rundown-7-dec-2026"
+        },
+        {
+          "name": "IIFL",
+          "url": "https://www.indiainfoline.com/news/ipo/incred-holdings-ipo-opens-today-check-price-band-gmp-subscription-status-financials-and-key-dates"
+        }
+      ]
+    },
+    {
+      "id": "startup-funding-219m",
+      "category": "startups",
+      "title": "Indian startups raise about $219 million in a week; slice and Navi raise $100 million each",
+      "scene": "money-in",
+      "labels": [
+        "$219M, +49%",
+        "slice, Navi $100M"
+      ],
+      "simple": "Indian startups raised about $219 million from 30 November to 4 December, up 49% from the prior week, per Inc42, led by Astrobase's $75 million Series A. A separate roundup said slice and Navi raised $100 million each on 8 December. Counts differ between trackers.",
+      "remember": "Funding winters thaw slowly: first a drip, then a stream.",
+      "why": "More funding means hiring and ad spends; for brands it often means aggressive campaigns.",
+      "details": [
+        "One tracker counted $196.5 million across 8 rounds, showing numbers vary.",
+        "Curefoods reportedly raised ₹125 crore from BlackSoil Capital."
+      ],
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week/"
+        },
+        {
+          "name": "StartupTalky",
+          "url": "https://startuptalky.com/news/daily-indian-funding-roundup-key-news-8-december-2026/"
+        }
+      ]
+    },
+    {
+      "id": "rocket-shutdown",
+      "category": "startups",
+      "title": "AI app builder Rocket shuts down after its funding round collapses",
+      "scene": "money-out",
+      "labels": [
+        "Rocket",
+        "Closes 31 Dec"
+      ],
+      "simple": "Rocket, an Indian AI app builder, is closing on 31 December 2026 after a planned $40-50 million round reportedly fell through. Inc42 says 16 Indian startups have shut down in 2026 as funding turns selective.",
+      "remember": "A great idea still needs fuel; without a funding round, the engine stalls.",
+      "why": "Startup jobs depend on investor appetite, so check runway before joining.",
+      "details": [
+        "Inc42 also tallies over 4,300 startup layoffs in 2026 year to date.",
+        "Some pages differ on the exact shutdown date."
+      ],
+      "sources": [
+        {
+          "name": "Dealroom",
+          "url": "https://dealroom.co/news/176950-indian-vibe-coding-startup-rocket-shuts-down-after-investors-cancel-its-/"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/burn-bust-broken-bets-indias-startup-shutdowns-in-2026/"
+        }
+      ]
+    },
+    {
+      "id": "d2c-ceiling",
+      "category": "brands",
+      "title": "D2C brands hit a ceiling and turn to FMCG giants",
+      "scene": "shop",
+      "labels": [
+        "D2C ceiling",
+        "Marico, HUL, ITC"
+      ],
+      "simple": "An Open magazine column from 7 December argues that D2C (direct-to-consumer) brands often stop growing online and then team up with big FMCG firms. It cites Marico's additions like Beardo and Plix, HUL's stakes in Minimalist and OZiva, and ITC's Yoga Bar.",
+      "remember": "The small bakery that goes viral online but needs a giant supermarket to reach every kirana.",
+      "why": "For D2C founders, selling to an FMCG giant is a common exit.",
+      "details": [
+        "Rising online ad costs push brands toward offline distribution.",
+        "This is an opinion column."
+      ],
+      "sources": [
+        {
+          "name": "Open Magazine",
+          "url": "https://openthemagazine.com/columns/the-d2c-ceiling-why-indias-most-ambitious-startups-eventually-need-the-fmcg-giants"
+        }
+      ]
+    },
+    {
+      "id": "blinkit-lead",
+      "category": "startups",
+      "title": "Blinkit pulls ahead of Instamart in quick commerce",
+      "scene": "delivery-race",
+      "labels": [
+        "Blinkit ~3.2x",
+        "Instamart +13.4%"
+      ],
+      "simple": "A DMRK analysis of the October shareholder letters says Blinkit's order value grew 22.2% over the previous quarter versus 13.4% for Instamart, making Blinkit about 3.2 times larger by net order value. Swiggy plans a shift to inventory-led operations. Zepto postponed its IPO in July. This is an analyst calculation, from the July-September quarter, not December news.",
+      "remember": "Three couriers on one road: one has found a faster scooter.",
+      "why": "Quick commerce decides where brands spend ads and shelf space.",
+      "details": [
+        "Net order value means the total value of orders.",
+        "Zepto postponed its listing at the end of July 2026."
+      ],
+      "sources": [
+        {
+          "name": "DMRK Insights",
+          "url": "https://dmrkinsights.com/insights/india-quick-commerce-blinkit-instamart-zepto-three-speeds"
+        }
+      ]
+    },
+    {
+      "id": "fuze-tea-mcd",
+      "category": "brands",
+      "title": "Coca-Cola brings Fuze Tea to India via McDonald's",
+      "scene": "launch",
+      "labels": [
+        "Fuze Tea",
+        "McDonald's"
+      ],
+      "simple": "afaqs reported on 7 December that Coca-Cola is introducing Fuze Tea in India through a partnership with McDonald's. Few details were visible in the listing I saw.",
+      "remember": "Test-driving a new drink through the most famous queue in fast food.",
+      "why": "Selling through an established chain lets a new brand reach shoppers fast.",
+      "details": [
+        "The listing was on afaqs' news page.",
+        "More details were not confirmed."
+      ],
+      "sources": [
+        {
+          "name": "afaqs",
+          "url": "https://www.afaqs.com/news"
+        }
+      ]
+    },
+    {
+      "id": "adobe-nobodies",
+      "category": "brands",
+      "title": "Adobe's satirical micro-drama and Rashmika's rice campaign",
+      "scene": "campaign",
+      "labels": [
+        "The Nobodies",
+        "Aeroplane Rice"
+      ],
+      "simple": "Exchange4media reported on 4 December that Adobe Acrobat launched a satirical micro-drama series called The Nobodies in India. It also reported on 3 December that Rashmika Mandanna is the brand ambassador for Aeroplane Rice, with a film planned alongside Fatima Sana Shaikh.",
+      "remember": "Ads are becoming mini web series and rice has its own movie star.",
+      "why": "Brands compete for attention with short stories and celebrity faces.",
+      "details": [
+        "Only headline-level details were visible in the listing."
+      ],
+      "sources": [
+        {
+          "name": "Exchange4media",
+          "url": "https://www.exchange4media.com/industry-briefing-news.html/page/103?page=8"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "By how many basis points did the RBI raise the repo rate on 4 December?",
+      "options": [
+        "25",
+        "50",
+        "75",
+        "100"
+      ],
+      "answer": 1,
+      "explain": "The repo rate went from 5.50% to 6.00%, a 50 basis point hike."
+    },
+    {
+      "q": "What does OYO's ₹3,350 crore IPO consist of?",
+      "options": [
+        "Only an offer for sale",
+        "Only fresh shares",
+        "Half and half",
+        "Bonds"
+      ],
+      "answer": 1,
+      "explain": "It is an all-fresh issue, so the money goes to the company."
+    },
+    {
+      "q": "What share of India's vehicle retail sales were EVs in Jan-Nov 2026?",
+      "options": [
+        "4.1%",
+        "7.3%",
+        "10.4%",
+        "25%"
+      ],
+      "answer": 2,
+      "explain": "FADA data shows 10.4%, the first time above 10%."
+    },
+    {
+      "q": "In which year did Paper Boat launch?",
+      "options": [
+        "1993",
+        "2003",
+        "2013",
+        "2023"
+      ],
+      "answer": 2,
+      "explain": "Paper Boat was launched in 2013 by Hector Beverages."
+    },
+    {
+      "q": "Roughly what retail inflation figure do economists expect for November 2026?",
+      "options": [
+        "About 3%",
+        "About 4.5%",
+        "About 6.3%",
+        "About 9%"
+      ],
+      "answer": 2,
+      "explain": "Polls expect about 6.3%, a 39-month high; official data is due 14 December."
+    }
+  ]
+}

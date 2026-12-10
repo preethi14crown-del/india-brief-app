@@ -208,5 +208,18 @@
     "simple": "A funding round where a startup raises money at a lower company valuation than its previous round.",
     "example": "Your friend's shop was once valued at ₹10 lakh, but this year a new partner pays as if it is worth ₹5 lakh.",
     "whyNow": "slice reportedly raised $100 million at about $570 million, well below an earlier $1.25 billion valuation."
+  },
+  {
+    "id": "fresh-issue",
+    "word": "Fresh issue",
+    "scene": "ipo",
+    "labels": [
+      "New shares",
+      "Money to company"
+    ],
+    "added": "2026-12-10",
+    "simple": "In an IPO, a fresh issue means the company creates new shares and sells them, so the money goes to the company. An offer for sale is when existing owners sell their shares and the money goes to them.",
+    "example": "A fresh issue is like a restaurant selling new tables to raise money for a bigger kitchen; an offer for sale is the owner selling his own table.",
+    "whyNow": "OYO's ₹3,350 crore IPO opening 11 December is all fresh issue."
   }
 ]

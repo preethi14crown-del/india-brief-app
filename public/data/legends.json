@@ -531,5 +531,54 @@
         "url": "https://en.wikipedia.org/wiki/Titan_Company"
       }
     ]
+  },
+  {
+    "id": "paper-boat",
+    "name": "Paper Boat",
+    "era": "2013 – today",
+    "tagline": "Selling childhood memories in a bottle.",
+    "added": "2026-12-10",
+    "acts": [
+      {
+        "title": "The situation",
+        "scene": "factory",
+        "labels": [
+          "Packaged drinks"
+        ],
+        "text": "Indian shelves were full of fizzy colas and packaged juices, while traditional drinks like aam panna and jaljeera were made at home or sold by street vendors."
+      },
+      {
+        "title": "The big idea",
+        "scene": "idea",
+        "labels": [
+          "Nostalgia"
+        ],
+        "text": "Paper Boat, from Hector Beverages, launched in 2013 with traditional Indian drinks such as aam panna and jaljeera in packs, selling the memory of childhood summers rather than just taste."
+      },
+      {
+        "title": "What happened",
+        "scene": "market-up",
+        "labels": [
+          "Cult brand"
+        ],
+        "text": "The brand became known for its nostalgic advertising and its bright, storybook-style packaging, and grew into a well-known name in Indian beverages."
+      },
+      {
+        "title": "The lesson",
+        "scene": "campaign",
+        "labels": [
+          "Emotion sells"
+        ],
+        "text": "People buy feelings. Paper Boat sold the feeling of grandma's kitchen, not only a drink."
+      }
+    ],
+    "lesson": "Build a brand on a feeling people already carry, and then package it for today.",
+    "steal": "Pick a memory your audience shares, such as a snack or festival, and build your content or product around it.",
+    "sources": [
+      {
+        "name": "Wikipedia: Paper Boat",
+        "url": "https://en.wikipedia.org/wiki/Paper_Boat"
+      }
+    ]
   }
 ]
