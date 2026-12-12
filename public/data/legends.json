@@ -580,5 +580,58 @@
         "url": "https://en.wikipedia.org/wiki/Paper_Boat"
       }
     ]
+  },
+  {
+    "id": "haldirams",
+    "name": "Haldiram's",
+    "era": "1937 – today",
+    "tagline": "From a Bikaner snack shop to a national namkeen giant.",
+    "added": "2026-12-12",
+    "acts": [
+      {
+        "title": "The situation",
+        "scene": "bicycle",
+        "labels": [
+          "1937",
+          "Bikaner"
+        ],
+        "text": "In 1937 Ganga Bishan Agarwal, nicknamed Haldiram, ran a small snack shop in Bikaner, Rajasthan, selling bhujia, the crunchy gram-flour noodle snack."
+      },
+      {
+        "title": "The big idea",
+        "scene": "idea",
+        "labels": [
+          "Thin bhujia",
+          "Taste"
+        ],
+        "text": "He kept improving the recipe, and Bikaneri bhujia became the shop's signature. Word of mouth made it a name people asked for."
+      },
+      {
+        "title": "What happened",
+        "scene": "factory",
+        "labels": [
+          "Many cities",
+          "Packaged"
+        ],
+        "text": "The family grew the business to other cities such as Kolkata, Nagpur and Delhi, and moved from shop counters to packaged snacks. The business later split into separate family-run companies."
+      },
+      {
+        "title": "The lesson",
+        "scene": "market-up",
+        "labels": [
+          "Trust",
+          "Scale"
+        ],
+        "text": "Haldiram's shows how a simple local product, made consistently, can become a trusted national brand sold in shops and restaurants."
+      }
+    ],
+    "lesson": "Consistency in taste builds trust, and trust lets a local product travel across the country.",
+    "steal": "Pick one hero product, make it the same every time, and let people recommend it before you spend on ads.",
+    "sources": [
+      {
+        "name": "Wikipedia: Haldiram's",
+        "url": "https://en.wikipedia.org/wiki/Haldiram%27s"
+      }
+    ]
   }
 ]

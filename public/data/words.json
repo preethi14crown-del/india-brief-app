@@ -221,5 +221,18 @@
     "simple": "In an IPO, a fresh issue means the company creates new shares and sells them, so the money goes to the company. An offer for sale is when existing owners sell their shares and the money goes to them.",
     "example": "A fresh issue is like a restaurant selling new tables to raise money for a bigger kitchen; an offer for sale is the owner selling his own table.",
     "whyNow": "OYO's ₹3,350 crore IPO opening 11 December is all fresh issue."
+  },
+  {
+    "id": "offer-for-sale",
+    "word": "Offer for Sale (OFS)",
+    "scene": "ipo",
+    "labels": [
+      "OFS",
+      "₹904.56 cr"
+    ],
+    "added": "2026-12-12",
+    "simple": "In an IPO, an offer for sale is when existing shareholders sell some of their shares to new investors. The company itself does not get that money; the sellers do.",
+    "example": "Like your friend selling her old phone to you: the phone company earns nothing from that sale.",
+    "whyNow": "Atomberg's IPO has a fresh issue of ₹425 crore, where the company gets money, plus an offer for sale of ₹904.56 crore, where existing investors sell."
   }
 ]

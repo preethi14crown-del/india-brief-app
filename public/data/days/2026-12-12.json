@@ -1,0 +1,513 @@
+{
+  "date": "2026-12-12",
+  "summary": [
+    "Sensex jumped about 765 points on Friday and the Nifty closed at 25,922, even after the US Fed raised rates.",
+    "Atomberg's ₹1,330 crore IPO opened, while slice and Navi each raised $100 million.",
+    "Bharat Forge's group won the AMCA stealth fighter prototype contract; Tanishq, Taco Bell and Nykaa made brand news."
+  ],
+  "marketMood": {
+    "mood": "up",
+    "text": "Sensex 84,605.19 (+765.42 pts) and Nifty 25,921.80 (+202.35 pts) at the close on Fri 11 Dec 2026."
+  },
+  "featuredLegend": "haldirams",
+  "featuredWord": "offer-for-sale",
+  "stories": [
+    {
+      "id": "markets-dec11",
+      "category": "markets",
+      "title": "Sensex jumps 765 points, Nifty ends at 25,922",
+      "scene": "market-up",
+      "labels": [
+        "Sensex 84,605",
+        "Nifty 25,922"
+      ],
+      "simple": "On Friday 11 December the Sensex closed at 84,605.19, up 765.42 points (0.91%), and the Nifty ended at 25,921.80, up 202.35 points (0.79%). Autos, realty and banks led the rise, while IT and metal stocks were the weakest.",
+      "remember": "A cricket team that lost a wicket yesterday and today smashed a quick fifty to catch up.",
+      "why": "A rising market usually lifts the mood (and the share price) of listed brands, and makes companies more willing to launch IPOs.",
+      "details": [
+        "Thursday 10 December was a down day: the Sensex fell about 673 points to 83,839.77 and the Nifty to 25,719.45.",
+        "Reliance Industries' losses weighed on the indices on the 10th.",
+        "These are closing numbers as reported by Business Standard."
+      ],
+      "sources": [
+        {
+          "name": "Business Standard (11 Dec close)",
+          "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html"
+        },
+        {
+          "name": "Business Standard (10 Dec close)",
+          "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-10-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-us-fed-rate-hike-ipo-today-126121000027_1.html"
+        }
+      ]
+    },
+    {
+      "id": "fed-hike-dec9",
+      "category": "global",
+      "title": "US Fed raises interest rates by 0.25 points, again",
+      "scene": "oil-global",
+      "labels": [
+        "US Fed +25 bps",
+        "Warsh"
+      ],
+      "simple": "On 9 December (US time) the US Federal Reserve raised its key interest rate by a quarter of a percentage point. Reports say the vote was unanimous and that Fed chief Kevin Warsh said inflation is not falling fast enough.",
+      "remember": "When America's bank raises rates, it is like a big magnet pulling money back to the US from everywhere, including India.",
+      "why": "Higher US rates can make foreign investors pull money out of Indian shares and weaken the rupee, which makes imports like oil costlier.",
+      "details": [
+        "Reports put the new US range at 4.00%-4.25%; check the Fed's own release for the exact figure.",
+        "On 8 December, foreign portfolio investors (FPIs, overseas funds buying Indian shares) sold about ₹10,230 crore of Indian shares while domestic institutions bought about ₹14,879 crore, according to one report.",
+        "Analysts quoted say US bond yields and the dollar are the main routes through which the Fed affects India."
+      ],
+      "sources": [
+        {
+          "name": "OPB / AP",
+          "url": "https://www.opb.org/article/2026/12/09/federal-reserve-raises-interest-rate-despite-trump-pressure/"
+        },
+        {
+          "name": "Central Banking",
+          "url": "https://www.centralbanking.com/node/7978186"
+        },
+        {
+          "name": "Free Press Journal",
+          "url": "https://freepressjournal.in/business/fed-rate-decision-at-1230-am-ist-will-a-us-rate-hike-rattle-the-rupee"
+        }
+      ]
+    },
+    {
+      "id": "inflation-6pc",
+      "category": "economy",
+      "title": "Retail inflation is above 6% and the RBI has already hiked",
+      "scene": "bank",
+      "labels": [
+        "CPI 6.09%",
+        "Food 8.94%"
+      ],
+      "simple": "India's retail inflation (the yearly rise in everyday prices) hit 6.09% in October, the highest in about two years and above the RBI's 2-6% comfort band. Food inflation was 8.94%, and rural areas (6.63%) felt it more than cities (5.41%).",
+      "remember": "Your chai, onions and bus ticket all got a bit more expensive, and the RBI is the strict teacher saying 'enough'.",
+      "why": "Higher inflation cuts what each rupee can buy, and is why the RBI raised the repo rate by 50 basis points to 6% on 4 December, which can make loans costlier.",
+      "details": [
+        "The RBI voted 5-1 for the hike, with one member preferring 25 bps, according to Yahoo Finance's report.",
+        "The RBI projects headline inflation of 5.3% for FY2026-27, per one report.",
+        "Coverage notes the RBI could front-load tightening because growth is strong and the rupee is steadier."
+      ],
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/policy/articles/india-rbi-doubles-down-50bp-193634943.html"
+        },
+        {
+          "name": "ValueWalk",
+          "url": "https://www.valuewalk.com/rbi-50bp-rate-hike-6-percent/"
+        }
+      ]
+    },
+    {
+      "id": "atomberg-ipo",
+      "category": "startups",
+      "title": "Atomberg's ₹1,330 crore IPO opens",
+      "scene": "ipo",
+      "labels": [
+        "Atomberg IPO",
+        "₹120-127"
+      ],
+      "simple": "Fan-maker Atomberg Technologies opens its IPO (when a company first sells shares to the public) on 11 December, running to 15 December, with a price band of ₹120-127 per share. At the top of the band the issue is about ₹1,329.56 crore, valuing the company at around ₹6,969 crore.",
+      "remember": "Like the ceiling-fan brand that quietly became the cool kid in a room full of old fans, now going public.",
+      "why": "A D2C-style consumer-electronics brand going public shows investors will back Indian brands that win on product design and energy saving, and could encourage more such listings.",
+      "details": [
+        "The issue has a fresh issue of ₹425 crore and an offer for sale (existing investors selling shares) of ₹904.56 crore.",
+        "Minimum lot is 118 shares, about ₹14,986 at the top of the band.",
+        "Listing is scheduled for 18 December on BSE and NSE."
+      ],
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/news/atomberg-sets-ipo-price-band-at-rs-120-127-eyes-rs-6969-cr-valuation-12876353"
+        },
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/markets/ipo-corner/story/atomberg-technologies-ipo-opens-on-december-11-check-price-issue-size-more-571825-2026-12-08"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/atomberg-sets-₹120-₹127-ipo-price-band-eyes-752-mn-valuation/"
+        }
+      ]
+    },
+    {
+      "id": "slice-100m",
+      "category": "startups",
+      "title": "slice raises $100 million to grow its small finance bank",
+      "scene": "money-in",
+      "labels": [
+        "slice $100M",
+        "₹5,300 cr value"
+      ],
+      "simple": "slice, which runs as a small finance bank, raised $100 million in a round led by Goodwater Capital and Neo Group's fund, with Blume Ventures and others joining. Reports value it at about ₹5,300 crore ($570 million).",
+      "remember": "A fintech that grew up and got a bank licence, now topping up its piggy bank.",
+      "why": "It shows investors are still funding fintechs that turn into regulated banks, which hire people in tech, risk and customer service.",
+      "details": [
+        "slice says it is opening over 5 lakh savings accounts every month and has over 20 million registered users, per reports.",
+        "Outlets differ on details: one says the round came in two tranches, and an earlier report cited a $450 million valuation for the first tranche.",
+        "Funds are said to be used for areas such as cybersecurity."
+      ],
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/slice-raises-100-million-led-by-goodwater-capital-and-neo-group"
+        },
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/news/slice-announces-100-mn-funding-at-570-mn-valuation-12877260"
+        },
+        {
+          "name": "Fintech Futures",
+          "url": "https://www.fintechfutures.com/venture-capital-funding/slice-india-100m-funding-round-570m-valuation"
+        }
+      ]
+    },
+    {
+      "id": "navi-100m",
+      "category": "founders",
+      "title": "Sachin Bansal's Navi raises another $100 million",
+      "scene": "money-in",
+      "labels": [
+        "Navi $100M",
+        "Elevation + Prosus"
+      ],
+      "simple": "Navi, the fintech started by Flipkart co-founder Sachin Bansal, has raised an additional $100 million, with Elevation Capital and existing investor Prosus, reports YourStory. Elevation will join its board.",
+      "remember": "A founder who built one giant, now building a second one in finance.",
+      "why": "Big funding rounds hint that investors expect profitable fintechs to be IPO-ready, and Navi is reported to be preparing a public listing.",
+      "details": [
+        "Reports say Navi is preparing an IPO of about ₹3,000 crore, but sources differ on the timing and I could not confirm a filing.",
+        "One report values Navi at around $1.3 billion, citing people familiar with the matter.",
+        "Navi earlier filed draft papers for a ₹3,350 crore IPO in 2022 that never launched."
+      ],
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/navi-raises-additional-usd-100m-from-elevation-capital-prosus"
+        },
+        {
+          "name": "Business Today",
+          "url": "https://businesstoday.in/markets/ipo-corner/story/navi-mulls-for-rs-3000-crore-ipo-sachin-bansals-fintech-firm-eyes-2-billion-valuation-548987-2026-08-13"
+        }
+      ]
+    },
+    {
+      "id": "funding-week",
+      "category": "startups",
+      "title": "Startups raised about ₹3,281 crore in a week",
+      "scene": "money-in",
+      "labels": [
+        "12 rounds",
+        "₹3,281 cr"
+      ],
+      "simple": "EQMint says Indian startups announced about ₹3,281 crore (around $354 million) across 12 rounds between 5 and 11 December. The slice and Navi rounds of $100 million each made up 56% of the total. The week before, Inc42 counted about $219 million, led by Astrobase's $75 million Series A.",
+      "remember": "Two big checks did most of the shopping this week; everyone else got snacks.",
+      "why": "Funding is concentrated in a few big names, so smaller founders face tougher fundraising even when headline totals look strong.",
+      "details": [
+        "Other rounds this week: Oolka raised $45 million in a Series B led by Bessemer Venture Partners, and TBX raised $30 million in a Series C led by Unbound, per StartupTalky.",
+        "Astrobase's Series A was led by Peak XV Partners.",
+        "Totals differ between trackers because they count different deals."
+      ],
+      "sources": [
+        {
+          "name": "EQMint",
+          "url": "https://eqmint.com/eqmint-weekly-funding-report-11-december-2026/"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week/"
+        },
+        {
+          "name": "StartupTalky",
+          "url": "https://startuptalky.com/news/daily-indian-funding-roundup-key-news-11-december-2026/"
+        }
+      ]
+    },
+    {
+      "id": "amca-bharat-forge",
+      "category": "policy",
+      "title": "Bharat Forge-led group wins ₹15,000 crore stealth fighter prototype job",
+      "scene": "factory",
+      "labels": [
+        "AMCA",
+        "₹15,000 cr"
+      ],
+      "simple": "A consortium led by Bharat Forge, with BEML and Data Patterns, was picked to build prototypes of India's AMCA, a fifth-generation stealth fighter. The contract is reported at ₹15,000 crore and covers prototypes, not mass production.",
+      "remember": "India's first home-built 'invisible' jet just picked its engineering team, a bit like a cricket selection.",
+      "why": "It shows private companies getting bigger roles in defence manufacturing, which can create engineering and supplier jobs.",
+      "details": [
+        "Reports say the group beat Tata Advanced Systems and an L&T-BEL-Dynamatic consortium.",
+        "One report says its bid was at least 10% lower than Tata Advanced Systems', the second-lowest bidder.",
+        "Bharat Forge shares reportedly rose about 8% to a day high of ₹1,991 on Tuesday."
+      ],
+      "sources": [
+        {
+          "name": "The Week",
+          "url": "https://www.theweek.in/news/defence/2026/12/07/india-amca-fighter-jet-project-consortium.amp.html"
+        },
+        {
+          "name": "Deccan Herald",
+          "url": "https://www.deccanherald.com/india/bharat-forge-led-consortium-wins-bid-to-develop-indias-fifth-generation-fighter-jet-4245670"
+        },
+        {
+          "name": "Global Defense Corp",
+          "url": "https://www.globaldefensecorp.com/2026/12/09/bharat-forge-led-consortium-wins-1-62-billion-contract-to-develop-indias-fifth-gen-fighter-jet/"
+        }
+      ]
+    },
+    {
+      "id": "ev-sales-2026",
+      "category": "tech",
+      "title": "Electric car registrations cross 3 lakh in 2026",
+      "scene": "factory",
+      "labels": [
+        "EV 3.23 lakh",
+        "Tata 40.9%"
+      ],
+      "simple": "Between January and November 2026, EV registrations rose 86.6% to 323,121 units, per Autocar Pro's reading of Vahan data. Tata led with 132,133 (40.9% share), and Mahindra was second with 75,166, up 124.3%.",
+      "remember": "Petrol cars watching Tata and Mahindra's EVs zoom past like autos watching a metro.",
+      "why": "Carmakers who got EVs right are winning share, and it points to jobs in batteries, charging and software.",
+      "details": [
+        "Tata and Mahindra supplied nearly 70% of EV growth in 2026.",
+        "In November, Tata sold 13,611 EVs and Mahindra 7,717, and Kia took fourth place from VinFast.",
+        "These are registration (retail) figures, which can differ from company-reported wholesale numbers."
+      ],
+      "sources": [
+        {
+          "name": "Autocar Pro",
+          "url": "https://www.autocarpro.in/news/electric-car-sales-nearly-double-in-november-cross-3-lakh-units-in-2026-136269"
+        },
+        {
+          "name": "Autocar India",
+          "url": "https://www.autocarindia.com/car-news/tata-mahindra-account-for-nearly-70-percent-of-indias-ev-growth-in-2026-441475"
+        }
+      ]
+    },
+    {
+      "id": "tanishq-diamond",
+      "category": "brands",
+      "title": "Tanishq and Sachin Tendulkar push diamond transparency",
+      "scene": "campaign",
+      "labels": [
+        "Tanishq",
+        "Sachin"
+      ],
+      "simple": "Tanishq has launched a campaign with Sachin Tendulkar around its Diamond Expertise Centre. MediaNews4U reports the film shows him walking viewers through the equipment used to check diamonds.",
+      "remember": "A cricket legend playing umpire, so you can see the diamond is real.",
+      "why": "With lab-grown diamonds in the news, brands that earn trust by showing how they check quality can charge more.",
+      "details": [
+        "The centre was launched with De Beers as an in-store, transparent diamond evaluation process, per Titan's website.",
+        "MediaNews4U quotes CMO Pelki Tshering on helping consumers understand natural diamonds.",
+        "I found only one outlet covering this specific campaign, so details are limited."
+      ],
+      "sources": [
+        {
+          "name": "MediaNews4U",
+          "url": "https://www.medianews4u.com/tanishq-highlights-diamond-transparency-with-sachin-tendulkar-in-latest-campaign/"
+        },
+        {
+          "name": "Titan Company",
+          "url": "https://www.titancompany.in/index.php/news/tanishq-and-de-beers-usher-in-a-new-era-of-diamond-transparency"
+        }
+      ]
+    },
+    {
+      "id": "taco-bell-exchange",
+      "category": "brands",
+      "title": "Taco Bell swaps tacos between India and the US",
+      "scene": "launch",
+      "labels": [
+        "Taco Bell",
+        "Diljit"
+      ],
+      "simple": "Taco Bell India launched the Cheesy Double Decker Taco from 10 December, chosen by Indian fans in a vote, as part of a Global Taco Exchange with the US. India's Butter Chicken Taco goes to US menus in return, with singer Diljit Dosanjh as the face.",
+      "remember": "A food exchange programme, but for tacos.",
+      "why": "Letting fans vote builds buzz for free, and the two-way swap lets an American brand look Indian.",
+      "details": [
+        "Reports say about 52,000 Indians voted.",
+        "The vegetarian version is listed at ₹149.",
+        "The exchange is limited-time according to reports."
+      ],
+      "sources": [
+        {
+          "name": "afaqs",
+          "url": "https://www.afaqs.com/news/mktg/diljit-dosanjh-joins-taco-bell-for-india-us-taco-exchange-12865500"
+        },
+        {
+          "name": "MediaNews4U",
+          "url": "https://www.medianews4u.com/diljit-dosanjh-joins-taco-bells-global-taco-exchange-as-cheesy-double-decker-taco-debuts-in-india/"
+        }
+      ]
+    },
+    {
+      "id": "nykaa-shaadi",
+      "category": "brands",
+      "title": "Nykaa runs a bridal contest for wedding season",
+      "scene": "campaign",
+      "labels": [
+        "Nykaa",
+        "Wedding season"
+      ],
+      "simple": "Nykaa has expanded its 'Nykaa Waali Shaadi' campaign into a nationwide contest. Selected brides-to-be and their bridesmaids get professional hair and makeup, skin consultations and a chance to feature in Nykaa's wedding series.",
+      "remember": "Turning your friend's wedding into a content series where your beauty brand is the hero.",
+      "why": "Wedding season is huge for beauty and fashion retail, and contests collect customers' interest cheaply.",
+      "details": [
+        "The contest terms list 15 October to 31 December 2026 and up to five winners.",
+        "The campaign began in 2024 as a series following four real brides.",
+        "It's a no-purchase, judged contest for eligible adult residents of India."
+      ],
+      "sources": [
+        {
+          "name": "afaqs",
+          "url": "https://www.afaqs.com/news/mktg/nykaa-celebrates-wedding-sisterhood-in-nykaa-waali-shaadi-campaign-12868383"
+        },
+        {
+          "name": "Nykaa",
+          "url": "https://www.nykaa.com/nykaa-wali-shaadi-t-and-c/lp"
+        }
+      ]
+    },
+    {
+      "id": "kgd6-sc",
+      "category": "policy",
+      "title": "Supreme Court hears Reliance gas dispute as talks continue",
+      "scene": "regulator",
+      "labels": [
+        "Reliance",
+        "KG-D6"
+      ],
+      "simple": "The Supreme Court was due to hear the dispute between the government and Reliance over gas said to have migrated from an ONGC block in the KG basin on 11 December. The Centre told the court that mediation was at an advanced stage after five rounds.",
+      "remember": "Two neighbours arguing over who drank from whose underground juice straw.",
+      "why": "A big settlement or loss could affect Reliance's profits and the government's finances.",
+      "details": [
+        "The government has raised a $2.81 billion demand on Reliance, BP and NIKO; Reliance said it expects no liability.",
+        "I could not find the result of the 11 December hearing.",
+        "Other reports mention different figures, so treat amounts as unconfirmed."
+      ],
+      "sources": [
+        {
+          "name": "Daily Pioneer",
+          "url": "https://dailypioneer.com/india/hearing-in-ril-centre-gas-dispute-continues-in-sc"
+        },
+        {
+          "name": "Angel One",
+          "url": "https://www.angelone.in/news/economy/govt-seeks-usd-281-bn-from-reliance-bp-for-producing-gas-that-came-from-ongc-block"
+        }
+      ]
+    },
+    {
+      "id": "india-us-talks",
+      "category": "global",
+      "title": "India and US finish three days of trade talks",
+      "scene": "handshake",
+      "labels": [
+        "India-US",
+        "Phase 1"
+      ],
+      "simple": "India and the US wrapped up three days of talks on the first phase of a trade pact. A USTR report dated 25 November reportedly proposed tariffs of up to 25% on Indian imports, capped at 17% if a bilateral deal is agreed.",
+      "remember": "Two shopkeepers haggling over the price of the doorway between their shops.",
+      "why": "Tariffs decide whether Indian garments, jewellery and auto parts stay cheap in America, which affects exporters' jobs.",
+      "details": [
+        "I could not find the outcome of these talks.",
+        "An earlier February framework reportedly cut tariffs on many Indian goods to 18%.",
+        "Think tank GTRI warns India not to accept a one-sided deal."
+      ],
+      "sources": [
+        {
+          "name": "Deccan Herald",
+          "url": "https://www.deccanherald.com/business/india-us-wrap-up-three-day-talks-on-first-phase-of-trade-pact-4239458"
+        },
+        {
+          "name": "India Briefing",
+          "url": "https://www.india-briefing.com/news/india-us-trade-deal-tariff-cut-export-investment-outlook-2026-2-42367.html/"
+        }
+      ]
+    },
+    {
+      "id": "amazon-exports",
+      "category": "economy",
+      "title": "Amazon says India e-commerce exports hit $27 billion",
+      "scene": "shop",
+      "labels": [
+        "$27B exports",
+        "Target $80B"
+      ],
+      "simple": "Amazon says its cumulative e-commerce exports from India have reached $27 billion and it is aiming for $80 billion by 2030. Home textiles and apparel are called key growth categories.",
+      "remember": "Small Indian sellers shipping 'Made in India' parcels across the world with one button.",
+      "why": "Online exports give small manufacturers a way to reach global buyers without a big export house.",
+      "details": [
+        "These are company-reported figures from Amazon's materials.",
+        "Amazon says home textiles and apparel grew at 30% and 23% CAGR (compound annual growth rate).",
+        "Amazon links the push to the government's $100 billion textile exports vision for 2030."
+      ],
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/11/amazons-cumulative-e-commerce-exports-from-india-reach-27b"
+        },
+        {
+          "name": "Entrepreneur India",
+          "url": "https://india.entrepreneur.com/?p=101984"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "By how much did the Sensex rise on Friday 11 December 2026?",
+      "options": [
+        "About 105 points",
+        "About 765 points",
+        "About 1,200 points",
+        "It fell"
+      ],
+      "answer": 1,
+      "explain": "It closed at 84,605.19, up 765.42 points."
+    },
+    {
+      "q": "What price band did Atomberg set for its IPO?",
+      "options": [
+        "₹60-65",
+        "₹105-111",
+        "₹120-127",
+        "₹175-190"
+      ],
+      "answer": 2,
+      "explain": "Atomberg's band is ₹120-127 per share."
+    },
+    {
+      "q": "Who led the consortium chosen to build prototypes of India's AMCA stealth fighter?",
+      "options": [
+        "Tata Advanced Systems",
+        "L&T",
+        "Bharat Forge",
+        "Adani Defence"
+      ],
+      "answer": 2,
+      "explain": "Bharat Forge leads the group with BEML and Data Patterns."
+    },
+    {
+      "q": "Which brand began in Bikaner in 1937 and is known for bhujia?",
+      "options": [
+        "Haldiram's",
+        "Parle",
+        "Bikaji only",
+        "Amul"
+      ],
+      "answer": 0,
+      "explain": "Haldiram's started in Bikaner in 1937 and became famous for bhujia."
+    },
+    {
+      "q": "What did the US Federal Reserve do on 9 December 2026?",
+      "options": [
+        "Cut rates",
+        "Held rates",
+        "Raised rates by 0.25 points",
+        "Raised by 1 point"
+      ],
+      "answer": 2,
+      "explain": "It raised its key rate by a quarter of a percentage point."
+    }
+  ]
+}
