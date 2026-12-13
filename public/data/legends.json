@@ -633,5 +633,60 @@
         "url": "https://en.wikipedia.org/wiki/Haldiram%27s"
       }
     ]
+  },
+  {
+    "id": "mysore-sandal-soap",
+    "name": "Mysore Sandal Soap",
+    "era": "1916 – today",
+    "tagline": "A soap born from sandalwood that had nowhere to go.",
+    "added": "2026-12-13",
+    "acts": [
+      {
+        "title": "The situation",
+        "scene": "factory",
+        "labels": [
+          "1916",
+          "World War I"
+        ],
+        "text": "During World War I, the Mysore kingdom's sandalwood could not be shipped to Europe. A large stock was left unsold."
+      },
+      {
+        "title": "The big idea",
+        "scene": "idea",
+        "labels": [
+          "Maharaja",
+          "Visvesvaraya"
+        ],
+        "text": "Krishna Raja Wadiyar IV, with Diwan M. Visvesvaraya, set up a government soap factory in Bangalore to turn the sandalwood into soap."
+      },
+      {
+        "title": "What happened",
+        "scene": "market-up",
+        "labels": [
+          "GI tag 2006"
+        ],
+        "text": "The soap became a household name in Karnataka. The maker, Karnataka Soaps and Detergents Limited, got a Geographical Indication (GI) tag for it in 2006, which protects its name and place of origin."
+      },
+      {
+        "title": "The lesson",
+        "scene": "campaign",
+        "labels": [
+          "Local pride"
+        ],
+        "text": "A brand rooted in a place, with a real story, can stay loved for over a hundred years."
+      }
+    ],
+    "lesson": "Turn a local strength or a leftover resource into a product people trust. A true origin story is a lasting advantage.",
+    "steal": "Look for something your college, city or family does uniquely and build a small brand or project around that story.",
+    "sources": [
+      {
+        "name": "Wikipedia: Mysore Sandal Soap",
+        "url": "https://en.wikipedia.org/wiki/Mysore_Sandal_Soap"
+      },
+      {
+        "name": "The Better India",
+        "url": "https://thebetterindia.com/117267/history-mysore-sandal-soap-karnataka-wodeyar-visveswaraya-shastry"
+      }
+    ]
   }
 ]

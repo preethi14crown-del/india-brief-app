@@ -1,0 +1,565 @@
+{
+  "date": "2026-12-13",
+  "summary": [
+    "The RBI's 0.50 point hike to 6% and a 765-point Sensex jump on Friday set the tone.",
+    "Three IPOs (Atomberg, OYO parent PRISM, Fibe) are open this week and startups raised about $410 million.",
+    "India-US trade talks ended without a deal, while auto sales hit a record in November."
+  ],
+  "marketMood": {
+    "mood": "up",
+    "text": "Sensex closed up 765.42 points at 84,605.19 and Nifty up 202.35 at 25,921.80 on Friday 11 Dec (latest close; markets shut Saturday)."
+  },
+  "featuredLegend": "mysore-sandal-soap",
+  "featuredWord": "unicorn",
+  "stories": [
+    {
+      "id": "sensex-friday-rebound",
+      "category": "markets",
+      "title": "Sensex gains 765 points on Friday as oil cools",
+      "scene": "market-up",
+      "labels": [
+        "Sensex 84,605",
+        "Nifty 25,922"
+      ],
+      "simple": "On Friday 11 December the Sensex (the BSE's list of 30 big companies) closed up 765.42 points at 84,605.19. The Nifty 50 (the NSE's list of 50 big companies) rose 202.35 points to 25,921.80. Reports say falling crude oil prices and buying in car and bank shares helped.",
+      "remember": "Think of oil as the electricity bill of India's economy. When the bill drops, everyone relaxes and starts shopping.",
+      "why": "India imports most of its oil, so cheaper crude helps company profits, the rupee and inflation.",
+      "details": [
+        "Bank Nifty closed about 1.07% higher at around 64,553.",
+        "Markets were shut on Saturday, so Friday is the latest close.",
+        "One day of gains does not prove a lasting rally."
+      ],
+      "sources": [
+        {
+          "name": "The Open Press",
+          "url": "https://theopenpress.in/article/stock-market-today-december-12-2026-sensex-nifty-gainers-losers"
+        }
+      ]
+    },
+    {
+      "id": "rbi-hike-six-percent",
+      "category": "economy",
+      "title": "RBI raises repo rate by 0.50 points to 6%",
+      "scene": "bank",
+      "labels": [
+        "Repo 6%",
+        "+50 bps",
+        "RBI"
+      ],
+      "simple": "On 4 December the RBI raised the repo rate (the interest rate at which banks borrow from the RBI) by 50 basis points (0.50 percentage points) to 6%. This was twice the size of its October step. Reports say inflation had crossed the top of the RBI's target band.",
+      "remember": "The RBI is a parent turning down the heater because the house is too hot, even if the kids complain about a cold room.",
+      "why": "Higher repo rates make home, car and business loans costlier, which slows spending but cools prices.",
+      "details": [
+        "The RBI now expects inflation to average 5.3% in 2026-27, up from 5.2% in its October forecast.",
+        "One report says the rupee settled near ₹93 per dollar on 4 December (provisional figure).",
+        "One source puts October retail inflation at 6.09%; check the official release before quoting it."
+      ],
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/policy/articles/india-rbi-doubles-down-50bp-193634943.html"
+        },
+        {
+          "name": "GWC India",
+          "url": "https://www.gwcindia.in/blog/rbi-december-2026-monetary-policy-investor-impact/"
+        }
+      ]
+    },
+    {
+      "id": "startups-410m-week",
+      "category": "startups",
+      "title": "Indian startups raise about $410 million in one week",
+      "scene": "money-in",
+      "labels": [
+        "$410 mn",
+        "28 deals",
+        "+87%"
+      ],
+      "simple": "Indian startups raised about $410.2 million across 28 deals this week, Inc42 reports. That is up 87.3% from about $219 million the week before. Fintech led, helped by Navi and slice raising $100 million each.",
+      "remember": "Last week the funding tap was dripping. This week someone turned it on properly.",
+      "why": "More funding usually means more hiring and more ad spending by startups.",
+      "details": [
+        "Inc42 counts the week as 7 to 13 December.",
+        "The two big fintech rounds were announced on 8 December."
+      ],
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/from-navi-to-raphe-mphibr-indian-startups-raised-about-410-mn-this-week/"
+        },
+        {
+          "name": "StartupTalky",
+          "url": "https://startuptalky.com/news/daily-indian-funding-roundup-key-news-8-december-2026/"
+        }
+      ]
+    },
+    {
+      "id": "raphe-mphibr-unicorn",
+      "category": "startups",
+      "title": "Drone maker Raphe mPhibr reported as India's first defence-tech unicorn",
+      "scene": "money-in",
+      "labels": [
+        "$2.3 bn value",
+        "Unicorn",
+        "Defence tech"
+      ],
+      "simple": "A startup roundup reports that drone maker Raphe mPhibr raised ₹200 crore at a valuation of about $2.3 billion. That would make it India's first defence-tech unicorn, a private startup worth $1 billion or more. I could not confirm the valuation in a second source, so treat it as reported.",
+      "remember": "A unicorn is a startup that grew so valuable it became as rare as a horse with a horn.",
+      "why": "Defence is turning into a serious startup sector, which means new jobs for engineers.",
+      "details": [
+        "The company raised about $100 million in a General Catalyst-led round in June 2025.",
+        "Its stated aim is scaling manufacturing and R&D."
+      ],
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/from-navi-to-raphe-mphibr-indian-startups-raised-about-410-mn-this-week/"
+        },
+        {
+          "name": "TechCrunch (June 2025 round)",
+          "url": "https://techcrunch.com/2025/06/25/indian-drone-startup-raphe-mphibr-raises-100m-as-military-uav-demand-soars/"
+        }
+      ]
+    },
+    {
+      "id": "navi-slice-100m",
+      "category": "founders",
+      "title": "Navi and slice raise $100 million each",
+      "scene": "money-in",
+      "labels": [
+        "Navi $100 mn",
+        "slice $100 mn"
+      ],
+      "simple": "Sachin Bansal's fintech Navi and fintech lender slice each raised $100 million on 8 December, according to a funding roundup. A later roundup says Navi also filed papers for a ₹3,000 crore IPO. Other reports so far describe that IPO as planned, so the filing is not confirmed here.",
+      "remember": "Navi is a student who keeps preparing for the same exam, hoping this time the paper goes smoothly.",
+      "why": "Fintechs that raise money now are positioning themselves for the IPO window.",
+      "details": [
+        "Navi filed IPO papers for ₹3,350 crore in 2022 and never went ahead.",
+        "Reports say the planned IPO would be entirely fresh shares."
+      ],
+      "sources": [
+        {
+          "name": "StartupTalky, 8 Dec",
+          "url": "https://startuptalky.com/news/daily-indian-funding-roundup-key-news-8-december-2026/"
+        },
+        {
+          "name": "StartupTalky, 11 Dec",
+          "url": "https://startuptalky.com/news/daily-indian-funding-roundup-key-news-11-december-2026/"
+        },
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/stocks/navi-3000-crore-ipo-sebi-filing-march-2027-prosus-funding-sachin-bansal/"
+        }
+      ]
+    },
+    {
+      "id": "atomberg-ipo",
+      "category": "startups",
+      "title": "Atomberg's ₹1,329 crore IPO is open till 15 December",
+      "scene": "ipo",
+      "labels": [
+        "₹1,329 cr",
+        "Closes 15 Dec"
+      ],
+      "simple": "Fan maker Atomberg's IPO opened on 11 December and closes on 15 December. It is ₹1,329.4 crore in total: ₹423.7 crore of fresh shares and ₹901.6 crore from existing holders selling (an offer for sale). Listing is tentatively 18 December.",
+      "remember": "Fresh issue means the company gets new cash. An offer for sale means early investors cash out, like someone selling their seat at the cinema.",
+      "why": "Consumer brands like Atomberg are testing whether investors will pay for premium home appliances.",
+      "details": [
+        "Atomberg raised ₹596 crore from anchor investors before opening.",
+        "Different reports quote slightly different issue sizes."
+      ],
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/atomberg-technologies-ipo-to-open-on-dec-11"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/ipo-bound-atomberg-nets-₹596-cr-from-anchor-investors/"
+        }
+      ]
+    },
+    {
+      "id": "oyo-prism-ipo",
+      "category": "startups",
+      "title": "OYO parent PRISM opens ₹3,350 crore IPO at ₹12-13 a share",
+      "scene": "ipo",
+      "labels": [
+        "₹12-13 band",
+        "₹3,350 cr"
+      ],
+      "simple": "PRISM, the parent of OYO, opened its IPO on 11 December with a price band (the range in which investors can bid) of ₹12 to ₹13 per share. The issue closes on 15 December. Before it opened it raised ₹1,507 crore from anchor investors, with LIC and Singapore's government among the leaders.",
+      "remember": "A price band is like a bargaining range at a sabzi market, except nobody argues.",
+      "why": "OYO's listing shows if investors forgive past troubles for a profit-focused story.",
+      "details": [
+        "Updated papers earlier said ₹6,650 crore, so the size has changed.",
+        "Valuation reported by Inc42 is about ₹23,000 crore."
+      ],
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/oyo-parent-firm-prism-prices-ipo-at-rs-12-13-per-share"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/ipo-bound-prism-nets-₹1507-cr-from-anchor-investors/"
+        }
+      ]
+    },
+    {
+      "id": "fibe-ipo",
+      "category": "startups",
+      "title": "Fibe's ₹1,419 crore IPO runs 10 to 14 December",
+      "scene": "ipo",
+      "labels": [
+        "₹170-179",
+        "₹1,419 cr"
+      ],
+      "simple": "Digital lender Fibe opened a ₹1,418.8 crore IPO on 10 December with a price band of ₹170 to ₹179. It raised ₹424 crore from anchor investors (big institutions that buy a day early). The issue closes on 14 December with listing expected around 17 December.",
+      "remember": "Anchor investors are the VIP guests who sit first so that everyone else feels the party is safe.",
+      "why": "Lending apps are now going public, so rules and loan quality will be watched closely.",
+      "details": [
+        "Anchor shares are not counted in the subscription multiple.",
+        "I found no day-one subscription numbers."
+      ],
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/ipo-bound-fibe-nets-₹424-cr-from-anchor-investors/"
+        },
+        {
+          "name": "Free Press Journal",
+          "url": "https://freepressjournal.in/business/fibe-parent-joins-december-ipo-rush-with-1418-crore-issue-subscription-opens-on-december-10"
+        }
+      ]
+    },
+    {
+      "id": "ipo-record-year",
+      "category": "markets",
+      "title": "2026 IPO fundraising hits a record ₹1.97 lakh crore",
+      "scene": "ipo",
+      "labels": [
+        "₹1.97 lakh cr",
+        "Record"
+      ],
+      "simple": "A daily IPO update reports that Indian IPO fundraising in 2026 has reached a record ₹1.97 lakh crore, higher than last year's ₹1.95 lakh crore. A busy December with several startups listing helped.",
+      "remember": "India's IPO market is a wedding season that has not stopped since January.",
+      "why": "Plenty of IPOs mean plenty of jobs in banking, research and compliance, and more choice for investors.",
+      "details": [
+        "NDR InvIT Trust plans a ₹750 crore issue from 18 to 22 December.",
+        "Travelstack, the FabHotels parent, listed flat this week, per the same update."
+      ],
+      "sources": [
+        {
+          "name": "India IPO Daily Update",
+          "url": "https://www.indiaipo.in/daily-reporter/india-ipo-daily-market-ipo-updates-12th-december-2026"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/from-navi-to-raphe-mphibr-indian-startups-raised-about-410-mn-this-week/"
+        }
+      ]
+    },
+    {
+      "id": "tbx-oolka-rounds",
+      "category": "startups",
+      "title": "TBX raises $30 million, Oolka raises $45 million",
+      "scene": "money-in",
+      "labels": [
+        "TBX $30 mn",
+        "Oolka $45 mn"
+      ],
+      "simple": "TBX (earlier called TransBnk), which builds corporate banking infrastructure, raised $30 million in a Series C round led by Unbound. Oolka raised $45 million in a Series B round led by Bessemer Venture Partners.",
+      "remember": "Series letters are just report-card grades for how grown-up a startup is: A, B, C and so on.",
+      "why": "Later rounds usually mean a startup has real customers and revenue.",
+      "details": [
+        "TBX was reported on 11 December, Oolka on 10 December."
+      ],
+      "sources": [
+        {
+          "name": "StartupTalky, 11 Dec",
+          "url": "https://startuptalky.com/news/daily-indian-funding-roundup-key-news-11-december-2026/"
+        },
+        {
+          "name": "StartupTalky, 10 Dec",
+          "url": "https://startuptalky.com/news/daily-indian-funding-roundup-key-news-10-december-2026/"
+        }
+      ]
+    },
+    {
+      "id": "amazon-textile-goal",
+      "category": "global",
+      "title": "Amazon aims to ship 10% of India's textile exports by 2030",
+      "scene": "shop",
+      "labels": [
+        "10% by 2030",
+        "$27 bn exports"
+      ],
+      "simple": "At its Smbhav 2026 summit on 10 December, Amazon said it wants to enable 10% of India's textile and apparel retail exports by 2030. The government's goal is $100 billion of textile exports a year by 2030. Amazon says it has helped about $27 billion of exports from India since 2015 and targets $80 billion cumulatively by 2030.",
+      "remember": "Amazon wants to be the postman who carries Indian kurtas and carpets to the whole world.",
+      "why": "Small weavers and exporters can reach foreign buyers without opening their own shops.",
+      "details": [
+        "Textiles are about 30% of Amazon's exports from India.",
+        "Apparel exports grew over 40% and carpets over 50%, per the company."
+      ],
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/amazon-bets-on-ai-exports-and-rail-as-it-outlines-india-push-at-smbhav-2026"
+        },
+        {
+          "name": "T2 Online",
+          "url": "https://t2online.in/tech/tech-news/amazon-sets-2030-goal-for-india-s-textile-and-apparel-exports/2009755"
+        }
+      ]
+    },
+    {
+      "id": "hindware-queo-duo",
+      "category": "brands",
+      "title": "Hindware names two stars for its QUEO bathware brand",
+      "scene": "campaign",
+      "labels": [
+        "Farhan Akhtar",
+        "Ananya Panday"
+      ],
+      "simple": "Hindware named Farhan Akhtar and Ananya Panday as brand ambassadors for its luxury bathware brand QUEO. Akhtar is linked to design and precision, Panday to modern personal expression. The campaign will run on connected TV, OTT, magazines, airport hoardings and digital.",
+      "remember": "Two ambassadors for one bathtub: one for engineering and one for the Instagram photo.",
+      "why": "Most bathware brands use one celebrity. Two shows how brands talk to different buyers.",
+      "details": [
+        "Announced on 10 December 2026.",
+        "This is the company's own framing of the move."
+      ],
+      "sources": [
+        {
+          "name": "afaqs",
+          "url": "https://www.afaqs.com/news/advertising/hindware-names-farhan-akhtar-and-ananya-panday-as-queo-brand-ambassadors-12895979"
+        },
+        {
+          "name": "BestMediaInfo",
+          "url": "https://bestmediainfo.com/mediainfo/mediainfo-marketing/hindwares-queo-names-farhan-akhtar-and-ananya-panday-brand-ambassadors-12895857"
+        }
+      ]
+    },
+    {
+      "id": "india-us-trade-talks",
+      "category": "policy",
+      "title": "India and US finish another round of trade talks without a deal",
+      "scene": "regulator",
+      "labels": [
+        "Up to 25% tariff",
+        "17% cap"
+      ],
+      "simple": "India and the US held three days of talks in New Delhi, from 30 November to 2 December. The US trade office proposed tariffs of up to 25% on Indian goods, with a cap of 17% if a trade deal is signed. India called the talks positive but gave no date for a deal.",
+      "remember": "It is a bargaining match where both sides smile, shake hands and still do not sign.",
+      "why": "Tariffs decide how expensive Indian clothes, gems and engineering goods are abroad, which affects exporter jobs.",
+      "details": [
+        "The 25% is a proposal; I found no report that it has been imposed.",
+        "India rejected US claims of excess manufacturing capacity."
+      ],
+      "sources": [
+        {
+          "name": "Deccan Herald",
+          "url": "https://www.deccanherald.com/business/india-us-wrap-up-three-day-talks-on-first-phase-of-trade-pact-4239458"
+        },
+        {
+          "name": "Maritime Gateway",
+          "url": "https://www.maritimegateway.com/india-reports-progress-in-us-trade-talks-as-proposed-25-tariff-remains-under-review/"
+        }
+      ]
+    },
+    {
+      "id": "auto-retail-record",
+      "category": "economy",
+      "title": "Car and bike retail sales hit a record 41.7 lakh in November",
+      "scene": "factory",
+      "labels": [
+        "41.72 lakh",
+        "+21%",
+        "EV cars 33,420"
+      ],
+      "simple": "India's auto retail sales (vehicles actually sold to buyers) hit a record 41,72,236 units in November, up 21.23% from a year ago. Electric car sales nearly doubled to 33,420 units. 2026 sales have crossed 3 crore vehicles so far.",
+      "remember": "Retail sales count cars handed to buyers, not cars the factory sends out. It is the difference between cooking and eating.",
+      "why": "Strong sales hint at confident shoppers even with higher interest rates coming.",
+      "details": [
+        "Electric car registrations fell 11.4% from October's 37,705.",
+        "Kia overtook VinFast as the fourth-largest EV maker in November."
+      ],
+      "sources": [
+        {
+          "name": "Moneylife",
+          "url": "https://www.moneylife.in/article/indias-auto-retail-sales-hit-record-4172-lakh-in-november-2026-sales-cross-3-crore-mark/82372.html"
+        },
+        {
+          "name": "Autocar Pro",
+          "url": "https://www.autocarpro.in/news/electric-car-sales-nearly-double-in-november-cross-3-lakh-units-in-2026-136269"
+        }
+      ]
+    },
+    {
+      "id": "startup-layoffs-2026",
+      "category": "startups",
+      "title": "Startup layoffs in 2026 cross 4,300 jobs",
+      "scene": "money-out",
+      "labels": [
+        "4,300+ jobs",
+        "16 shutdowns"
+      ],
+      "simple": "Inc42 reports that Indian startups and tech firms have cut over 4,300 jobs in 2026. Livspace had the largest cut with 1,000 jobs, and gaming startup Zupee let go nearly all staff in October. Inc42 also counts 16 startup shutdowns this year.",
+      "remember": "The funding party is loud, but the cleaning crew is quietly working in the next room.",
+      "why": "Even in a funding rebound, careers at startups depend on profit, not hype.",
+      "details": [
+        "Reports link the cuts to tighter funding and AI-driven restructuring.",
+        "Zupee exited real-money gaming after the government ban."
+      ],
+      "sources": [
+        {
+          "name": "Inc42 layoffs",
+          "url": "https://inc42.com/buzz/startup-workforce-reset-4000-jobs-gone-in-ai-adoption-business-resets-in-2026/"
+        },
+        {
+          "name": "Inc42 shutdowns",
+          "url": "https://inc42.com/buzz/burn-bust-broken-bets-indias-startup-shutdowns-in-2026/"
+        }
+      ]
+    },
+    {
+      "id": "quick-commerce-shares",
+      "category": "startups",
+      "title": "Blinkit leads quick commerce with about half the market",
+      "scene": "delivery-race",
+      "labels": [
+        "Blinkit 52%",
+        "Zepto 27%",
+        "Instamart 21%"
+      ],
+      "simple": "A Business Standard estimate from July 2026 puts Blinkit at 52% of quick commerce, Zepto at 27% and Instamart at 21%. Inc42 gives different numbers, so shares depend on who measures. This is background, not a December story.",
+      "remember": "Quick commerce is a delivery race where the leader also owns the most bicycles.",
+      "why": "Dark stores (small warehouses for fast delivery) decide who wins.",
+      "details": [
+        "Blinkit had 2,243 dark stores and Instamart 1,143 as of 31 March 2026.",
+        "Zepto has filed IPO papers confidentially, per Business Standard."
+      ],
+      "sources": [
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/sectors/amazon-flipkart-quick-commerce-eternal-swiggy-competition/"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/features/quick-commerce-in-2026-a-tale-of-two-balance-sheets/"
+        }
+      ]
+    },
+    {
+      "id": "aviation-duopoly",
+      "category": "economy",
+      "title": "IndiGo and Air India group hold over 90% of the domestic market",
+      "scene": "idea",
+      "labels": [
+        "90%+ share",
+        "Duopoly"
+      ],
+      "simple": "Gulf News reports that IndiGo and the Air India group together control more than 90% of India's domestic airline market. This is called a duopoly (two big sellers). Mumbai flights are also moving in phases to the new Navi Mumbai airport.",
+      "remember": "Two giant elephants share the jungle and smaller animals look for a gap.",
+      "why": "Little competition can mean higher fares and less choice for travellers.",
+      "details": [
+        "Air India Express began international flights from Navi Mumbai on 15 July 2026.",
+        "The civil aviation minister has said India needs more large airlines."
+      ],
+      "sources": [
+        {
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/business/aviation/indigos-dominance-over-indias-skies-tested-by-new-airline-entries-after-disruptions-1.500389803"
+        },
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/amp/nri/story/abu-dhabi-flyers-good-news-air-india-express-to-start-direct-flights-from-navi-mumbai-in-july-538311-2026-06-21"
+        }
+      ]
+    },
+    {
+      "id": "jio-airtel-ai-bets",
+      "category": "tech",
+      "title": "Jio and Airtel pour money into AI data centres",
+      "scene": "phone",
+      "labels": [
+        "Jio ~$110 bn",
+        "Airtel Nxtra"
+      ],
+      "simple": "In February 2026 Mukesh Ambani unveiled a roughly $110 billion, seven-year plan for AI data centres and services. Airtel is expanding its Nxtra data centres from 240 to 400 megawatts. Telecom firms together plan over ₹1 lakh crore for AI infrastructure. This is background, not December news.",
+      "remember": "Phone companies used to sell talk time. Now they want to sell brain power.",
+      "why": "Data centre and AI jobs may grow, and Indian firms want to host Indian data at home.",
+      "details": [
+        "Airtel is building a one-gigawatt AI hub with Google in Visakhapatnam.",
+        "Figures are company plans, not completed spending."
+      ],
+      "sources": [
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/2026/02/20/jio_ai_plans_india_summit/"
+        },
+        {
+          "name": "Goodreturns",
+          "url": "https://www.goodreturns.in/news/indian-telecom-companies-announce-major-investment-in-ai-data-centres-1476836.html"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "By how much did the RBI raise the repo rate on 4 December?",
+      "options": [
+        "0.25 points",
+        "0.50 points",
+        "1 point",
+        "It did not change it"
+      ],
+      "answer": 1,
+      "explain": "It raised the rate by 50 basis points (0.50 points) to 6%."
+    },
+    {
+      "q": "How many points did the Sensex gain on Friday 11 December?",
+      "options": [
+        "About 202",
+        "About 765",
+        "About 683",
+        "About 1,200"
+      ],
+      "answer": 1,
+      "explain": "The Sensex rose 765.42 points to 84,605.19. 202 was the Nifty's gain."
+    },
+    {
+      "q": "What is a price band in an IPO?",
+      "options": [
+        "The IPO's closing date",
+        "The range in which investors can bid",
+        "The fee paid to bankers",
+        "The number of shares"
+      ],
+      "answer": 1,
+      "explain": "It is the range of prices per share, such as PRISM's ₹12 to ₹13."
+    },
+    {
+      "q": "Which two raised $100 million each on 8 December?",
+      "options": [
+        "Navi and slice",
+        "OYO and Fibe",
+        "TBX and Oolka",
+        "Atomberg and Zepto"
+      ],
+      "answer": 0,
+      "explain": "Navi and slice each raised $100 million."
+    },
+    {
+      "q": "Mysore Sandal Soap began in 1916 because of what?",
+      "options": [
+        "A film star's advertisement",
+        "Sandalwood that could not be exported in World War I",
+        "A foreign soap ban",
+        "A Tata investment"
+      ],
+      "answer": 1,
+      "explain": "Excess sandalwood could not be exported to Europe during World War I, so the Mysore government set up a soap factory."
+    }
+  ]
+}

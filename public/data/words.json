@@ -234,5 +234,18 @@
     "simple": "In an IPO, an offer for sale is when existing shareholders sell some of their shares to new investors. The company itself does not get that money; the sellers do.",
     "example": "Like your friend selling her old phone to you: the phone company earns nothing from that sale.",
     "whyNow": "Atomberg's IPO has a fresh issue of ₹425 crore, where the company gets money, plus an offer for sale of ₹904.56 crore, where existing investors sell."
+  },
+  {
+    "id": "unicorn",
+    "word": "Unicorn",
+    "scene": "money-in",
+    "labels": [
+      "$1 bn+",
+      "Private startup"
+    ],
+    "added": "2026-12-13",
+    "simple": "A startup that is not listed on the stock market but is valued at $1 billion (about ₹9,000 crore or more) or higher.",
+    "example": "Your friend's chai stall suddenly valued at ₹9,000 crore by investors, even though it is still just a stall.",
+    "whyNow": "This week Raphe mPhibr was reported as India's first defence-tech unicorn at about $2.3 billion."
   }
 ]
