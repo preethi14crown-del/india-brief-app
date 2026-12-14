@@ -1,0 +1,558 @@
+{
+  "date": "2026-12-14",
+  "summary": [
+    "The RBI's 6% repo rate and 6.09% October inflation keep borrowing costs and food prices in focus.",
+    "Navi raised another $100 million, Atomberg's IPO drew strong day-one demand, and trade talks with the US continue.",
+    "Tata and Mahindra lead the electric car surge, and the Cabinet opened heritage sites to private investment."
+  ],
+  "marketMood": {
+    "mood": "up",
+    "text": "Sensex 84,605.19 (+0.91%) and Nifty 25,921.80 (+0.79%) at the Friday 11 Dec close; Monday trading has not started."
+  },
+  "featuredLegend": "tanishq",
+  "featuredWord": "monetary-policy-committee",
+  "stories": [
+    {
+      "id": "nifty-steady-week",
+      "category": "markets",
+      "title": "Nifty parks near 25,900 all week",
+      "scene": "market-up",
+      "labels": [
+        "Sensex 84,605",
+        "Nifty 25,922"
+      ],
+      "simple": "Last week the Nifty 50 (the NSE list of 50 big companies) closed between 25,921 and 25,963 on the days we have data for. On Friday 11 December the Sensex closed at 84,605.19 and the Nifty at 25,921.80. Today is Monday, so these are the latest closing numbers.",
+      "remember": "Like a cricket batter who keeps scoring 25-30 runs a day: nothing dramatic, but he is not getting out either.",
+      "why": "A calm market makes it easier for companies to plan IPOs and for you to see which news actually moves prices.",
+      "details": [
+        "Sensex closes: 7 Dec 84,478.13; 8 Dec 84,406.94; 9 Dec 84,512.45; 11 Dec 84,605.19.",
+        "Nifty closes: 7 Dec 25,921.20; 8 Dec 25,935.35; 9 Dec 25,963.35; 11 Dec 25,921.80.",
+        "We found no figure for 10 December in our sources, so we leave it out."
+      ],
+      "sources": [
+        {
+          "name": "Kotak Neo closing bell, 11 Dec",
+          "url": "https://www.kotakneo.com/news/market-news/closing-bell-11-december-2026-benchmarks-recover-from-early-selling-pressure-close-in-positive-territory/"
+        },
+        {
+          "name": "HDFC Sky market close, 9 Dec",
+          "url": "https://hdfcsky.com/news/market-close-report-today-december-9-2026-sensex-nifty-end-marginally-higher-ahead-of-fed-rate-decision"
+        }
+      ]
+    },
+    {
+      "id": "rbi-minutes-next",
+      "category": "economy",
+      "title": "RBI hiked to 6%: minutes due 18 December",
+      "scene": "bank",
+      "labels": [
+        "Repo rate 6%",
+        "Minutes 18 Dec"
+      ],
+      "simple": "On 4 December the RBI raised the repo rate (the rate at which banks borrow from the RBI) by 0.50 points to 6%, after a 0.25 point rise in October. It kept a \"calibrated tightening\" stance, meaning it is ready to keep rates high or raise them. The RBI release shows a 5-1 vote, with one member wanting only 0.25 points, though one outlet called it unanimous. The detailed minutes of the meeting are due on 18 December.",
+      "remember": "The RBI is like a parent turning down the cooker flame: you watch for what the minutes say about how long it stays low.",
+      "why": "Higher repo rates make home, car and business loans costlier, and push companies to rethink expansion plans.",
+      "details": [
+        "The RBI lifted its FY27 GDP growth forecast to 7.5% and its FY27 inflation forecast to 5.3%.",
+        "It expects inflation to stay above 6% in the remaining two quarters of FY27.",
+        "The next policy meeting is on 3-5 February 2027."
+      ],
+      "sources": [
+        {
+          "name": "Moneylife",
+          "url": "https://www.moneylife.in/article/rbi-raises-repo-rate-by-50bps-to-6-percentage-retains-calibrated-tightening-stance/82355.html"
+        },
+        {
+          "name": "RBI press release",
+          "url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116"
+        }
+      ]
+    },
+    {
+      "id": "cpi-october-breach",
+      "category": "economy",
+      "title": "Retail inflation crossed the RBI ceiling in October",
+      "scene": "bank",
+      "labels": [
+        "CPI 6.09%",
+        "Food 8.94%"
+      ],
+      "simple": "Retail inflation (CPI, the rise in prices that households pay) hit 6.09% in October 2026, above the RBI's 6% upper comfort limit. Food inflation was 8.94%. This uses the new CPI series with 2024 as base year. November figures were due for release today, 14 December, and we do not yet have them.",
+      "remember": "Your monthly grocery list quietly gained weight while you were not looking.",
+      "why": "Higher food prices squeeze what families spend on brands, which hurts FMCG sales and keeps interest rates high.",
+      "details": [
+        "One report said a home-cooked thali had become about 11% costlier.",
+        "Analysts expected inflation to stay high because of food prices.",
+        "The October reading was the first breach of the RBI's upper limit in two years, per the report."
+      ],
+      "sources": [
+        {
+          "name": "Drishti IAS",
+          "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/retail-inflation-breaches-rbis-upper-tolerance-limit-of-6/print_manually"
+        },
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/india/story/your-home-cooked-thali-gets-11-costlier-as-retail-inflation-is-expected-to-stay-high-in-november-571666-2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "rupee-93-dollar",
+      "category": "global",
+      "title": "Rupee hovers near 93 as the dollar hits a 21-month high",
+      "scene": "oil-global",
+      "labels": [
+        "₹93 per $",
+        "Brent ~$91"
+      ],
+      "simple": "The rupee settled at 92.95 per US dollar on 2 December and ended that week at about 93.00, even after the RBI hiked rates. One report said the dollar was at a 21-month high. Crude oil (Brent) was around $91 a barrel after falling about 4% in the week. India imports close to 90% of its crude, paid for in dollars.",
+      "remember": "The rupee is like a student whose rent is due in dollars: every time oil gets pricey, more rupees disappear.",
+      "why": "A weak rupee makes imported fuel, phones and electronics costlier, and raises costs for companies that borrow abroad.",
+      "details": [
+        "The rupee set an all-time low near 97 in May 2026, per one report.",
+        "Rupee figures are from early December; we found none dated after about 5 December."
+      ],
+      "sources": [
+        {
+          "name": "ThePrint",
+          "url": "https://theprint.in/economy/rupee-drops-53-paise-to-settle-at-92-95-against-us-dollar/3115862/"
+        },
+        {
+          "name": "HDFC Sky",
+          "url": "https://hdfcsky.com/news/rupee-slips-3-paise-to-93-00-as-rbis-50-bps-hike-fails-to-offset-dollars-21-month-high"
+        }
+      ]
+    },
+    {
+      "id": "trade-talks-25-tariff",
+      "category": "policy",
+      "title": "India-US trade talks: 25% tariff hangs, 17% if a deal lands",
+      "scene": "handshake",
+      "labels": [
+        "25% → 17%",
+        "3-day talks"
+      ],
+      "simple": "A US team led by Brendan Lynch held talks in New Delhi from 30 November to 2 December. The US has proposed a tariff of up to 25% on Indian goods, which could fall to 17% if a trade agreement is reached. India called the talks positive, and the External Affairs ministry said the deal is at an advanced stage, but no signing date has been announced.",
+      "remember": "It is like two shopkeepers haggling: both smile, nobody has paid yet.",
+      "why": "Tariffs decide whether Indian garments, shrimp, gems and auto parts stay cheap enough to win in the US.",
+      "details": [
+        "An earlier interim framework in February set an 18% US tariff rate on Indian goods.",
+        "India's trade surplus with the US fell to $34.4 billion in 2025-26 from $40.89 billion.",
+        "We did not find confirmation that the 25% tariff has actually been imposed."
+      ],
+      "sources": [
+        {
+          "name": "Deccan Herald",
+          "url": "https://www.deccanherald.com/business/india-us-wrap-up-three-day-talks-on-first-phase-of-trade-pact-4239458"
+        },
+        {
+          "name": "Deccan Herald (tariff threat)",
+          "url": "https://www.deccanherald.com/business/india-us-begin-fresh-trade-talks-amid-25-tariff-threat-4236544"
+        }
+      ]
+    },
+    {
+      "id": "heritage-ppp-policy",
+      "category": "policy",
+      "title": "Cabinet lets private firms fund facilities at heritage sites",
+      "scene": "regulator",
+      "labels": [
+        "Heritage PPP",
+        "₹10,000 cr target"
+      ],
+      "simple": "On 9 December the Union Cabinet approved a National Policy for Heritage Public-Private Partnerships (PPP, where the government and companies share a project). Private firms can build visitor facilities at centrally protected monuments, while the government keeps control of conservation. Business Today reports a target of about ₹10,000 crore of private investment.",
+      "remember": "Imagine a company running the cafe and washrooms at the Red Fort while the government still guards the walls.",
+      "why": "It opens work for hospitality, design, tourism and CSR teams, and could make monument visits more comfortable.",
+      "details": [
+        "A Deccan Herald headline says the plan aims to upgrade 500 monuments.",
+        "IBEF put the figure at US$1.06 billion and 80,000 jobs; these targets are reported estimates.",
+        "The same Cabinet meeting reportedly cleared Sagarmala 2.0, a ports scheme."
+      ],
+      "sources": [
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/india/story/cabinet-approves-heritage-ppp-policy-targets-rs10000-crore-private-investment-572160-2026-12-09"
+        },
+        {
+          "name": "IBEF",
+          "url": "https://www.ibef.org/news/cabinet-clears-heritage-ppp-policy-us-1-06-billion-investment-80-000-jobs-targeted"
+        }
+      ]
+    },
+    {
+      "id": "sagarmala-2",
+      "category": "policy",
+      "title": "Sagarmala 2.0: a 10-year ports and shipping push",
+      "scene": "factory",
+      "labels": [
+        "Sagarmala 2.0",
+        "10-year plan"
+      ],
+      "simple": "The Cabinet also reportedly approved Sagarmala 2.0, a ten-year scheme from 2026-27 for ports and shipping. Sagarmala means \"garland of the sea\": it connects ports, roads and rail so goods move cheaper. One report gives the outlay as ₹18,872 crore for this and the heritage scheme together, but the text of the report gives a different number, so treat it as unconfirmed.",
+      "remember": "Think of ports as railway stations for ships: Sagarmala builds the station roads.",
+      "why": "Cheaper logistics help exporters, D2C brands and e-commerce companies cut delivery costs.",
+      "details": [
+        "The report links it to a Maritime Amrit Kaal Vision 2047.",
+        "Only one outlet in our search covered it, so details may change."
+      ],
+      "sources": [
+        {
+          "name": "Dynamite News",
+          "url": "https://www.dynamitenews.com/national/union-cabinet-sagarmala-20-scheme-heritage-public-private-partership-heritage-ppp-maritime-india-vision-2030-maritime-amrit-kaal-vision-2047"
+        }
+      ]
+    },
+    {
+      "id": "trai-ai-rules-pushback",
+      "category": "tech",
+      "title": "Jio, Airtel and Vi push back on TRAI's draft AI rules",
+      "scene": "phone",
+      "labels": [
+        "TRAI AI draft",
+        "Jio · Airtel · Vi"
+      ],
+      "simple": "TRAI, the telecom regulator, released draft AI rules for telecom on 30 October. Reliance Jio, Bharti Airtel and Vodafone Idea replied this month that a telecom-only AI framework is not needed, or should be advisory rather than compulsory. Airtel even questioned whether TRAI has power over AI. Jio and Airtel want sensitive AI data kept in India.",
+      "remember": "It is like three drivers telling a traffic cop, \"Please just give us advice, not a challan.\"",
+      "why": "The rules will decide how costly it is for telecom firms and apps to use AI for customer service and networks.",
+      "details": [
+        "The industry body COAI made its submission on 4 December.",
+        "Vodafone Idea said to regulate the harm, not the tool."
+      ],
+      "sources": [
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/india/story/telecom-giants-push-back-on-trai-draft-ai-rules-urge-national-framework-and-non-binding-norms-572263-2026-12-10"
+        },
+        {
+          "name": "Gizbot",
+          "url": "https://www.gizbot.com/news/jio-airtel-vi-push-back-trai-draft-ai-rules-telecom-130289.html"
+        }
+      ]
+    },
+    {
+      "id": "navi-series-b",
+      "category": "startups",
+      "title": "Navi raises another $100 million, led by Elevation Capital",
+      "scene": "money-in",
+      "labels": [
+        "Navi $100M",
+        "Series B"
+      ],
+      "simple": "Sachin Bansal's fintech Navi raised $100 million in a Series B round led by Elevation Capital, with Prosus also taking part. This follows a $100 million Prosus investment in August. Together that is $200 million of outside money in under four months.",
+      "remember": "Navi is a shop that spent years running on the owner's own savings and now has two big outside investors at the counter.",
+      "why": "Fresh money lets fintechs lend, advertise and hire, but investors will expect profits and an eventual listing.",
+      "details": [
+        "Elevation joins Navi's board.",
+        "Reports say the earlier Prosus deal valued Navi at about $1.3 billion, vs about $2 billion sought in 2024 (people familiar with the matter).",
+        "Navi's IPO plans were reported, but this announcement gave no update on them."
+      ],
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/navi-raises-additional-usd-100m-from-elevation-capital-prosus"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/sachin-bansals-navi-bags-100-mn-from-elevation-capital-prosus/"
+        }
+      ]
+    },
+    {
+      "id": "bansal-navi-valuation",
+      "category": "founders",
+      "title": "Sachin Bansal's second act: Navi took a lower price to get big backers",
+      "scene": "idea",
+      "labels": [
+        "Sachin Bansal",
+        "$1.3B vs $2B"
+      ],
+      "simple": "Sachin Bansal co-founded Flipkart and later started Navi. Reports said Prosus put in $100 million in August at a lower price than Navi once hoped for, valuing it at about $1.3 billion instead of about $2 billion. These valuation numbers come from people familiar with the matter and are not official.",
+      "remember": "It is like selling your old scooter for less than you wanted, because the buyer also brings a mechanic.",
+      "why": "Founders sometimes accept lower valuations to get strong investors, and that can matter more than the headline number.",
+      "details": [
+        "Navi was reported to be planning an IPO of about ₹3,000 crore.",
+        "Navi's solo run (no outside investors) ended in August 2026, per Inc42."
+      ],
+      "sources": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/navi-prosus-100m-first-institutional-round"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/features/navis-solo-run-ends/"
+        }
+      ]
+    },
+    {
+      "id": "weekly-funding-403m",
+      "category": "startups",
+      "title": "Indian startups raised about $403 million in a week",
+      "scene": "money-in",
+      "labels": [
+        "$403M",
+        "27 deals"
+      ],
+      "simple": "YourStory counts $403 million raised across 27 deals in the week of 5-11 December, helped by two $100 million rounds from Navi and slice. Other trackers count differently: Inc42 reported $132.7 million for 1-5 December, and Entrackr about $208.81 million for 30 November-5 December.",
+      "remember": "Funding trackers are like cricket scorers from different TV channels: same match, slightly different totals.",
+      "why": "It shows investors are still writing big cheques for fintech, but only a few startups get them.",
+      "details": [
+        "Numbers differ because of how debt, undisclosed and secondary deals are counted.",
+        "Delhi-NCR led by deal count (8) in Entrackr's early December week, with Bengaluru at 7."
+      ],
+      "sources": [
+        {
+          "name": "YourStory weekly roundup",
+          "url": "https://yourstory.com/2026/12/weekly-funding-roundup-dec-5-11-vc-inflows-surge-100m-deals"
+        },
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-nov-30-dec-05-12868261"
+        }
+      ]
+    },
+    {
+      "id": "atomberg-day1",
+      "category": "startups",
+      "title": "Atomberg's IPO draws strong demand on day one",
+      "scene": "ipo",
+      "labels": [
+        "Atomberg IPO",
+        "2.4x on day 1"
+      ],
+      "simple": "Atomberg Technologies, the maker of energy-saving BLDC fans, opened its IPO on 11 December. HDFC Sky reported about 2.40 times subscription by 4:53 pm IST on day one, which means investors bid for about 2.4 times the shares on offer. Bidding closes on 15 December, with listing expected on 18 December.",
+      "remember": "Day-one demand is like a long queue outside a new restaurant: a good sign, but the food still has to be good.",
+      "why": "A strong IPO shows investors will pay for India's consumer hardware brands.",
+      "details": [
+        "Different sites gave different day-one figures at different times (from 1.28x to 2.42x).",
+        "Price band was ₹120-127 per one source, ₹120-128 per another: check the exchange.",
+        "Refunds and share credit are scheduled for 17 December."
+      ],
+      "sources": [
+        {
+          "name": "HDFC Sky",
+          "url": "https://hdfcsky.com/news/atomberg-technologies-ipo-subscription-status-day-1"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/atombergs-ipo-oversubscribed-1-51x-within-hours-on-day-1/"
+        }
+      ]
+    },
+    {
+      "id": "ipo-pile-up",
+      "category": "markets",
+      "title": "A crowded IPO week: Veritas, InCred, Lalbaba and more",
+      "scene": "ipo",
+      "labels": [
+        "5+ IPOs open",
+        "9-15 Dec"
+      ],
+      "simple": "Several issues were open at once this month. Veritas Finance (9-11 Dec, ₹333-351) and InCred Holdings (9-11 Dec, ₹123-130) ran together, followed by Social Worth Technologies (10-14 Dec) and Lalbaba Engineering (10-14 Dec). Grey market premium (GMP, an unofficial price in unlisted shares) looked small for the first two, at ₹5 and ₹0.",
+      "remember": "IPO week is like wedding season: many invitations, and you cannot attend them all.",
+      "why": "Investors must pick carefully; lots of issues can spread money thin.",
+      "details": [
+        "Dates and price bands differ across sources.",
+        "GMP is unofficial and can change daily."
+      ],
+      "sources": [
+        {
+          "name": "GMPIPOWatch open IPO list",
+          "url": "https://www.gmpipowatch.in/mainboard/open"
+        },
+        {
+          "name": "Dhan December IPO list",
+          "url": "https://dhan.co/blog/ipo/upcoming-ipos-in-dec-26-mainboards-and-smes/"
+        }
+      ]
+    },
+    {
+      "id": "ev-tata-mahindra-70",
+      "category": "brands",
+      "title": "Tata and Mahindra drive nearly 70% of electric car growth",
+      "scene": "factory",
+      "labels": [
+        "Tata 1,32,133",
+        "Mahindra 75,166"
+      ],
+      "simple": "Tata Motors and Mahindra together made up about 69.7% of the growth in electric passenger vehicle registrations in January-November 2026, per VAHAN data reported by Autocar Pro. Tata registered 1,32,133 (up 91%), and Mahindra 75,166 (up 124.3%). Maruti, with its e Vitara launched in February, had 13,342.",
+      "remember": "Two big brothers did most of the carrying while the others are still tying their shoelaces.",
+      "why": "Home-grown brands are winning in EVs, which matters for jobs and for India's oil import bill.",
+      "details": [
+        "Autocar India expects a record 3.5-3.6 lakh electric cars in 2026.",
+        "November retail: Tata 13,611, Mahindra 7,717, JSW MG 5,643."
+      ],
+      "sources": [
+        {
+          "name": "Autocar Pro",
+          "url": "https://www.autocarpro.in/news/tata-motors-mahindra-account-for-nearly-70-percent-of-indias-electric-car-market-growth-in-2026-136273"
+        },
+        {
+          "name": "Autocar Pro (November)",
+          "url": "https://www.autocarpro.in/news/electric-car-sales-nearly-double-in-november-cross-3-lakh-units-in-2026-136269"
+        }
+      ]
+    },
+    {
+      "id": "maruti-tata-nov-sales",
+      "category": "brands",
+      "title": "Maruti and Tata car sales rose in November",
+      "scene": "factory",
+      "labels": [
+        "Maruti 2,35,478",
+        "Tata PV 62,158"
+      ],
+      "simple": "Maruti Suzuki's November sales rose 2.8% to 2,35,478 units. Tata Motors Passenger Vehicles sold 62,158 units, up 5%, while its EV volumes roughly doubled. These are wholesale-style company numbers, not the same as registrations.",
+      "remember": "Maruti is the steady elephant; Tata is the faster horse running next to it.",
+      "why": "Car demand is a sign of how confident middle-class buyers feel about jobs and loans.",
+      "details": [
+        "Figures differ across sources because of different measures."
+      ],
+      "sources": [
+        {
+          "name": "Autocar India",
+          "url": "https://www.autocarindia.com/car-news/tata-mahindra-account-for-nearly-70-percent-of-indias-ev-growth-in-2026-441475"
+        }
+      ]
+    },
+    {
+      "id": "quick-commerce-split",
+      "category": "startups",
+      "title": "Quick commerce: Blinkit leads, but numbers vary",
+      "scene": "delivery-race",
+      "labels": [
+        "Blinkit ~52%",
+        "Zepto 27%"
+      ],
+      "simple": "Business Standard says Blinkit has a 52% share of quick commerce, Zepto 27% and Instamart 21%. Other estimates differ: Bain, cited by Inc42, puts Blinkit nearer 44%. Blinkit had 2,243 dark stores (small warehouses) against Instamart's 1,143 as of 31 March 2026.",
+      "remember": "It is a three-lane race, and each referee has a different stopwatch.",
+      "why": "Share decides who can afford discounts, and who gets investors' money first.",
+      "details": [
+        "Amazon is expanding Amazon Now to 300+ cities, per Business Standard.",
+        "Eternal and Swiggy lost over $15 billion in market value as rivals grew, per the same report.",
+        "Zepto filed confidential IPO papers in December 2025; we found no update."
+      ],
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/features/quick-commerce-in-2026-a-tale-of-two-balance-sheets/"
+        },
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/sectors/amazon-flipkart-quick-commerce-eternal-swiggy-competition/"
+        }
+      ]
+    },
+    {
+      "id": "navi-mumbai-airport-shift",
+      "category": "global",
+      "title": "IndiGo and Air India begin shifting flights to Navi Mumbai",
+      "scene": "people-map",
+      "labels": [
+        "Navi Mumbai",
+        "Dec 2026"
+      ],
+      "simple": "IndiGo and the Air India group are moving some flights from Mumbai's main airport to Navi Mumbai in phases from December 2026. Air India Express will start four daily domestic flights there in December, with Kuwait and Oman services from January 2027. Together, IndiGo and the Air India group hold over 90% of India's domestic market.",
+      "remember": "Mumbai's runway is a crowded local train; Navi Mumbai adds a new platform.",
+      "why": "More capacity can reduce delays and open new jobs around the new airport.",
+      "details": [
+        "Reports say about 12 international flights will shift.",
+        "Details come from secondary news sources; check airlines for final schedules."
+      ],
+      "sources": [
+        {
+          "name": "Swarajya",
+          "url": "https://swarajyamag.com/news-brief/indigo-and-air-india-group-to-shift-12-international-flights-to-navi-mumbai-airport-from-december-2026"
+        },
+        {
+          "name": "Inside Flyer",
+          "url": "https://www.insideflyer.com/posts/airlines-schedule-mumbai-flight-shifts-to-navi-mumbai/"
+        }
+      ]
+    },
+    {
+      "id": "census-2027-digital",
+      "category": "policy",
+      "title": "Census 2027: first digital count with caste data",
+      "scene": "people-map",
+      "labels": [
+        "₹11,718 cr",
+        "30 lakh staff"
+      ],
+      "simple": "The Cabinet earlier approved ₹11,718 crore for Census 2027. The housing phase ran April-September 2026, and the headcount of people comes in February 2027, with caste data included. About 30 lakh field staff will use digital tools, a first for India. Snow-bound areas count earlier, in September 2026.",
+      "remember": "A census is a huge class attendance, but this time the teacher uses a tablet.",
+      "why": "Population data decides how seats, funds and markets are planned, and brands use it to find where customers live.",
+      "details": [
+        "The cabinet approval was on 12 December 2025.",
+        "Delimitation talk (redrawing seats) depends on census data."
+      ],
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/amp/india-news/census-2027-cabinet-announcement-budget-dates-125121200772_1.html"
+        },
+        {
+          "name": "PM India",
+          "url": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-scheme-of-conduct-of-census-of-india-2027"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "By how much did the RBI raise the repo rate on 4 December 2026?",
+      "options": [
+        "0.25 points",
+        "0.50 points",
+        "1 point",
+        "No change"
+      ],
+      "answer": 1,
+      "explain": "It rose 0.50 points (50 basis points) to 6%."
+    },
+    {
+      "q": "What was India's retail inflation in October 2026?",
+      "options": [
+        "4.2%",
+        "5.3%",
+        "6.09%",
+        "8.94%"
+      ],
+      "answer": 2,
+      "explain": "It was 6.09%, above the RBI's 6% ceiling. 8.94% was food inflation."
+    },
+    {
+      "q": "Which two carmakers drove about 70% of electric car growth in Jan-Nov 2026?",
+      "options": [
+        "Maruti and Kia",
+        "Tata and Mahindra",
+        "MG and VinFast",
+        "Hyundai and Honda"
+      ],
+      "answer": 1,
+      "explain": "Tata and Mahindra together accounted for 69.7% of the growth."
+    },
+    {
+      "q": "What did Tanishq's purity-testing karatmeter help build?",
+      "options": [
+        "Cheaper gold",
+        "Trust in gold purity",
+        "More discounts",
+        "Faster delivery"
+      ],
+      "answer": 1,
+      "explain": "Tanishq built trust in a market where buyers worried about purity."
+    },
+    {
+      "q": "What is the Monetary Policy Committee (MPC)?",
+      "options": [
+        "A bank union",
+        "The RBI panel that votes on the repo rate",
+        "A stock exchange",
+        "A tax body"
+      ],
+      "answer": 1,
+      "explain": "The MPC votes on the repo rate; its minutes are due on 18 December."
+    }
+  ]
+}

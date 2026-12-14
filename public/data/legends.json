@@ -688,5 +688,55 @@
         "url": "https://thebetterindia.com/117267/history-mysore-sandal-soap-karnataka-wodeyar-visveswaraya-shastry"
       }
     ]
+  },
+  {
+    "id": "tanishq",
+    "name": "Tanishq",
+    "era": "1995 – today",
+    "tagline": "The jeweller that made Indians trust gold purity.",
+    "added": "2026-12-14",
+    "acts": [
+      {
+        "title": "The situation",
+        "scene": "shop",
+        "labels": [
+          "Pre-1995"
+        ],
+        "text": "Most Indians bought gold from the neighbourhood jeweller. Buyers often worried about purity and fair pricing, and had little way to check."
+      },
+      {
+        "title": "The big idea",
+        "scene": "idea",
+        "labels": [
+          "Titan · Tata",
+          "Purity"
+        ],
+        "text": "Titan, part of the Tata group, launched Tanishq in 1995 as a branded jewellery chain built on trust. Stores added purity-testing machines (karatmeter) so buyers could see the carat for themselves."
+      },
+      {
+        "title": "What happened",
+        "scene": "market-up",
+        "labels": [
+          "Titan's big earner"
+        ],
+        "text": "Tanishq grew into one of India's best-known jewellery brands and a major part of Titan's business. Its stores and ads turned buying jewellery into a branded experience."
+      },
+      {
+        "title": "The lesson",
+        "scene": "campaign",
+        "labels": [
+          "Trust sells"
+        ],
+        "text": "Where customers fear being cheated, proof and transparency beat the loudest advertising."
+      }
+    ],
+    "lesson": "In a market with a trust gap, give customers a way to verify and you become the default choice.",
+    "steal": "If you sell something people worry about (tutoring, thrift, repairs), show proof: a visible test, a guarantee or reviews.",
+    "sources": [
+      {
+        "name": "Wikipedia: Tanishq",
+        "url": "https://en.wikipedia.org/wiki/Tanishq"
+      }
+    ]
   }
 ]
