@@ -1,0 +1,576 @@
+{
+  "date": "2026-12-15",
+  "summary": [
+    "Retail inflation rose to 6.17% in November, with food prices and onions leading the jump.",
+    "India and the US announced an interim trade deal, while a Microsoft Azure outage grounded 12% of IndiGo flights.",
+    "IPO season is busy with Carlsberg India, Fibe, Atomberg and Navi's filing, while Raphe mPhibr became a defence-tech unicorn."
+  ],
+  "marketMood": {
+    "mood": "flat",
+    "text": "Nifty ended near 25,931.50 and Sensex near 84,600, both almost flat, as of the close on Monday 14 December."
+  },
+  "featuredLegend": "asian-paints",
+  "featuredWord": "drhp",
+  "stories": [
+    {
+      "id": "cpi-nov-617",
+      "category": "economy",
+      "title": "Retail inflation hits 6.17%, a 25-month high",
+      "scene": "bank",
+      "labels": [
+        "CPI 6.17%",
+        "Food 9.04%"
+      ],
+      "simple": "Retail inflation (CPI, the rise in what ordinary shoppers pay) was 6.17% in November, up from 6.09% in October, per provisional government data. It is the highest since October 2024.",
+      "remember": "Your grocery bill is a balloon: every month more air goes in, and this month the air was mostly onions.",
+      "why": "Higher prices squeeze household budgets and make it harder for the RBI to cut interest rates, which affects loan EMIs and company costs.",
+      "details": [
+        "Food inflation was reported at 9.04% in November, up from 8.94% in October.",
+        "Rural inflation was 6.74% and urban 5.46%.",
+        "It is the second straight month above the RBI's 6% upper tolerance limit.",
+        "December data is due on 12 January 2027."
+      ],
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/economy/news/india-retail-inflation-november-2026-cpi-food-inflation-onion-prices-126121400775_1.html"
+        },
+        {
+          "name": "The Tribune",
+          "url": "https://www.tribuneindia.com/news/business/cpi-inflation-climbs-to-6-17-in-november-highest-since-october-2024"
+        }
+      ]
+    },
+    {
+      "id": "onion-prices-surge",
+      "category": "economy",
+      "title": "Onion prices are up 117% from a year ago",
+      "scene": "shop",
+      "labels": [
+        "Onion +117.87%",
+        "Garlic +65.84%"
+      ],
+      "simple": "Reports on the November inflation data say onion prices jumped about 118% compared with last year, and garlic rose about 66%. Vegetables like these are a big reason food inflation is high.",
+      "remember": "Onions have a history of making people cry, and now it is the price tag doing it.",
+      "why": "Restaurants, FMCG food brands and cloud kitchens feel it first, because onion is in almost every Indian dish.",
+      "details": [
+        "The figures are year-on-year changes from the November CPI release.",
+        "Food and beverages make up about 36.75% of the CPI basket, per one report."
+      ],
+      "sources": [
+        {
+          "name": "The Statesman",
+          "url": "https://www.thestatesman.com/business/retail-inflation-rises-to-6-17pc-in-november-food-inflation-hits-9-04pc-1503674486.html"
+        },
+        {
+          "name": "IndexBox",
+          "url": "https://www.indexbox.io/blog/india-retail-inflation-rises-to-617-in-november-2026-food-inflation-at-904/"
+        }
+      ]
+    },
+    {
+      "id": "rbi-hike-6",
+      "category": "economy",
+      "title": "RBI hikes its key rate by 50 bps to 6%, reports say",
+      "scene": "bank",
+      "labels": [
+        "RBI",
+        "+50 bps",
+        "6%"
+      ],
+      "simple": "A Yahoo Finance report says the RBI raised its main interest rate (the repo rate, the rate at which banks borrow from the RBI) by 50 basis points to 6% on 4 December, after inflation crossed the top of its target band. A basis point is one-hundredth of a percent.",
+      "remember": "The RBI turned the thermostat up because the economy's room was getting too hot.",
+      "why": "Higher rates mean costlier home and car loans, but better returns on fixed deposits.",
+      "details": [
+        "That was twice the size of October's step, per the report.",
+        "Other outlets differ slightly on the date of the announcement, so check the RBI's own release.",
+        "The report says the RBI expects FY27 inflation to average 5.3%."
+      ],
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/policy/articles/india-rbi-doubles-down-50bp-193634943.html"
+        },
+        {
+          "name": "Drishti IAS",
+          "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/rbi-monetary-policy-review-december-2026"
+        }
+      ]
+    },
+    {
+      "id": "markets-flat-dec14",
+      "category": "markets",
+      "title": "Sensex and Nifty end flat as investors book profits",
+      "scene": "market-down",
+      "labels": [
+        "Nifty 25,931.50",
+        "Flat"
+      ],
+      "simple": "On Monday 14 December, the Nifty edged up about 9.7 points to close near 25,931.50, while the Sensex ended roughly flat near 84,600 (sources differ by a point or two). Investors sold some IT, PSU bank and FMCG shares to lock in profits after a rally.",
+      "remember": "The market took a breather, like a runner stopping at the 26,000 signboard.",
+      "why": "Analysts call 26,000 a key resistance level for the Nifty, a number many traders watch.",
+      "details": [
+        "Investors were cautious ahead of retail inflation data released after the close.",
+        "These are closing figures for 14 December, not 15 December."
+      ],
+      "sources": [
+        {
+          "name": "The Shillong Times",
+          "url": "https://theshillongtimes.com/2026/12/15/stock-markets-unchanged-amid-profit-taking-in-it-fmcg-shares/"
+        },
+        {
+          "name": "ChiniMandi",
+          "url": "https://www.chinimandi.com/sensex-nifty-close-nearly-flat-as-investors-book-profits-after-recent-rally/"
+        }
+      ]
+    },
+    {
+      "id": "india-us-interim-trade-deal",
+      "category": "policy",
+      "title": "India and the US sign an interim trade deal",
+      "scene": "handshake",
+      "labels": [
+        "India–US",
+        "17% tariff?",
+        "$500 bn"
+      ],
+      "simple": "India and the US announced an interim trade deal at the G20 summit in Florida on 14 December. Reports say India will buy about $500 billion of goods over five years, including energy, aircraft and data-centre equipment. It takes effect only after the final text is signed.",
+      "remember": "Two big shops agreed on a price list, but the fine print is still on the counter.",
+      "why": "Exporters in textiles, gems and auto parts could gain if US tariffs fall, which could protect jobs.",
+      "details": [
+        "Outlets report a 17% US tariff on eligible Indian goods and more than 1,850 product lines exempt from extra duties; figures vary by outlet.",
+        "Reports say dairy and poultry are protected.",
+        "One analyst noted many details are still missing."
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit"
+        },
+        {
+          "name": "ANI",
+          "url": "https://www.aninews.in/news/world/us/trade-deal-done-india-secures-tariff-gains-on-30-bn-exports20261215063725/"
+        },
+        {
+          "name": "Daily Jagran",
+          "url": "https://www.thedailyjagran.com/india/news/india-us-interim-trade-agreement-17-per-cent-tariffs-and-usd-16-billion-exemptions-10339932"
+        }
+      ]
+    },
+    {
+      "id": "indigo-azure-outage",
+      "category": "tech",
+      "title": "One cloud outage grounds 12% of IndiGo's flights",
+      "scene": "phone",
+      "labels": [
+        "Azure outage",
+        "~12% flights",
+        "~51,000 flyers"
+      ],
+      "simple": "A Microsoft Azure storage outage disrupted IndiGo, which cancelled about 12% of its scheduled flights. The civil aviation minister said around 51,000 passengers were affected. IndiGo later said systems were back and services were stabilising.",
+      "remember": "The whole airline tripped over one extension cord in the cloud.",
+      "why": "It shows how many Indian businesses depend on a few big cloud providers, so one failure can hit lakhs of customers.",
+      "details": [
+        "Cancellation counts vary by outlet, from over 230 to 287 flights.",
+        "Microsoft said the disruption ran from about 10:50 pm IST on 13 December to 10 am on 14 December.",
+        "The minister said alternate travel was arranged for 35,000 passengers and 5,000 opted for refunds."
+      ],
+      "sources": [
+        {
+          "name": "MediaNama",
+          "url": "https://www.medianama.com/2026/12/223-azure-outage-indigo-meta-kotak-hdfc-disruptions/"
+        },
+        {
+          "name": "India TV",
+          "url": "https://indiatvnews.com/news/india/indigo-crisis-over-280-flights-cancelled-51-000-flyers-impacted-says-civil-aviation-minister-2026-12-14-1061810"
+        }
+      ]
+    },
+    {
+      "id": "kotak-meta-outages",
+      "category": "tech",
+      "title": "Banks, UPI and Meta apps also hit by glitches on Monday",
+      "scene": "phone",
+      "labels": [
+        "Kotak",
+        "UPI",
+        "Meta apps"
+      ],
+      "simple": "On the same day, customers reported problems with Kotak Mahindra Bank's net banking, apps and UPI payments, and with Meta's apps. Reports have not proven that these had one common cause.",
+      "remember": "A Monday where the internet decided to sleep in.",
+      "why": "Payment and banking downtime hurts shops and gig workers who depend on instant UPI money.",
+      "details": [
+        "Kotak has not publicly tied its problem to Azure, per one report.",
+        "Reports on HDFC Bank are limited, so treat them cautiously."
+      ],
+      "sources": [
+        {
+          "name": "CIOL",
+          "url": "https://www.ciol.com/enterprise/a-monday-of-digital-disruptions-azure-indigo-kotak-and-meta-hit-by-outages-12907466"
+        },
+        {
+          "name": "NewsDrum",
+          "url": "https://www.newsdrum.in/national/microsoft-azure-outage-indigo-flights-kotak-bank-upi-whatsapp-disruption-12906324"
+        }
+      ]
+    },
+    {
+      "id": "carlsberg-india-ipo",
+      "category": "startups",
+      "title": "Carlsberg India's ₹3,673 crore IPO opens on 17 December",
+      "scene": "ipo",
+      "labels": [
+        "Carlsberg India",
+        "₹404–425",
+        "OFS only"
+      ],
+      "simple": "Carlsberg India, the country's second-largest brewer according to Bloomberg, will sell shares at ₹404–425 each in an IPO (first public share sale) worth ₹3,672.8 crore, from 17 to 21 December. It is entirely an offer for sale, so the company gets none of the money.",
+      "remember": "The owner is selling seats in the party but pocketing the ticket money itself.",
+      "why": "It tests investor appetite for consumer brands, especially in alcohol, a tightly regulated category.",
+      "details": [
+        "An offer for sale (OFS) means existing shareholders sell, not the company.",
+        "Bloomberg reported a valuation of about $2.7 billion."
+      ],
+      "sources": [
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/ipos/carlsberg-india-ipo-sets-404-425-price-band-for-3672-8-crore-issue-opening-on-17-december-2026/"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/carlsberg-is-said-to-value-india-unit-at-2-7-billion-for-ipo"
+        }
+      ]
+    },
+    {
+      "id": "navi-drhp",
+      "category": "founders",
+      "title": "Sachin Bansal's Navi files for a ₹3,000 crore IPO",
+      "scene": "ipo",
+      "labels": [
+        "Navi",
+        "₹3,000 cr",
+        "DRHP"
+      ],
+      "simple": "Fintech firm Navi has filed its draft red herring prospectus (DRHP, the draft IPO document sent to SEBI) for a ₹3,000 crore issue, all fresh shares. Reports say ₹1,200 crore would go into its subsidiary Navi Finserv.",
+      "remember": "A DRHP is the rough draft of the exam paper, and SEBI is the strict teacher.",
+      "why": "It is another attempt after a 2022 plan was shelved, and shows founders returning to public markets.",
+      "details": [
+        "Reports say founder Sachin Bansal holds about 81.13% on a fully diluted basis.",
+        "Figures for profit and loss differ between reports.",
+        "SEBI must review it before a price band is announced."
+      ],
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/markets/ipo/sachin-bansal-led-navi-files-draft-papers-with-sebi-for-3-000-cr-ipo-126121100380_1.html"
+        },
+        {
+          "name": "MediaNama",
+          "url": "https://www.medianama.com/2026/12/223-navi-files-drhp-for-rs-3000-crore-ipo/"
+        }
+      ]
+    },
+    {
+      "id": "raphe-mphibr-unicorn",
+      "category": "startups",
+      "title": "Drone maker Raphe mPhibr becomes India's first defence-tech unicorn",
+      "scene": "money-in",
+      "labels": [
+        "Raphe mPhibr",
+        "$2.25 bn"
+      ],
+      "simple": "Reports say Noida-based drone maker Raphe mPhibr raised about ₹200 crore in a Series C at a $2.25 billion valuation, making it India's first defence-tech unicorn (a startup valued at $1 billion or more).",
+      "remember": "Drones just got their own gold medal in the startup Olympics.",
+      "why": "It signals investor interest in defence manufacturing, a growing area for engineering careers.",
+      "details": [
+        "One outlet reports ₹175 crore and $2.3 billion instead, so figures vary.",
+        "The company had not publicly confirmed the numbers in reports seen.",
+        "It raised $100 million led by General Catalyst in June 2025, per reports."
+      ],
+      "sources": [
+        {
+          "name": "Indian Startup News",
+          "url": "https://indianstartupnews.com/funding/operation-sindoor-drone-maker-raphe-mphibr-is-now-indias-first-defencetech-unicorn-12901590"
+        },
+        {
+          "name": "BW Disrupt",
+          "url": "https://www.bwdisrupt.com/article/raphe-mphibr-raises-rs-200-cr-at-rs-2-25-bn-valuation-becomes-india-s-first-defence-tech-unicorn-637934"
+        }
+      ]
+    },
+    {
+      "id": "skillmatics-constl-funding",
+      "category": "startups",
+      "title": "Skillmatics raises ₹600 crore; Constl bags $60 million",
+      "scene": "money-in",
+      "labels": [
+        "Skillmatics ₹600 cr",
+        "Constl $60 mn"
+      ],
+      "simple": "A 14 December funding roundup says kids' learning-products brand Skillmatics raised ₹600 crore and Constl raised $60 million. Four funding rounds were announced that day.",
+      "remember": "Money rained on the startup street, and umbrellas were sold out.",
+      "why": "Steady funding for consumer and infrastructure startups means more hiring in those areas.",
+      "details": [
+        "Details such as investors were not confirmed in the sources seen.",
+        "Another roundup counted about $435 million raised in 7-13 December."
+      ],
+      "sources": [
+        {
+          "name": "StartupTalky",
+          "url": "https://startuptalky.com/news/daily-indian-funding-roundup-key-news-14-december-2026/"
+        },
+        {
+          "name": "Startupfeed",
+          "url": "https://startupfeed.in/indian-startup-news-recap-7-13-december-2026/"
+        }
+      ]
+    },
+    {
+      "id": "ipo-season-fibe-atomberg-oyo",
+      "category": "markets",
+      "title": "IPO season: Fibe, Atomberg and OYO's parent line up",
+      "scene": "ipo",
+      "labels": [
+        "Fibe",
+        "Atomberg",
+        "OYO"
+      ],
+      "simple": "The Week reports a crowded December of IPOs, including OYO's parent PRISM, Atomberg and Fibe. A roundup said Fibe was subscribed 1.47 times by afternoon on its last bidding day, and Atomberg about nine times on day two.",
+      "remember": "Everyone wants to ring the stock-exchange bell before the holidays.",
+      "why": "Subscription numbers show how hungry investors are, which often predicts listing-day gains.",
+      "details": [
+        "Sources differ on some sizes and dates, so confirm with exchange filings.",
+        "PRISM was reported to list on 18 December."
+      ],
+      "sources": [
+        {
+          "name": "The Week",
+          "url": "https://www.theweek.in/news/biz-tech/2026/12/07/india-ipo-season-prism-atomberg-fibe.html"
+        },
+        {
+          "name": "StartupTalky",
+          "url": "https://startuptalky.com/news/daily-indian-funding-roundup-key-news-14-december-2026/"
+        }
+      ]
+    },
+    {
+      "id": "ipo-record-2026",
+      "category": "markets",
+      "title": "2026 sets a record for IPO fundraising",
+      "scene": "market-up",
+      "labels": [
+        "₹1.78 trn",
+        "124 IPOs"
+      ],
+      "simple": "One report citing PRIME Database says Indian IPOs have raised a record ₹1.78 trillion through 124 companies in 2026. But startup listings are slower: 17 new-age startups had listed by 5 December, versus 18 in 2025.",
+      "remember": "The IPO queue is long, but fewer startups are in it.",
+      "why": "Big listings create jobs in banking, law and investor relations, and give early staff a way to cash out.",
+      "details": [
+        "The 124 companies figure is from a secondary report.",
+        "Startup listings are a small part of the total."
+      ],
+      "sources": [
+        {
+          "name": "Indian Opinion",
+          "url": "https://indianopinion.org/indias-2026-ipo-record-masks-slower-startup-listings"
+        },
+        {
+          "name": "Inc42 IPO tracker",
+          "url": "https://inc42.com/features/indian-startup-ipo-tracker-2026/"
+        }
+      ]
+    },
+    {
+      "id": "tech-layoffs-2026",
+      "category": "tech",
+      "title": "About 40,000 tech workers lost jobs in 2026, TeamLease says",
+      "scene": "money-out",
+      "labels": [
+        "~40,000 jobs",
+        "AI push"
+      ],
+      "simple": "A TeamLease study reported by media says about 40,000 tech professionals lost their jobs at least once in the first 11 months of 2026, down from 70,000 a year earlier. Another count by BusinessToday found at least 18,000 in publicly reported layoffs.",
+      "remember": "Robots are not taking jobs yet, but spreadsheets are getting nervous.",
+      "why": "Repetitive process work looks most at risk, while AI, cloud and data skills are in demand.",
+      "details": [
+        "Reports say mid and senior management are being trimmed more than hands-on technical staff.",
+        "Counts differ because many cuts are not publicly disclosed."
+      ],
+      "sources": [
+        {
+          "name": "BusinessToday",
+          "url": "https://www.businesstoday.in/technology/news/story/tech-layoffs-in-india-in-2026-ai-push-and-restructuring-have-put-over-18000-jobs-at-risk-571087-2026-12-03"
+        },
+        {
+          "name": "The Reader",
+          "url": "https://thereader.ai/news/business/indias-tech-layoffs-hit-40000-in-2026-ai-cost-cuts-reshape-the-jobs-market-6b1c1bc45c8eb841f9cc4ea9"
+        }
+      ]
+    },
+    {
+      "id": "tanishq-tendulkar-diamonds",
+      "category": "brands",
+      "title": "Tanishq uses Sachin Tendulkar to sell diamond trust",
+      "scene": "campaign",
+      "labels": [
+        "Tanishq",
+        "Tendulkar",
+        "250+ stores"
+      ],
+      "simple": "Tanishq launched 'Test Your Diamonds, Know For Sure' with Sachin Tendulkar to promote its Diamond Expertise Centre. The free testing service is now in 250+ stores across 107+ cities.",
+      "remember": "When a cricket legend says 'test it', even a diamond nervously takes a net session.",
+      "why": "It shows trust can be the product: showing the proof builds loyalty.",
+      "details": [
+        "The centre uses tools such as a Caratmeter to tell natural from synthetic diamonds.",
+        "Close to half a million customers have used the free testing, per the reports."
+      ],
+      "sources": [
+        {
+          "name": "MediaNews4U",
+          "url": "https://www.medianews4u.com/tanishq-highlights-diamond-transparency-with-sachin-tendulkar-in-latest-campaign/"
+        },
+        {
+          "name": "Indian Television",
+          "url": "https://indiantelevision.com/mam/tanishq-expands-diamond-expertise-centre-to-over-250-stores/"
+        }
+      ]
+    },
+    {
+      "id": "birla-opus-bengal",
+      "category": "brands",
+      "title": "Birla Opus paints a 'New Bengal' campaign",
+      "scene": "campaign",
+      "labels": [
+        "Birla Opus",
+        "Bengal",
+        "Prosenjit"
+      ],
+      "simple": "Birla Opus Paints launched 'Notun Banglar Notun Rang' ('New Bengal's New Colours'), with a range of shades inspired by Bengal's people and traditions. The film features actor Prosenjit.",
+      "remember": "Paint with a regional accent: even the walls say 'ami'.",
+      "why": "Regional, local-language campaigns are how new brands compete with older leaders.",
+      "details": [
+        "The campaign was reported on 10 December 2026.",
+        "It celebrates the changing cultural identity of West Bengal."
+      ],
+      "sources": [
+        {
+          "name": "MediaNews4U",
+          "url": "https://www.medianews4u.com/birla-opus-paints-celebrates-bengal-with-notun-banglar-notun-rang/"
+        }
+      ]
+    },
+    {
+      "id": "campaign-roundup-dec",
+      "category": "brands",
+      "title": "Ad roundup: Fuze Tea, Adobe micro-drama, L&T Realty",
+      "scene": "campaign",
+      "labels": [
+        "Fuze Tea",
+        "Adobe",
+        "L&T Realty"
+      ],
+      "simple": "Recent trade-press items include Coca-Cola bringing Fuze Tea to India with McDonald's, Adobe Acrobat's satirical micro-drama 'The Nobodies', and L&T Realty's new brand identity 'Emotion Meets Engineering'.",
+      "remember": "Brands are acting like film studios: short dramas, big partnerships.",
+      "why": "Micro-dramas and retail tie-ups show where ad budgets are heading.",
+      "details": [
+        "These come from a search summary of trade-press listings; check each article for details."
+      ],
+      "sources": [
+        {
+          "name": "Exchange4media",
+          "url": "https://www.exchange4media.com/marketing-news.html"
+        },
+        {
+          "name": "afaqs",
+          "url": "https://www.afaqs.com/news"
+        }
+      ]
+    },
+    {
+      "id": "quick-commerce-share",
+      "category": "startups",
+      "title": "Blinkit leads quick commerce, and is the only one in profit",
+      "scene": "delivery-race",
+      "labels": [
+        "Blinkit ~44-47%",
+        "Zepto",
+        "Instamart"
+      ],
+      "simple": "Industry estimates put Blinkit at roughly 44-47% of quick commerce, with Zepto and Swiggy Instamart behind. Reports say Blinkit has reached positive adjusted EBITDA (profit before some costs), while rivals still lose money.",
+      "remember": "Three delivery riders race for your milk, but only one is currently paying for his own petrol.",
+      "why": "Profit decides who can keep discounting and hiring, so it shapes jobs and prices.",
+      "details": [
+        "Shares differ by source and by method (orders vs value).",
+        "These are secondary analyses, not company filings."
+      ],
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/features/quick-commerce-in-2026-a-tale-of-two-balance-sheets/"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/01/quick-commerce-giants-split-strategies-as-new-rivals-close-in"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What was India's retail inflation in November 2026?",
+      "options": [
+        "5.46%",
+        "6.17%",
+        "9.04%",
+        "6.74%"
+      ],
+      "answer": 1,
+      "explain": "Provisional data showed CPI at 6.17%, up from 6.09% in October."
+    },
+    {
+      "q": "In Carlsberg India's IPO, who receives the money?",
+      "options": [
+        "The company",
+        "SEBI",
+        "The selling shareholder",
+        "The stock exchange"
+      ],
+      "answer": 2,
+      "explain": "It is an offer for sale, so the selling shareholder gets the proceeds."
+    },
+    {
+      "q": "What caused IndiGo to cancel about 12% of its flights?",
+      "options": [
+        "A pilot strike",
+        "A Microsoft Azure outage",
+        "Fog",
+        "A fuel shortage"
+      ],
+      "answer": 1,
+      "explain": "A Microsoft Azure storage disruption affected IndiGo's systems."
+    },
+    {
+      "q": "What is a DRHP?",
+      "options": [
+        "A bank loan form",
+        "A draft IPO document filed with SEBI",
+        "A tax return",
+        "A trade treaty"
+      ],
+      "answer": 1,
+      "explain": "A draft red herring prospectus is the draft document filed with SEBI before an IPO."
+    },
+    {
+      "q": "Who created Asian Paints' mascot Gattu?",
+      "options": [
+        "R. K. Laxman",
+        "Mario Miranda",
+        "Satyajit Ray",
+        "Piyush Pandey"
+      ],
+      "answer": 0,
+      "explain": "Cartoonist R. K. Laxman created Gattu."
+    }
+  ]
+}

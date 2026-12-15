@@ -260,5 +260,18 @@
     "simple": "A six-member RBI-linked panel that votes on the repo rate and tries to keep inflation near target.",
     "example": "Like a six-judge panel deciding how hot the stove runs: if prices boil over, they turn the flame down.",
     "whyNow": "On 4 December the MPC raised the repo rate to 6%, and its minutes come out on 18 December."
+  },
+  {
+    "id": "drhp",
+    "word": "DRHP (Draft Red Herring Prospectus)",
+    "scene": "ipo",
+    "labels": [
+      "SEBI",
+      "IPO draft"
+    ],
+    "added": "2026-12-15",
+    "simple": "The draft document a company files with SEBI before an IPO, describing its business, finances and risks.",
+    "example": "Like submitting your project draft to the teacher before the final presentation.",
+    "whyNow": "Navi filed a DRHP for a ₹3,000 crore IPO this week."
   }
 ]

@@ -738,5 +738,55 @@
         "url": "https://en.wikipedia.org/wiki/Tanishq"
       }
     ]
+  },
+  {
+    "id": "asian-paints",
+    "name": "Asian Paints",
+    "era": "1942 – today",
+    "tagline": "Four friends, a garage, and the colour of India's walls.",
+    "added": "2026-12-15",
+    "acts": [
+      {
+        "title": "The situation",
+        "scene": "factory",
+        "labels": [
+          "1942"
+        ],
+        "text": "In 1942, four friends started Asian Paints in Mumbai when Indian homes mostly used paints from foreign brands."
+      },
+      {
+        "title": "The big idea",
+        "scene": "idea",
+        "labels": [
+          "Gattu",
+          "Local"
+        ],
+        "text": "Asian Paints built a friendly mascot, Gattu, created by cartoonist R. K. Laxman, and sold through a wide network of local dealers."
+      },
+      {
+        "title": "What happened",
+        "scene": "market-up",
+        "labels": [
+          "Market leader"
+        ],
+        "text": "It grew into India's largest paint company, and for decades sat at the top of the market."
+      },
+      {
+        "title": "The lesson",
+        "scene": "campaign",
+        "labels": [
+          "Trust"
+        ],
+        "text": "A familiar face and a dealer network in every town made the brand feel local and dependable."
+      }
+    ],
+    "lesson": "A friendly mascot plus wide distribution can turn a plain product into a household name.",
+    "steal": "Give your own project a memorable character and show up where your customers already are.",
+    "sources": [
+      {
+        "name": "Wikipedia: Asian Paints",
+        "url": "https://en.wikipedia.org/wiki/Asian_Paints"
+      }
+    ]
   }
 ]
