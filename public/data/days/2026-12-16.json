@@ -1,0 +1,455 @@
+{
+  "date": "2026-12-16",
+  "summary": [
+    "India and the US say an interim trade deal is 'substantially concluded', with a reported 17% US tariff on Indian goods.",
+    "Sensex and Nifty slipped on Tuesday while the rupee recovered to about 92 per dollar.",
+    "Swiggy's Instamart plans to exit about 10 smaller cities and Carlsberg India's IPO opens on 17 December."
+  ],
+  "marketMood": {
+    "mood": "down",
+    "text": "Sensex 84,459.91 (−0.17%) and Nifty 25,900.60 (−0.12%) at Tuesday 15 Dec close"
+  },
+  "featuredLegend": "bisleri",
+  "featuredWord": "tariff",
+  "stories": [
+    {
+      "id": "india-us-17pct",
+      "category": "global",
+      "title": "India and US say an interim trade deal is 'substantially concluded', with a 17% US tariff",
+      "scene": "handshake",
+      "labels": [
+        "17% tariff",
+        "India–US"
+      ],
+      "simple": "India and the US announced that an interim trade deal is 'substantially concluded'. A tariff is a tax a country puts on imported goods. Reports say Indian goods would face a 17% US tariff, lower than the 25% that was threatened.",
+      "remember": "It is like two shopkeepers agreeing on the entry fee at each other's gate, but the final receipt is still being printed.",
+      "why": "Lower tariffs help Indian exporters of textiles, jewellery and other goods, and can lift jobs and the rupee. But key details are still pending.",
+      "details": [
+        "Reports say textiles and apparel exports worth about $10 billion would get better access, and jewellery and diamonds would get preferential access.",
+        "One report says India would commit to buying $500 billion of US goods over five years; treat this as provisional.",
+        "Officials say the final tariff rate and the extent of India's market opening are still awaited; the deal is not yet formally signed."
+      ],
+      "sources": [
+        {
+          "name": "Deccan Herald",
+          "url": "https://www.deccanherald.com/business/india-us-announce-substantial-conclusion-of-interim-trade-deal-paves-way-for-lower-17-tariff-4254803"
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/amp/economy/news/india-us-announce-substantial-conclusion-interim-trade-deal-17-per-cent-tariff-126121500206_1.html"
+        }
+      ]
+    },
+    {
+      "id": "markets-15dec-close",
+      "category": "markets",
+      "title": "Sensex and Nifty slip as inflation and weak global cues weigh",
+      "scene": "market-down",
+      "labels": [
+        "Sensex 84,460",
+        "Nifty 25,901"
+      ],
+      "simple": "On Tuesday 15 December, the Sensex (the BSE's index of 30 big companies) fell 142.64 points, or 0.17%, to 84,459.91. The Nifty (the NSE's index of 50 companies) fell 0.12% to 25,900.60.",
+      "remember": "The market is a cricket crowd that cheered the trade-deal news, then sat down to check the inflation scoreboard.",
+      "why": "Falling indices move the value of mutual funds, SIPs and company share prices, and can affect how easily firms raise money.",
+      "details": [
+        "Infosys, Power Grid, Kotak Mahindra Bank, Adani Ports, Reliance and Bajaj Finance fell; Sun Pharma, L&T, Trent and Tech Mahindra rose.",
+        "Bank Nifty fell 0.48% to 64,081.75, per one market recap.",
+        "Analysts cited November inflation of 6.17%, profit booking and waiting for details of the India–US deal."
+      ],
+      "sources": [
+        {
+          "name": "The Shillong Times",
+          "url": "https://theshillongtimes.com/2026/12/16/markets-end-lower-as-inflation-weak-global-cues-dampen-india-us-trade-deal-optimism/"
+        },
+        {
+          "name": "Chanakya Nipothi",
+          "url": "https://chanakyanipothi.com/stock-market-today-16-december-2026/"
+        }
+      ]
+    },
+    {
+      "id": "rupee-92-rebound",
+      "category": "economy",
+      "title": "The rupee climbs back to about 92 per dollar from a record low near 96.82",
+      "scene": "oil-global",
+      "labels": [
+        "₹92.22/$",
+        "Low ₹96.82"
+      ],
+      "simple": "The rupee opened at 92.22 per US dollar on 14 December, a strong recovery from a record low near 96.82 on 8 October, according to press reports. Softer crude oil prices and foreign investor inflows helped.",
+      "remember": "Think of the rupee as a trampoline: oil prices stepped off, and it bounced back up.",
+      "why": "A stronger rupee makes imports like oil, gadgets and foreign education cheaper, though it can hurt exporters.",
+      "details": [
+        "India buys most of its oil in dollars, so cheaper crude means fewer dollars needed.",
+        "Early December was bumpier: the rupee fell 55 paise on 2 December as crude rose.",
+        "Analysts note possible RBI intervention could limit further gains. Figures are press-reported, not official."
+      ],
+      "sources": [
+        {
+          "name": "Nation Press",
+          "url": "https://www.nationpress.com/all/rupee-gains-21-paise-to-9222-on-crude-dip"
+        },
+        {
+          "name": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/business/rupee-takes-a-55-paise-hit-ahead-of-rbi-policy-can-the-indian-currency-withstand-the-crude-oil-shock"
+        }
+      ]
+    },
+    {
+      "id": "rbi-dollar-window",
+      "category": "economy",
+      "title": "RBI ends a special dollar window for oil refiners",
+      "scene": "bank",
+      "labels": [
+        "RBI",
+        "Oil refiners"
+      ],
+      "simple": "On 1 December, the RBI asked state-run oil refiners to buy half of their dollar needs in the open currency market, unwinding part of a special arrangement from October. In simple words, the refiners now have to shop for dollars like everyone else.",
+      "remember": "The RBI took the VIP queue away; refiners now stand in the normal line for dollars.",
+      "why": "It shows the RBI is more comfortable about the rupee now, and it affects how much pressure oil buying puts on the currency.",
+      "details": [
+        "The special window was set up in October when the rupee was under heavy pressure.",
+        "Reports say India's crude imports hit a record 5.58 million barrels per day in October.",
+        "Details come from a news aggregator report; check RBI notices for exact terms."
+      ],
+      "sources": [
+        {
+          "name": "FinScans",
+          "url": "https://finscans.com/news/2026/12/01/rbi-ends-special-dollar-window-for-refiners-as-india-oil"
+        }
+      ]
+    },
+    {
+      "id": "swiggy-instamart-10-cities",
+      "category": "startups",
+      "title": "Swiggy's Instamart plans to exit about 10 smaller cities",
+      "scene": "delivery-race",
+      "labels": [
+        "10 cities",
+        "−340 jobs"
+      ],
+      "simple": "Reports say Swiggy's quick-commerce arm Instamart plans to leave about 10 smaller Tier-II and Tier-III cities, after cutting 340 corporate and support jobs in late November. Swiggy told the stock exchange it adjusts its presence in cities in the ordinary course of business.",
+      "remember": "Instamart is a food-delivery rider who decided to stop cycling to far-away colonies and focus on the busy streets.",
+      "why": "Quick commerce burns cash on every order. Exiting small cities shows even big players must choose where they can actually make money.",
+      "details": [
+        "City names were not disclosed; one analyst estimate says 70 to 80 dark stores are affected.",
+        "Swiggy shares reportedly jumped about 10% on 9 December on the news, then fell as much as 7.4% on 14 December after a 22% rally the previous week.",
+        "Swiggy has said Instamart's losses peaked and expects margin improvement of about 100 basis points in the December quarter."
+      ],
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/swiggys-instamart-to-exit-10-cities-amid-restructuring-profitability-push"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/swiggy-jumps-nearly-10-amid-instamarts-plans-to-exit-10-cities/"
+        },
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/latest/corporate/story/swiggy-instamart-plans-to-exit-tier-2-tier-3-cities-reassessing-expansion-strategy-report-572047-2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "qcom-per-order-loss",
+      "category": "startups",
+      "title": "Blinkit loses about ₹3 per order, Instamart ₹85 and Zepto ₹79",
+      "scene": "delivery-race",
+      "labels": [
+        "Blinkit −₹3",
+        "Instamart −₹85",
+        "Zepto −₹79"
+      ],
+      "simple": "A Storyboard18 analysis says that in FY26 Blinkit lost about ₹3 per order on an adjusted EBITDA basis (profit before interest, tax and some costs), while Swiggy Instamart lost about ₹85 and Zepto about ₹79.",
+      "remember": "Blinkit is nearly breaking even on every pizza-sized order, while the others are handing out a ₹80 tip with each one.",
+      "why": "The race is no longer about who is fastest, but who can make money per delivery. That shapes jobs, funding and which brands are sold on these apps.",
+      "details": [
+        "One analysis puts Blinkit's FY26 order share at 46.6%, Zepto 32.5% and Instamart 20.9%; another estimate based on Bain shows different numbers.",
+        "Market share figures differ by source and method."
+      ],
+      "sources": [
+        {
+          "name": "Storyboard18",
+          "url": "https://www.storyboard18.com/how-it-works/blinkit-nears-profit-as-instamart-and-zepto-losses-persist-ws-l-116784.htm"
+        },
+        {
+          "name": "Startupfeed",
+          "url": "https://startupfeed.in/quick-commerce-war-2026-blinkit-zepto-instamart-amazon-flipkart/"
+        }
+      ]
+    },
+    {
+      "id": "vi-sbi-loan",
+      "category": "tech",
+      "title": "Vodafone Idea gets a loan sanction letter from SBI",
+      "scene": "phone",
+      "labels": [
+        "Vodafone Idea",
+        "SBI loan"
+      ],
+      "simple": "Vodafone Idea's shares rose about 5% on 15 December after reports that SBI issued a long-awaited loan sanction letter. It is part of a ₹35,000 crore funding plan for a ₹45,000 crore three-year capex (money spent on equipment like towers).",
+      "remember": "It is a student getting the first 'yes' from a bank for a big course fee, but other banks still have to say yes too.",
+      "why": "If the money arrives, Vodafone Idea can improve its network and compete with Jio and Airtel, which matters for phone-plan prices.",
+      "details": [
+        "Other lenders' sanction letters are still pending.",
+        "Reports say funding may be tied up by the end of December, with disbursements in phases from Q4 FY27.",
+        "One listing puts market share at Jio about 39.3%, Airtel 38.0% and Vodafone Idea 15.3% (undated, approximate)."
+      ],
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/markets/news/vodafone-idea-share-price-snaps-5-day-losing-run-jumps-5-what-s-driving-the-stock-126121500506_1.html"
+        },
+        {
+          "name": "HDFC Sky",
+          "url": "https://hdfcsky.com/news/trending-stocks-today-december-15-2026-sjvn-soars-11percent-vodafone-idea-gains-on-sbi-loan-report-ola-electric-slips"
+        }
+      ]
+    },
+    {
+      "id": "carlsberg-ipo-band",
+      "category": "startups",
+      "title": "Carlsberg India's ₹3,673 crore IPO opens 17 December at ₹404–425",
+      "scene": "ipo",
+      "labels": [
+        "₹404–425",
+        "Opens 17 Dec"
+      ],
+      "simple": "Carlsberg India's IPO (when a company first sells shares to the public) opens on 17 December and closes on 21 December, with a price band of ₹404 to ₹425 per share. It is a 100% offer for sale by South Asian Breweries Pte, meaning existing owners sell and the company gets no fresh money.",
+      "remember": "Cheers! But the money from this round goes into the seller's pocket, not the brewery's tank.",
+      "why": "A beer maker's listing tells us how confident investors are about premium consumer brands.",
+      "details": [
+        "Issue size is about ₹3,672.8 crore; some reports say close to ₹3,700 crore.",
+        "Listing on BSE and NSE is expected on 24 December, per IPO Watch."
+      ],
+      "sources": [
+        {
+          "name": "IPO Watch",
+          "url": "https://ipowatch.in/carlsberg-india-ipo-details/"
+        },
+        {
+          "name": "IPOji",
+          "url": "https://www.ipoji.com/blog/carlsberg-india-ipo-business-financial-analysis/"
+        }
+      ]
+    },
+    {
+      "id": "ipo-week-atomberg-fibe",
+      "category": "startups",
+      "title": "Atomberg, Fibe and OYO's parent are in a crowded IPO week",
+      "scene": "ipo",
+      "labels": [
+        "Atomberg",
+        "Fibe",
+        "OYO parent"
+      ],
+      "simple": "Several startups are listing at the same time. Atomberg (fans and appliances) set a price band of ₹120–127 for a ₹1,329.4 crore IPO, and reports say its second day was about nine times subscribed. Fibe's IPO was reported 1.47 times subscribed by the afternoon of its last day.",
+      "remember": "It is like many wedding invitations landing on one day: everyone wants to go, but wallets are limited.",
+      "why": "How these IPOs do shows whether public investors still back new-age companies, which affects hiring and funding for others.",
+      "details": [
+        "Sources disagree on Fibe's IPO size and on Atomberg's exact dates; check exchange notices.",
+        "OYO parent PRISM was reportedly subscribed only 20% by afternoon on day one.",
+        "Travelstack Tech (FabHotels' parent) made a flat debut after weak retail demand."
+      ],
+      "sources": [
+        {
+          "name": "StartupTalky",
+          "url": "https://startuptalky.com/news/daily-indian-funding-roundup-key-news-14-december-2026/"
+        },
+        {
+          "name": "India IPO",
+          "url": "https://www.indiaipo.in/daily-reporter/india-ipo-daily-market-ipo-updates-13th-december-2026"
+        },
+        {
+          "name": "Startupfeed",
+          "url": "https://startupfeed.in/indian-startup-news-recap-7-13-december-2026/"
+        }
+      ]
+    },
+    {
+      "id": "ipo-record-slow-startups",
+      "category": "markets",
+      "title": "2026 is a record IPO year, but startup listings lag",
+      "scene": "ipo",
+      "labels": [
+        "₹1.78 trn",
+        "124 IPOs"
+      ],
+      "simple": "Business Standard, citing PRIME Database, reports that Indian IPOs raised about ₹1.78 trillion through 124 companies in 2026, a record. Yet startups are listing slowly: Inc42 counts 17 new-age startups listed by 5 December, versus 18 in 2025.",
+      "remember": "The IPO party is packed, but the startup guests are showing up fashionably late.",
+      "why": "Big listings come mostly from older, profitable businesses, which suggests investors prefer proven earnings over pure growth stories.",
+      "details": [
+        "Economic Times reports 11 IPOs seeking about ₹8,500 crore in the week of 14 December.",
+        "These are secondary summaries; check the original reports for exact figures."
+      ],
+      "sources": [
+        {
+          "name": "Indian Opinion",
+          "url": "https://indianopinion.org/indias-2026-ipo-record-masks-slower-startup-listings"
+        },
+        {
+          "name": "Inc42 IPO tracker",
+          "url": "https://inc42.com/features/indian-startup-ipo-tracker-2026/"
+        }
+      ]
+    },
+    {
+      "id": "titan-sobhita",
+      "category": "brands",
+      "title": "Titan's 'Unapologetically Iconic' puts Sobhita Dhulipala in a night of watch looks",
+      "scene": "campaign",
+      "labels": [
+        "Titan",
+        "₹4,000–17,000"
+      ],
+      "simple": "Titan's new women's watch campaign follows actor Sobhita Dhulipala as she gets ready for an evening, pairing each look with a different watch. Prices run from ₹4,000 to ₹17,000.",
+      "remember": "She changes outfits like a quick-change act, and each time the watch is the co-star.",
+      "why": "Titan says women's watches are over 25% of its watches business, so a campaign here targets its biggest growth lane.",
+      "details": [
+        "Agency is Plus One Design, per MediaInfoline.",
+        "Sold through Titan and Helios stores and Titan's website."
+      ],
+      "sources": [
+        {
+          "name": "afaqs",
+          "url": "https://www.afaqs.com/news/advertising/titan-highlights-womens-personal-style-with-sobhita-dhulipala-12874372"
+        },
+        {
+          "name": "MediaInfoline",
+          "url": "https://www.mediainfoline.com/advertising/titan-unveils-unapologetically-iconic-campaign-with-sobhita-dhulipala"
+        }
+      ]
+    },
+    {
+      "id": "dabur-red-bachchan",
+      "category": "brands",
+      "title": "Dabur Red Paste brings Amitabh Bachchan back in a musical face-off with kids",
+      "scene": "campaign",
+      "labels": [
+        "Dabur Red",
+        "Amitabh Bachchan"
+      ],
+      "simple": "A new Dabur Red Paste 'Desh Ka Lal' film, per afaqs, shows brand ambassador Amitabh Bachchan in a musical face-off with children about toothache, bleeding gums, sensitivity and bad breath. It highlights 10 clinically proven dental benefits and refreshed packaging.",
+      "remember": "It is a toothpaste ad that sounds like an antakshari match where the winner is a clean smile.",
+      "why": "Using a trusted celebrity plus a medical claim is the classic way old brands defend shelf space against newer rivals.",
+      "details": [
+        "The 'Desh Ka Lal' theme has been used since before Bachchan signed on in 2022.",
+        "afaqs's page does not show the launch date, so check it before quoting."
+      ],
+      "sources": [
+        {
+          "name": "afaqs",
+          "url": "https://www.afaqs.com/news/advertising/amitabh-bachchan-gives-ek-chatur-naar-a-dental-twist-for-dabur-12880970"
+        }
+      ]
+    },
+    {
+      "id": "chatgpt-ads-india",
+      "category": "tech",
+      "title": "ChatGPT ads are live in India, with ₹725-a-day self-serve budgets",
+      "scene": "phone",
+      "labels": [
+        "ChatGPT Ads",
+        "₹725/day"
+      ],
+      "simple": "Since late August 2026, OpenAI has shown ads to logged-in adults on ChatGPT's Free and Go tiers in India, with WPP and Omnicom as first agency partners. Self-serve budgets reportedly start at ₹725 a day.",
+      "remember": "Your chatbot now has a billboard, and small shops can rent a corner of it.",
+      "why": "Marketers get a new place to reach people while they ask questions, so ad budgets may shift from search and social.",
+      "details": [
+        "Paid plans like Pro, Business, Enterprise and Education stay ad-free.",
+        "This is background from August, not a new announcement."
+      ],
+      "sources": [
+        {
+          "name": "exchange4media",
+          "url": "https://www.exchange4media.com/digital-news/openai-rolls-out-chatgpt-ads-in-india-157677.html"
+        },
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/technology/artificial-intelligence/story/chatgpt-ads-arrive-in-india-as-openai-targets-free-go-users-in-major-revenue-push-ahead-of-ipo-551655-2026-08-27"
+        }
+      ]
+    },
+    {
+      "id": "tcs-gemini-london",
+      "category": "tech",
+      "title": "TCS opens a Gemini experience centre in London",
+      "scene": "phone",
+      "labels": [
+        "TCS",
+        "Google Cloud"
+      ],
+      "simple": "An AI news digest dated 14 December reports that Tata Consultancy Services opened its first European Gemini experience centre in London, as part of a wider Google Cloud collaboration, focused on five industries.",
+      "remember": "It is a demo kitchen where clients taste AI before ordering a full meal.",
+      "why": "Indian IT firms are trying to turn AI into new revenue, which shapes campus hiring and the skills employers want.",
+      "details": [
+        "This is from a single digest; the original press release was not checked."
+      ],
+      "sources": [
+        {
+          "name": "AI News digest",
+          "url": "https://aienews.org/digest/2026-12-14/"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What does a tariff mean?",
+      "options": [
+        "A tax on imported goods",
+        "A bank loan",
+        "A share price",
+        "A salary hike"
+      ],
+      "answer": 0,
+      "explain": "A tariff is a tax a country charges on goods coming in; the reported India–US deal would put a 17% US tariff on Indian goods."
+    },
+    {
+      "q": "Which quick-commerce firm lost only about ₹3 per order in FY26, per Storyboard18?",
+      "options": [
+        "Zepto",
+        "Swiggy Instamart",
+        "Blinkit",
+        "Amazon Now"
+      ],
+      "answer": 2,
+      "explain": "Blinkit lost about ₹3 per order, versus about ₹85 for Instamart and ₹79 for Zepto."
+    },
+    {
+      "q": "Carlsberg India's IPO is a 100% offer for sale. What does that mean?",
+      "options": [
+        "The company gets all the money",
+        "Existing owners sell shares and the company gets no fresh money",
+        "Shares are free",
+        "Only banks can buy"
+      ],
+      "answer": 1,
+      "explain": "In an offer for sale, existing shareholders sell their shares, so the proceeds go to them."
+    },
+    {
+      "q": "Bisleri became a household name for which product?",
+      "options": [
+        "Biscuits",
+        "Bottled water",
+        "Papad",
+        "Soap"
+      ],
+      "answer": 1,
+      "explain": "Bisleri is India's best-known bottled water brand, built after Parle bought it in 1969."
+    },
+    {
+      "q": "Roughly how many cities is Instamart reported to exit?",
+      "options": [
+        "About 2",
+        "About 10",
+        "About 50",
+        "About 100"
+      ],
+      "answer": 1,
+      "explain": "Reports say Instamart plans to exit about 10 Tier-II and Tier-III cities."
+    }
+  ]
+}

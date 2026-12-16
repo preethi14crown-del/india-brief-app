@@ -788,5 +788,56 @@
         "url": "https://en.wikipedia.org/wiki/Asian_Paints"
       }
     ]
+  },
+  {
+    "id": "bisleri",
+    "name": "Bisleri",
+    "era": "1965 – today",
+    "tagline": "The brand name that became the word for bottled water.",
+    "added": "2026-12-16",
+    "acts": [
+      {
+        "title": "The situation",
+        "scene": "shop",
+        "labels": [
+          "1965",
+          "Mumbai"
+        ],
+        "text": "Bisleri started in India in 1965 in Mumbai, selling bottled water at a time when most Indians drank tap or boiled water and few would pay for it."
+      },
+      {
+        "title": "The big idea",
+        "scene": "idea",
+        "labels": [
+          "Parle",
+          "1969"
+        ],
+        "text": "Parle, run by the Chauhan family, took over the business in 1969. The idea was to sell safe, sealed water as a daily product, not a luxury."
+      },
+      {
+        "title": "What happened",
+        "scene": "market-up",
+        "labels": [
+          "Market leader"
+        ],
+        "text": "Over the decades, as travel, trains and offices grew, Bisleri became so well known that many people ask for 'a Bisleri' even when they mean any bottled water."
+      },
+      {
+        "title": "The lesson",
+        "scene": "campaign",
+        "labels": [
+          "Brand = category"
+        ],
+        "text": "When your name becomes the category's name, rivals must explain themselves. In 2022, reports said Tata Consumer was in talks to buy Bisleri; those talks ended in 2023."
+      }
+    ],
+    "lesson": "Be first to make a new habit feel safe and normal, and your brand name can become the word for the whole category.",
+    "steal": "Pick a small everyday problem people tolerate, solve it in a trusted, repeatable way, and make your brand the first name that comes to mind.",
+    "sources": [
+      {
+        "name": "Wikipedia: Bisleri",
+        "url": "https://en.wikipedia.org/wiki/Bisleri"
+      }
+    ]
   }
 ]

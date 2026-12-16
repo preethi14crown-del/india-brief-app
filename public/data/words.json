@@ -273,5 +273,18 @@
     "simple": "The draft document a company files with SEBI before an IPO, describing its business, finances and risks.",
     "example": "Like submitting your project draft to the teacher before the final presentation.",
     "whyNow": "Navi filed a DRHP for a ₹3,000 crore IPO this week."
+  },
+  {
+    "id": "tariff",
+    "word": "Tariff",
+    "scene": "handshake",
+    "labels": [
+      "Import tax",
+      "17%"
+    ],
+    "added": "2026-12-16",
+    "simple": "A tax a government charges on goods coming into the country from abroad.",
+    "example": "Like a toll booth at the border: your imported sneakers pay a fee before reaching the shop.",
+    "whyNow": "India and the US say an interim trade deal is substantially concluded, with a reported 17% US tariff on Indian goods."
   }
 ]
