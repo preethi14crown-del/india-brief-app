@@ -839,5 +839,59 @@
         "url": "https://en.wikipedia.org/wiki/Bisleri"
       }
     ]
+  },
+  {
+    "id": "cadbury-dairy-milk",
+    "name": "Cadbury Dairy Milk",
+    "era": "1948 – today",
+    "tagline": "The chocolate that taught India to celebrate with something sweet.",
+    "added": "2026-12-17",
+    "acts": [
+      {
+        "title": "The situation",
+        "scene": "factory",
+        "labels": [
+          "1948"
+        ],
+        "text": "Cadbury began selling in India in 1948. Most Indians then thought of sweets as mithai, made for festivals and special days, and chocolate was seen as a children's treat."
+      },
+      {
+        "title": "The big idea",
+        "scene": "tv",
+        "labels": [
+          "Kuch Meetha Ho Jaye"
+        ],
+        "text": "In the 1990s the brand's ads showed adults enjoying chocolate at happy moments, with the line 'Kuch Meetha Ho Jaye' (let something sweet happen). It made chocolate a way to celebrate anything, from a cricket win to a good exam result."
+      },
+      {
+        "title": "What happened",
+        "scene": "regulator",
+        "labels": [
+          "2003 worms",
+          "Trust crisis"
+        ],
+        "text": "In 2003 complaints about worms in some bars hit sales and trust. Cadbury responded with new packaging and a campaign to rebuild confidence."
+      },
+      {
+        "title": "The lesson",
+        "scene": "campaign",
+        "labels": [
+          "Trust first"
+        ],
+        "text": "Cadbury won back customers by fixing the product problem and talking openly, and it stayed one of India's most loved chocolate brands."
+      }
+    ],
+    "lesson": "Link your product to a feeling or moment people already have (celebration), and when trust breaks, fix the product first and then communicate.",
+    "steal": "Pick one everyday moment for your own project, such as 'first salary' or 'exam finished', and own it with a simple catchphrase.",
+    "sources": [
+      {
+        "name": "Wikipedia: Cadbury",
+        "url": "https://en.wikipedia.org/wiki/Cadbury"
+      },
+      {
+        "name": "Wikipedia: Mondelez India",
+        "url": "https://en.wikipedia.org/wiki/Mondelez_India"
+      }
+    ]
   }
 ]

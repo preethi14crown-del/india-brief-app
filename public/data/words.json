@@ -286,5 +286,18 @@
     "simple": "A tax a government charges on goods coming into the country from abroad.",
     "example": "Like a toll booth at the border: your imported sneakers pay a fee before reaching the shop.",
     "whyNow": "India and the US say an interim trade deal is substantially concluded, with a reported 17% US tariff on Indian goods."
+  },
+  {
+    "id": "trade-deficit",
+    "word": "Trade deficit",
+    "scene": "oil-global",
+    "labels": [
+      "Imports > exports",
+      "$33.54 bn"
+    ],
+    "added": "2026-12-17",
+    "simple": "When a country buys more goods and services from the world than it sells to the world.",
+    "example": "You order ₹5,000 of snacks online but only earn ₹3,500 from selling your old books. Your 'trade deficit' is ₹1,500.",
+    "whyNow": "Reports say India's combined trade deficit widened to $33.54 billion in November, led by petroleum and gold imports."
   }
 ]

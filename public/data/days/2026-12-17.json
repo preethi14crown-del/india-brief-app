@@ -1,0 +1,457 @@
+{
+  "date": "2026-12-17",
+  "summary": [
+    "Sensex fell 923 points to 83,537.32 on Wednesday as PSU banks dropped nearly 4%.",
+    "The RBI's 6% repo rate, inflation above 6% and a $33.54 billion trade gap are putting pressure on the economy.",
+    "Carlsberg India's ₹3,673 crore IPO opens today while startups raised about $410 million last week."
+  ],
+  "marketMood": {
+    "mood": "down",
+    "text": "Sensex 83,537.32 (−1.09%) and Nifty 50 25,666.70 (−0.9%) at Wednesday 16 Dec close"
+  },
+  "featuredLegend": "cadbury-dairy-milk",
+  "featuredWord": "trade-deficit",
+  "stories": [
+    {
+      "id": "markets-16dec-close",
+      "category": "markets",
+      "title": "Sensex sinks 923 points on Wednesday as PSU banks get hammered",
+      "scene": "market-down",
+      "labels": [
+        "Sensex −1.09%",
+        "PSU banks −4%"
+      ],
+      "simple": "Sensex, the index of 30 big BSE companies, closed 922.59 points lower at 83,537.32. The Nifty 50 (the NSE's main index) slipped about 0.9% to 25,666.70. Banks owned by the government were the worst hit.",
+      "remember": "It is like a class topper suddenly scoring low while only the quiet FMCG and metal kids still got good marks.",
+      "why": "Falling markets shake investor confidence, and a weak PSU bank index matters for loans and for anyone holding bank stocks or mutual funds.",
+      "details": [
+        "Nifty PSU Bank fell nearly 4%, the worst sector on the day.",
+        "Only the Nifty FMCG and Nifty Metal indices ended higher.",
+        "One tracker shows slightly different closing numbers (Sensex 83,530.66), likely from a different moment in the day. Business Standard's close is used here."
+      ],
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html"
+        },
+        {
+          "name": "HDFC Sky",
+          "url": "https://hdfcsky.com/news/market-close-report-today-december-16-2026-nifty-sensex-crash-as-it-psu-banks-drag"
+        }
+      ]
+    },
+    {
+      "id": "rbi-hike-6pct",
+      "category": "economy",
+      "title": "RBI raised its key interest rate by 0.5 points to 6% to fight inflation",
+      "scene": "bank",
+      "labels": [
+        "Repo rate 6%",
+        "+50 bps"
+      ],
+      "simple": "On 4 December the RBI raised its main rate (the repo rate, the interest at which banks borrow from the RBI) by 50 basis points to 6%. A basis point is one hundredth of a percent. It did this because inflation, the rise in prices, went above its comfort band.",
+      "remember": "Think of the RBI as a parent turning down the AC because the house is overheating: money gets costlier so people spend less.",
+      "why": "Higher rates can make home, car and business loans costlier, and they can slow brand spending and hiring.",
+      "details": [
+        "This was double the size of the RBI's October move, per a Yahoo Finance report.",
+        "The RBI now expects inflation to average 5.3% in FY2026-27, with the October-December quarter at 6.3%.",
+        "Check the RBI's website for the exact official figures."
+      ],
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/policy/articles/india-rbi-doubles-down-50bp-193634943.html"
+        }
+      ]
+    },
+    {
+      "id": "inflation-above-6",
+      "category": "economy",
+      "title": "Inflation stayed above the RBI's 6% limit for a second month",
+      "scene": "bank",
+      "labels": [
+        "CPI >6%",
+        "Nov data"
+      ],
+      "simple": "Business Standard reports that retail inflation was above the RBI's 6% upper tolerance limit for the second month in a row in November. An economist at India Ratings expects about 6.3% in December.",
+      "remember": "Prices are like a pressure cooker whistle: one more whistle and the RBI may have to turn down the flame again.",
+      "why": "Higher prices eat into what shoppers can spend, which hits FMCG, retail and every brand's pricing plans.",
+      "details": [
+        "Some economists say the RBI may skip its February meeting, while others expect at least one more hike.",
+        "The same report says the trade deficit hit a record high."
+      ],
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/economy/news/rbi-faces-twin-pressure-as-inflation-tops-6-trade-gap-hits-record-126121500226_1.html"
+        }
+      ]
+    },
+    {
+      "id": "trade-gap-nov",
+      "category": "economy",
+      "title": "India's trade gap widened to $33.54 billion in November",
+      "scene": "oil-global",
+      "labels": [
+        "$33.54 bn gap",
+        "Imports +41.5%"
+      ],
+      "simple": "A trade deficit means a country buys more from the world than it sells. Reports say India's combined goods-and-services deficit widened to $33.54 billion in November, as imports jumped about 41.5%. Petroleum and gold imports were the main reasons.",
+      "remember": "It is like spending ₹113 on shopping while only earning ₹79 from selling your own stuff.",
+      "why": "A bigger gap can pressure the rupee and make imported goods and fuel costlier for brands and families.",
+      "details": [
+        "Exports were estimated at $79.48 billion and imports at $113.02 billion.",
+        "For April to November 2026-27 the combined deficit was $129.55 billion, against $91 billion a year earlier.",
+        "One outlet gives a goods-only deficit of $49.63 billion, which we could not verify against the official release."
+      ],
+      "sources": [
+        {
+          "name": "Policy Edge",
+          "url": "https://www.policyedge.in/p/november-trade-deficit-widens-to-3354-billion-as-imports-surge"
+        },
+        {
+          "name": "Asianet Newsable",
+          "url": "https://newsable.asianetnews.com/business/india-trade-deficit-widens-to-usd-33-54-billion-in-november-2026-articleshow-6heu21n"
+        }
+      ]
+    },
+    {
+      "id": "carlsberg-ipo-opens",
+      "category": "markets",
+      "title": "Carlsberg India's ₹3,673 crore IPO opens today",
+      "scene": "ipo",
+      "labels": [
+        "₹404-₹425",
+        "OFS only"
+      ],
+      "simple": "Carlsberg India's IPO (when a company first sells shares to the public) opens on 17 December and closes on 21 December. The whole ₹3,672.80 crore is an offer for sale, meaning existing owners sell shares and the company itself gets no new money.",
+      "remember": "It is like a landlord selling flats he already owns: the building is not growing, only the owners are changing.",
+      "why": "A big beer-maker listing shows investors are still willing to buy consumer brands, even on a shaky market day.",
+      "details": [
+        "Price band ₹404 to ₹425 per share, lot size 35 shares.",
+        "Allotment is expected on 22 December and listing on 24 December.",
+        "The grey market premium (unofficial pre-listing price) was reported between about ₹85 and ₹101 and falling. It is unofficial and can be wrong."
+      ],
+      "sources": [
+        {
+          "name": "IPO Watch",
+          "url": "https://ipowatch.in/carlsberg-india-ipo-details/"
+        },
+        {
+          "name": "IPO Watch GMP",
+          "url": "https://ipowatch.in/carlsberg-india-ipo-gmp/"
+        }
+      ]
+    },
+    {
+      "id": "startup-funding-week",
+      "category": "startups",
+      "title": "Indian startups raised about $410 million in a week",
+      "scene": "money-in",
+      "labels": [
+        "$410 mn",
+        "28 deals"
+      ],
+      "simple": "Inc42 reports Indian startups raised about $410.2 million across 28 deals in the week of 7 to 13 December, up from $219 million the week before. Fintech companies took $288.4 million across six deals.",
+      "remember": "Funding is like monsoon rain: some weeks drizzle, some weeks pour.",
+      "why": "Funding decides who can hire, advertise and grow, so a rebound is good news for startup jobs and brand budgets.",
+      "details": [
+        "Entrackr counts $390.47 million and YourStory counts $403 million, because trackers use different dates and coverage.",
+        "The realistic range is roughly $390 to $410 million."
+      ],
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/from-navi-to-raphe-mphibr-indian-startups-raised-about-410-mn-this-week/"
+        },
+        {
+          "name": "Matrix News",
+          "url": "https://web.matrixnews.in/news/nxxdhyhd7upji/indian-startups-raise-410-2-million-in-a-week-as-funding-rebounds"
+        }
+      ]
+    },
+    {
+      "id": "trackk-curefoods",
+      "category": "startups",
+      "title": "Trackk raises $8 million and Curefoods gets ₹125 crore in debt",
+      "scene": "money-in",
+      "labels": [
+        "Trackk $8 mn",
+        "Curefoods ₹125 cr"
+      ],
+      "simple": "Among the week's deals, Trackk raised an $8 million (about ₹74 crore) Series A (an early growth round) led by Z47. Food company Curefoods raised ₹125 crore in a debt round, meaning a loan rather than selling shares, from BlackSoil Capital.",
+      "remember": "Equity is selling a slice of your pizza; debt is borrowing money and promising to pay it back with interest.",
+      "why": "Debt lets a founder raise money without giving up more ownership, but the loan must be repaid.",
+      "details": [
+        "Both deals appear in Inc42's weekly funding list.",
+        "This summary only covers details visible in the search snippet."
+      ],
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/from-navi-to-raphe-mphibr-indian-startups-raised-about-410-mn-this-week/"
+        }
+      ]
+    },
+    {
+      "id": "jiostar-layoffs",
+      "category": "brands",
+      "title": "JioStar plans about 150 job cuts in a fresh round",
+      "scene": "money-out",
+      "labels": [
+        "~150 jobs",
+        "JioStar"
+      ],
+      "simple": "JioStar, the media company formed by the Viacom18 and Star India merger, is reported to be cutting about 150 jobs across marketing, production, studios and operations. The company calls it 'portfolio rebalancing'.",
+      "remember": "It is like a restaurant trimming its menu to keep only the dishes that sell.",
+      "why": "Media jobs are changing as streaming companies chase profit, which matters for anyone planning a career in media or marketing.",
+      "details": [
+        "Sources say the actual number may be higher than 150.",
+        "This follows cuts of over 1,000 roles after the merger.",
+        "JioStar's September-quarter operating revenue rose 10% to ₹6,806 crore, but profit is under pressure."
+      ],
+      "sources": [
+        {
+          "name": "exchange4media",
+          "url": "https://www.exchange4media.com/media-tv-news/jiostar-responds-to-e4m-report-on-150-layoffs-says-portfolio-rebalancing-underway-160624.html"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/jiostar-to-cut-150-jobs-to-control-costs/"
+        }
+      ]
+    },
+    {
+      "id": "tanishq-diamond-sachin",
+      "category": "brands",
+      "title": "Tanishq and Sachin Tendulkar put diamond transparency in the spotlight",
+      "scene": "campaign",
+      "labels": [
+        "Tanishq",
+        "Sachin"
+      ],
+      "simple": "Tanishq launched a campaign film with Sachin Tendulkar showing its Diamond Expertise Centre and the machines used to check diamonds. The brand says the check is free and open to diamonds from any jeweller.",
+      "remember": "It is like a restaurant opening its kitchen so you can see how the food is made.",
+      "why": "In jewellery, trust is the product. Showing the process builds trust, which is how a big brand wins customers.",
+      "details": [
+        "Tendulkar also fronted a gold-exchange campaign earlier in 2026.",
+        "Tanishq said over 36 lakh customers have used its gold exchange programme."
+      ],
+      "sources": [
+        {
+          "name": "MediaNews4U",
+          "url": "https://www.medianews4u.com/tanishq-highlights-diamond-transparency-with-sachin-tendulkar-in-latest-campaign/"
+        },
+        {
+          "name": "afaqs",
+          "url": "https://www.afaqs.com/news/advertising/tanishqs-latest-campaign-highlights-gold-exchange-with-sachin-tendulkar-11886069"
+        }
+      ]
+    },
+    {
+      "id": "colgate-ranveer-10sec",
+      "category": "brands",
+      "title": "Colgate MaxFresh brings Ranveer Singh back: '0 to MaxFresh in 10 seconds'",
+      "scene": "campaign",
+      "labels": [
+        "Colgate",
+        "Ranveer Singh"
+      ],
+      "simple": "Colgate-Palmolive India launched a new MaxFresh campaign with Ranveer Singh. The film shows a sleepy Ranveer waking up after brushing with MaxFresh, and the brand highlights its Cooling Crystals.",
+      "remember": "It is the toothpaste version of an energy drink ad: sleepy to superhero in ten seconds.",
+      "why": "Brands re-sign familiar celebrities to reuse trust and recognition the audience already has.",
+      "details": [
+        "Ranveer Singh was first signed by the brand in 2016.",
+        "The brand also plans youth-focused touchpoints and experiences."
+      ],
+      "sources": [
+        {
+          "name": "MediaNews4U",
+          "url": "https://www.medianews4u.com/colgate-maxfresh-reunites-with-ranveer-singh-for-0-to-maxfresh-in-10-seconds-campaign/"
+        },
+        {
+          "name": "afaqs",
+          "url": "https://www.afaqs.com/news/advertising/ranveer-singh-takes-on-groggy-mornings-with-colgate-maxfresh-12862646"
+        }
+      ]
+    },
+    {
+      "id": "loreal-women-for-worth",
+      "category": "brands",
+      "title": "L'Oréal Paris and Alia Bhatt launch 'Women For Worth' for aspiring founders",
+      "scene": "campaign",
+      "labels": [
+        "L'Oréal Paris",
+        "Alia Bhatt"
+      ],
+      "simple": "L'Oréal Paris launched Women For Worth, a campaign and mentorship programme with Alia Bhatt to help women take their first step in entrepreneurship. The brand says 85% of women in India who aspire to start a business never take that first step.",
+      "remember": "The brand is trying to be the friend who says 'just start' instead of only selling lipstick.",
+      "why": "Purpose-led campaigns link a brand to a cause, but they work best when real help comes with the message.",
+      "details": [
+        "The programme includes learning modules, mentorship and sessions with women entrepreneurs.",
+        "It is tied up with Sony LIV's Shark Tank India for early application access."
+      ],
+      "sources": [
+        {
+          "name": "afaqs",
+          "url": "https://www.afaqs.com/news/mktg/loréal-paris-launches-campaign-with-alia-bhatt-for-women-entrepreneurs-12891425"
+        },
+        {
+          "name": "MediaNews4U",
+          "url": "https://www.medianews4u.com/loreal-paris-launches-women-for-worth-initiative-with-alia-bhatt-to-support-aspiring-women-entrepreneurs/"
+        }
+      ]
+    },
+    {
+      "id": "vaseline-flip-the-ick",
+      "category": "brands",
+      "title": "Vaseline India and Flipkart Beauty target sticky body lotion with 'Flip the Ick'",
+      "scene": "campaign",
+      "labels": [
+        "Vaseline",
+        "Flipkart Beauty"
+      ],
+      "simple": "Vaseline India and Flipkart Beauty launched 'Flip the Ick', which tackles common lotion complaints such as sticky skin, greasy residue and slow absorption. It features actor Shreyaa Chaudhry.",
+      "remember": "It is a marketing pitch that says: we heard your complaint, and we made the lotion not feel like glue.",
+      "why": "Brands win by naming a real customer annoyance and solving it, and retail platforms are now co-creating campaigns.",
+      "details": [
+        "Theme: 'There's a Hue for Every You'.",
+        "Listed by Local Samosa among 10 December brand announcements."
+      ],
+      "sources": [
+        {
+          "name": "Local Samosa",
+          "url": "https://www.localsamosa.com/business/brand-announcements-december-second-week-2026-12898044"
+        }
+      ]
+    },
+    {
+      "id": "indigo-air-india-share",
+      "category": "startups",
+      "title": "IndiGo and Air India Group together hold 90.7% of India's domestic air market",
+      "scene": "people-map",
+      "labels": [
+        "90.7% share",
+        "IndiGo 66.2%"
+      ],
+      "simple": "A report citing DGCA (the aviation regulator) data says IndiGo holds 66.2% of the domestic market and the Air India Group holds 24.5%. Together that is 90.7%, which raises worries about competition and higher fares.",
+      "remember": "Two big players own almost every seat in the cinema, so ticket prices are mostly up to them.",
+      "why": "Less competition can mean costlier flights for travellers and for travel-linked brands.",
+      "details": [
+        "The figures are for October 2026 data.",
+        "Reports say the government has fast-tracked approvals for new airlines such as Shankh Air, Al Hind Air and FlyExpress."
+      ],
+      "sources": [
+        {
+          "name": "The Hans India",
+          "url": "https://www.thehansindia.com/amp/business/spicejet-crisis-raises-concerns-over-airfare-hikes-cti-flags-indigo-air-indias-907-market-share-1149851"
+        },
+        {
+          "name": "Domain-b",
+          "url": "https://www.domain-b.com/amp/economy/government-policies/govt-clears-way-for-3-new-airlines-as-indigo-crisis-lingers"
+        }
+      ]
+    },
+    {
+      "id": "thumpn-decembrring",
+      "category": "brands",
+      "title": "thumpN's 'DecemBRRRING IT' tells Indians to party in December, not only on New Year's Eve",
+      "scene": "campaign",
+      "labels": [
+        "thumpN",
+        "DecemBRRRING IT"
+      ],
+      "simple": "Live entertainment platform thumpN launched a month-long December campaign with the idea 'Discover your last plot twist of 2026'. It tells people to enjoy December events rather than saving everything for New Year's Eve.",
+      "remember": "It is like telling the whole class to celebrate all month, not only on the last day.",
+      "why": "A brand can stretch one busy day into a whole season, spreading demand over many weeks.",
+      "details": [
+        "It is a multi-city, integrated marketing push."
+      ],
+      "sources": [
+        {
+          "name": "MediaNews4U",
+          "url": "https://www.medianews4u.com/thumpn-launches-decembrring-it-campaign-to-celebrate-indias-december-entertainment-ecosystem/"
+        }
+      ]
+    },
+    {
+      "id": "lufthansa-wpp-guide",
+      "category": "brands",
+      "title": "Lufthansa and WPP Media India launch Insider Guide 3.0",
+      "scene": "launch",
+      "labels": [
+        "Lufthansa",
+        "Insider Guide 3.0"
+      ],
+      "simple": "Lufthansa and WPP Media India launched Insider Guide 3.0 on 9 December, according to an Adgully listing.",
+      "remember": "It is a brand trying to be the travel guide, not only the airline.",
+      "why": "Brands increasingly publish useful content instead of plain ads to win Indian travellers.",
+      "details": [
+        "The search result gave only the headline and launch date, so no more details are included."
+      ],
+      "sources": [
+        {
+          "name": "Adgully",
+          "url": "https://www.adgully.com/"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "How many points did the Sensex fall on 16 December?",
+      "options": [
+        "About 92",
+        "About 923",
+        "About 9,230",
+        "About 23"
+      ],
+      "answer": 1,
+      "explain": "It fell 922.59 points to 83,537.32."
+    },
+    {
+      "q": "What did the RBI raise its repo rate to on 4 December?",
+      "options": [
+        "5.5%",
+        "6%",
+        "6.5%",
+        "7%"
+      ],
+      "answer": 1,
+      "explain": "It raised the rate by 50 basis points to 6%."
+    },
+    {
+      "q": "What kind of IPO is Carlsberg India's?",
+      "options": [
+        "Only fresh issue",
+        "Only offer for sale",
+        "Half and half",
+        "A bond sale"
+      ],
+      "answer": 1,
+      "explain": "The whole ₹3,672.80 crore is an offer for sale; the company itself gets no new money."
+    },
+    {
+      "q": "What is a trade deficit?",
+      "options": [
+        "Selling more than you buy",
+        "Buying more from the world than you sell",
+        "A tax on imports",
+        "A bank loan"
+      ],
+      "answer": 1,
+      "explain": "A deficit means imports are bigger than exports."
+    },
+    {
+      "q": "Which Cadbury ad line made 'a sweet' feel okay for any happy moment in India?",
+      "options": [
+        "Kuch Meetha Ho Jaye",
+        "Taste of India",
+        "Just Do It",
+        "Think Different"
+      ],
+      "answer": 0,
+      "explain": "'Kuch Meetha Ho Jaye' made a sweet a way to celebrate any occasion, not only festivals."
+    }
+  ]
+}
