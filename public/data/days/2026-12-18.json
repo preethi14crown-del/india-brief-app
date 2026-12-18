@@ -1,0 +1,420 @@
+{
+  "date": "2026-12-18",
+  "summary": [
+    "India's trade deficit hit a record $49.63 billion in November as gold and oil imports surged, while the US and India signed an interim trade deal.",
+    "Sensex ended Thursday almost flat at 83,586.55 as the rupee slipped to about 92.3 per dollar.",
+    "Startups raised about $410 million last week and Zepto's ad income jumped 151% to ₹1,636 crore."
+  ],
+  "marketMood": {
+    "mood": "flat",
+    "text": "Sensex 83,586.55 (+0.06%) and Nifty 50 25,660.25 (−0.03%) at Thursday 17 Dec close"
+  },
+  "featuredLegend": "flipkart-big-billion-days",
+  "featuredWord": "retail-media",
+  "stories": [
+    {
+      "id": "markets-17dec-flat",
+      "category": "markets",
+      "title": "Sensex and Nifty end flat after Wednesday's big fall",
+      "scene": "market-up",
+      "labels": ["Sensex +49 pts", "Nifty −6 pts"],
+      "simple": "After a sharp fall the day before, the Sensex (index of 30 big BSE companies) rose just 49.23 points to 83,586.55. The Nifty 50 (the NSE's main index) slipped 6.45 points to 25,660.25. IT shares were the top losers, while smaller company indices ended higher.",
+      "remember": "Like a student who failed a test on Wednesday and scraped a pass on Thursday: not a hero, but not a disaster.",
+      "why": "A calm day after a big drop tells investors the panic has not spread, which matters for anyone holding mutual funds or shares.",
+      "details": [
+        "The Nifty Midcap 100 and Smallcap 100 indices finished higher.",
+        "One tracker lists slightly different closing numbers; the figures here match most sources (Business Standard, BusinessToday).",
+        "Wednesday's fall was over 900 points on worries about high interest rates and rising oil prices."
+      ],
+      "sources": [
+        { "name": "Business Standard", "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html" },
+        { "name": "BusinessToday", "url": "https://www.businesstoday.in/markets/stocks/story/closing-bell-sensex-rises-49-points-nifty-ends-at-25660-it-shares-top-losers-574074-2026-12-17" }
+      ]
+    },
+    {
+      "id": "rbi-inflation-6pct",
+      "category": "economy",
+      "title": "RBI's rate hike to 6% comes as inflation stays above its comfort limit",
+      "scene": "bank",
+      "labels": ["Repo rate 6%", "CPI 6.17%"],
+      "simple": "On 4 December the RBI raised the repo rate (the interest rate at which banks borrow from the RBI) by 0.5 percentage points to 6%. Retail inflation (CPI, the price rise ordinary shoppers feel) was 6.17% in November, above the RBI's 6% upper tolerance limit for a second month.",
+      "remember": "The RBI is the strict parent turning down the thermostat because the house (prices) is getting too hot.",
+      "why": "Higher repo rates usually mean costlier home, car and business loans, but they also try to keep prices of daily goods in check.",
+      "details": [
+        "November inflation of 6.17% was slightly below the 6.30% median forecast in a Bloomberg survey.",
+        "The RBI raised its 2026-27 GDP growth forecast to 7.5% from 7.1%.",
+        "The economy grew 7.9% in July-September."
+      ],
+      "sources": [
+        { "name": "Yahoo Finance", "url": "https://finance.yahoo.com/economy/policy/articles/india-rbi-doubles-down-50bp-193634943.html" },
+        { "name": "Bloomberg", "url": "https://www.bloomberg.com/news/newsletters/2026-12-15/us-india-trade-pact-signed-as-inflation-keeps-rbi-under-pressure" }
+      ]
+    },
+    {
+      "id": "us-india-interim-trade-deal",
+      "category": "policy",
+      "title": "India and the US sign an interim trade deal at the G20",
+      "scene": "handshake",
+      "labels": ["India–US", "$500 bn"],
+      "simple": "On 14 December India and the US signed an interim trade agreement on the sidelines of the G20 summit in Florida. India agreed to cut tariffs (import taxes) on US industrial goods and many farm products. Reports describe a $500 billion trade goal, though outlets frame the number differently.",
+      "remember": "Two shopkeepers agreeing to lower the entry fee on each other's stalls before the big wedding season.",
+      "why": "Cheaper trade could help Indian apparel, textile, footwear and auto-parts makers, and make some US goods cheaper for Indian buyers.",
+      "details": [
+        "The US agreed a preferential tariff quota for Indian auto parts.",
+        "Reporting says no tariff relief was confirmed for steel, copper or aluminium.",
+        "The deal takes effect only after the final text is signed and India completes its legal review."
+      ],
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit" },
+        { "name": "S&P Global", "url": "https://www.spglobal.com/energy/en/news-research/latest-news/agriculture/121526-us-india-sign-interim-deal-to-expand-trade-in-agriculture-automotive-parts" },
+        { "name": "Euronews", "url": "https://www.euronews.com/2026/12/15/us-and-india-sign-trade-deal-worth-at-least-500-billion-on-sidelines-of-g20-summit" }
+      ]
+    },
+    {
+      "id": "record-trade-deficit-nov",
+      "category": "economy",
+      "title": "India's trade gap hits a record $49.63 billion as gold and oil imports surge",
+      "scene": "money-out",
+      "labels": ["$49.63 bn gap", "Gold $9.68 bn"],
+      "simple": "In November India bought far more from the world than it sold. The trade deficit (imports minus exports of goods) hit a record $49.63 billion, against economists' forecast of about $32.5 billion. Gold, oil, silver and electronics imports all jumped.",
+      "remember": "It is like spending ₹49,000 on shopping when you only earned ₹0 from selling old stuff that month: the wallet feels it.",
+      "why": "A big trade gap means more dollars leaving India, which can weaken the rupee and make imported fuel and gadgets costlier.",
+      "details": [
+        "Gold imports rose to $9.68 billion from $5.51 billion in October.",
+        "Gold import duty has been 15% since May 2026, up from 6%.",
+        "Crude oil imports jumped about 90% year on year, according to the Commerce Secretary."
+      ],
+      "sources": [
+        { "name": "Business Standard", "url": "https://www.business-standard.com/economy/news/india-s-trade-deficit-balloons-to-record-49-6-billion-as-imports-surge-126121401381_1.html" },
+        { "name": "Deccan Herald", "url": "https://www.deccanherald.com/business/indias-trade-deficit-widens-to-record-496-billion-in-november-4254180" }
+      ]
+    },
+    {
+      "id": "rupee-92-oil-87",
+      "category": "global",
+      "title": "Rupee slips to about 92.3 per dollar as oil prices rise",
+      "scene": "oil-global",
+      "labels": ["₹92.3/$", "Brent ~$87"],
+      "simple": "The rupee fell about 28 paise on Thursday and was reported around 92.3 to 92.4 per US dollar. Brent crude, the global oil benchmark, was reported mid-$80s to about $88 a barrel, though sources differ. India buys most of its oil abroad in dollars, so costlier oil and a weaker rupee hit together.",
+      "remember": "Rupee and oil are like two kids on a seesaw: when oil goes up, the rupee often goes down.",
+      "why": "A weaker rupee makes imported fuel, electronics and foreign education costlier.",
+      "details": [
+        "Reports blamed rising crude, a strong dollar and weak domestic shares.",
+        "Brent figures vary across websites ($86.24 to $92.28), so treat levels as approximate."
+      ],
+      "sources": [
+        { "name": "IBTimes India", "url": "https://www.ibtimes.co.in/rupee-today-indian-currency-falls-28-paise-92-41-against-us-dollar-crude-oil-prices-surge-909208" },
+        { "name": "IUX24", "url": "https://www.iux24.com/news/indian-rupee-slips-against-us-dollar-amid-rising-oil-prices-and-corporate-demand-20261217/" }
+      ]
+    },
+    {
+      "id": "carlsberg-ipo-day1",
+      "category": "markets",
+      "title": "Carlsberg India's ₹3,673 crore IPO opens to a slow Day 1",
+      "scene": "ipo",
+      "labels": ["₹404–425", "Day 1 ~0.8x"],
+      "simple": "Carlsberg India's IPO (first sale of shares to the public) is open 17 to 21 December at ₹404-425 per share, with listing tentatively on 24 December. It is entirely an offer for sale, so existing owners sell and the company gets no new money. Day 1 subscription was reported between 62% and 0.80 times depending on source and time.",
+      "remember": "Like a new restaurant's first-day queue: some people walk in, most are peeking through the window.",
+      "why": "It tests how hungry investors are for consumer brands, which matters for future IPOs of beverage and FMCG companies.",
+      "details": [
+        "The lot size is 35 shares.",
+        "One unofficial tracker showed a grey market premium (unofficial price above issue price) of about ₹90, roughly 21%. It is not a guarantee.",
+        "Allotment is expected on 22 December."
+      ],
+      "sources": [
+        { "name": "BusinessToday", "url": "https://www.businesstoday.in/markets/ipo-corner/story/carlsberg-india-ipo-receives-62-subscription-on-day-1-check-lot-size-price-band-and-other-key-details-574032-2026-12-17" },
+        { "name": "HDFC Sky", "url": "https://hdfcsky.com/news/carlsberg-india-ipo-subscription-status-day-1" }
+      ]
+    },
+    {
+      "id": "navi-series-b-ipo-filing",
+      "category": "startups",
+      "title": "Navi raises $100 million and files for a ₹3,000 crore IPO",
+      "scene": "money-in",
+      "labels": ["$100 mn", "₹3,000 cr IPO"],
+      "simple": "Fintech Navi raised a $100 million Series B led by Elevation Capital, with existing investor Prosus taking part. It has also filed draft IPO papers with SEBI to raise ₹3,000 crore.",
+      "remember": "Navi is topping up the petrol tank and booking its highway slot to the stock market at the same time.",
+      "why": "It shows investors still back Indian fintech, and a listed Navi would add to India's list of public startups.",
+      "details": [
+        "A Series B is an early-to-mid stage funding round after seed and Series A.",
+        "Draft IPO papers are called a DRHP and must be cleared by SEBI before the sale."
+      ],
+      "sources": [
+        { "name": "YourStory", "url": "https://yourstory.com/2026/12/weekly-funding-roundup-dec-5-11-vc-inflows-surge-100m-deals" },
+        { "name": "StartupTalky", "url": "https://startuptalky.com/news/daily-indian-funding-roundup-key-news-11-december-2026/" }
+      ]
+    },
+    {
+      "id": "slice-100m",
+      "category": "startups",
+      "title": "slice raises $100 million at about a $570 million valuation",
+      "scene": "money-in",
+      "labels": ["$100 mn", "~$570 mn valuation"],
+      "simple": "slice, which runs a small finance bank, raised $100 million from Goodwater Capital and Neo Group Private Equity Fund. The money came in two tranches, and the second values the company at about $570 million post-money (value after the new money).",
+      "remember": "Two instalments, one big vote of confidence.",
+      "why": "Small finance banks lend to people big banks often ignore, so fresh capital can mean more loans to small borrowers.",
+      "details": [
+        "Details come from funding roundups; round labels vary slightly across outlets."
+      ],
+      "sources": [
+        { "name": "StartupTalky", "url": "https://startuptalky.com/news/daily-indian-funding-roundup-key-news-8-december-2026/" },
+        { "name": "YourStory", "url": "https://yourstory.com/2026/12/weekly-funding-roundup-dec-5-11-vc-inflows-surge-100m-deals" }
+      ]
+    },
+    {
+      "id": "frido-250cr",
+      "category": "startups",
+      "title": "Frido, the comfort and health brand, raises ₹250 crore",
+      "scene": "money-in",
+      "labels": ["Frido", "₹250 cr"],
+      "simple": "Consumer health brand Frido raised ₹250 crore (about $26.9 million) in a round led by Claypond Capital and Manipal Education & Medical Group's investment office, with OrbiMed also taking part.",
+      "remember": "A cushion brand that just got a very soft landing from investors.",
+      "why": "It shows investors are betting on health and wellness D2C (direct-to-consumer) brands.",
+      "details": [
+        "Amounts in dollars are approximate conversions."
+      ],
+      "sources": [
+        { "name": "Inc42", "url": "https://inc42.com/buzz/from-navi-to-raphe-mphibr-indian-startups-raised-about-410-mn-this-week/" },
+        { "name": "YourStory", "url": "https://yourstory.com/2026/12/weekly-funding-roundup-dec-5-11-vc-inflows-surge-100m-deals" }
+      ]
+    },
+    {
+      "id": "ninjacart-flipkart-seriesd",
+      "category": "startups",
+      "title": "Flipkart backs agritech Ninjacart with a ₹57 crore Series D top-up",
+      "scene": "handshake",
+      "labels": ["Ninjacart", "₹57 cr"],
+      "simple": "Agritech startup Ninjacart raised about ₹57.28 crore (roughly $6 million) in a Series D from existing investor Flipkart. The company has said it will prepare for an IPO.",
+      "remember": "Farm-to-shop delivery getting a boost from its biggest shopkeeper friend.",
+      "why": "Ninjacart moves fresh produce from farmers to retailers, so funding supports supply chains for fruit and vegetables.",
+      "details": [
+        "One source lists the round as still open, so its final size may change."
+      ],
+      "sources": [
+        { "name": "StartupTalky", "url": "https://startuptalky.com/news/daily-indian-funding-roundup-key-news-8-december-2026/" },
+        { "name": "Inc42", "url": "https://inc42.com/buzz/from-navi-to-raphe-mphibr-indian-startups-raised-about-410-mn-this-week/" }
+      ]
+    },
+    {
+      "id": "qpiai-50cr",
+      "category": "tech",
+      "title": "Quantum startup QpiAI raises about ₹50 crore",
+      "scene": "phone",
+      "labels": ["QpiAI", "₹50 cr"],
+      "simple": "QpiAI, a Bengaluru-linked quantum and deep-tech company, raised about ₹50 crore (roughly $5.4 million) from Pennives Venture. Sources disagree on whether it was convertible debentures or a seed round.",
+      "remember": "Quantum computers are like a library where every book is read at once, and QpiAI just got a new reading lamp.",
+      "why": "Quantum computing is a long-term bet that could one day change drug discovery and security.",
+      "details": [
+        "Deep tech means startups built on hard science rather than just apps."
+      ],
+      "sources": [
+        { "name": "YourStory", "url": "https://yourstory.com/2026/12/weekly-funding-roundup-dec-5-11-vc-inflows-surge-100m-deals" },
+        { "name": "Inc42", "url": "https://inc42.com/buzz/from-navi-to-raphe-mphibr-indian-startups-raised-about-410-mn-this-week/" }
+      ]
+    },
+    {
+      "id": "weekly-funding-410m",
+      "category": "startups",
+      "title": "Indian startups raised about $410 million last week",
+      "scene": "money-in",
+      "labels": ["$410 mn", "28 deals"],
+      "simple": "Inc42 counted about $410.2 million raised by Indian startups across 28 deals in the week of 7 to 13 December, a sharp rise from the week before. Entrackr's count was $390.47 million and YourStory's was $403 million for a slightly different week.",
+      "remember": "Different referees, same scoreboard: roughly $400 million.",
+      "why": "Rising funding means more hiring and growth spending at young companies.",
+      "details": [
+        "Trackers differ because they count different dates and deals.",
+        "Trackk, a Mumbai fintech, raised an $8 million Series A led by Z47."
+      ],
+      "sources": [
+        { "name": "Inc42", "url": "https://inc42.com/buzz/from-navi-to-raphe-mphibr-indian-startups-raised-about-410-mn-this-week/" },
+        { "name": "Launchbase", "url": "https://launchbase.in/articles/indian-startup-funding-weekly-7-13-december-2026" }
+      ]
+    },
+    {
+      "id": "artha-fund-ii",
+      "category": "startups",
+      "title": "Artha Venture Fund II closes at ₹619 crore for deeptech startups",
+      "scene": "money-in",
+      "labels": ["₹619 cr", "Deeptech"],
+      "simple": "Artha Venture Fund II closed at ₹619 crore (the amount collected from investors) to invest in deeptech startups, as reported by Inc42 on 17 December.",
+      "remember": "A piggy bank built just for science-heavy startups.",
+      "why": "Dedicated funds make it easier for hard-tech founders to find early money.",
+      "details": [
+        "A venture fund pools money from investors to buy stakes in young companies."
+      ],
+      "sources": [
+        { "name": "The Terminal", "url": "https://theterminal.space/startups/artha-venture-fund-ii-619-crore-close-60-percent-deeptech" }
+      ]
+    },
+    {
+      "id": "zepto-ad-revenue-151",
+      "category": "startups",
+      "title": "Zepto's ad income jumps 151% to ₹1,636 crore",
+      "scene": "delivery-race",
+      "labels": ["Ads ₹1,636 cr", "+151%"],
+      "simple": "Zepto's IPO filing shows advertising revenue grew to ₹1,636 crore in FY26 from ₹651 crore a year earlier, over 7% of its operating revenue. Brands pay Zepto to appear higher in its app.",
+      "remember": "The delivery app found a second job: selling billboard space inside your phone.",
+      "why": "Ads earn higher profit than delivering groceries, which is key to making quick commerce profitable.",
+      "details": [
+        "Zepto's Q4 FY26 ad revenue alone was ₹543 crore.",
+        "Datum Intelligence estimates Blinkit and Instamart ad revenue could reach about ₹4,900 crore by end-2026 (an estimate)."
+      ],
+      "sources": [
+        { "name": "Inc42", "url": "https://inc42.com/features/quick-commerces-2027-mantra-not-just-quick-delivery-quick-profit-too/" },
+        { "name": "Lapaas Voice", "url": "https://voice.lapaas.com/zepto-ad-revenue-cross-%E2%82%B91600-cr-in-fy26/" }
+      ]
+    },
+    {
+      "id": "instamart-2026-report",
+      "category": "brands",
+      "title": "Swiggy's Instamart year-end report: gold coins, cat food and matcha",
+      "scene": "delivery-race",
+      "labels": ["Matcha +455%", "Gold coins 41x"],
+      "simple": "Swiggy released its sixth 'How India Instamarted' report on 16 December. It shows orders for gold and silver coins and bars up 41 times on Dhanteras, matcha orders up 455%, and rising demand for protein and organic food.",
+      "remember": "India's 10-minute shopping list now includes gold coins and matcha.",
+      "why": "It shows what shoppers want, which helps brands choose products and marketing.",
+      "details": [
+        "One shopper reportedly spent ₹3.59 lakh on cat food.",
+        "Instamart's own revenue was ₹3,859 crore in FY26 versus ₹2,130 crore a year earlier."
+      ],
+      "sources": [
+        { "name": "Business Standard", "url": "https://business-standard.com/industry/news/instamart-in-2026-3-59-lakh-on-cat-food-83-729-rakhis-ordered-in-an-hour-126121601071_1.html" },
+        { "name": "Zee Business", "url": "https://zeebiz.com/india/news-how-india-instamarted-2026-swiggy-report-shopping-trends-407253" }
+      ]
+    },
+    {
+      "id": "haldirams-flavourverse",
+      "category": "brands",
+      "title": "Haldiram's launches 'The Flavourverse' winter campaign for Gen Z",
+      "scene": "campaign",
+      "labels": ["Haldiram's", "Winter menu"],
+      "simple": "Haldiram's launched 'The Flavourverse', a campaign for its winter menu inspired by the immersive worlds of entertainment. The menu runs 7 December 2026 to 7 February 2027 and includes sarson ka saag and gajar ka halwa. It is available at its restaurants and on Swiggy and Zomato.",
+      "remember": "Grandma's winter menu, but with a movie-universe trailer.",
+      "why": "It shows an old brand speaking Gen Z's language to fill restaurants and delivery orders.",
+      "details": [
+        "Delhi-NCR is the primary focus market.",
+        "Goals include awareness, trial, footfall and online orders."
+      ],
+      "sources": [
+        { "name": "MediaNews4U", "url": "https://www.medianews4u.com/haldirams-launches-the-flavourverse-campaign-to-celebrate-indias-winter-food-traditions/" },
+        { "name": "Indian Television", "url": "https://indiantelevision.com/mam/haldirams-launches-flavourverse-campaign-with-a-special-winter-menu/" }
+      ]
+    },
+    {
+      "id": "away-ai-negotiate",
+      "category": "brands",
+      "title": "Away AI's first ad: 'Ab India Karega Negotiate!' with Aakash Gupta",
+      "scene": "tv",
+      "labels": ["Away AI", "Aakash Gupta"],
+      "simple": "Travel booking platform Away AI launched its first ad campaign, 'Ab India Karega Negotiate!' (Now India will negotiate), featuring comedian Aakash Gupta.",
+      "remember": "The only app that lets you haggle like at a Delhi market, only polite.",
+      "why": "It shows AI startups using humour and celebrities to win mainstream trust.",
+      "details": [
+        "The campaign was reported on 5 December."
+      ],
+      "sources": [
+        { "name": "MediaNews4U", "url": "https://www.medianews4u.com/away-ai-launches-first-ad-campaign-ab-india-karega-negotiate-featuring-aakash-gupta/" }
+      ]
+    },
+    {
+      "id": "colgate-maxfresh-ranveer",
+      "category": "brands",
+      "title": "Ranveer Singh fronts a new Colgate MaxFresh campaign",
+      "scene": "campaign",
+      "labels": ["Colgate", "Ranveer Singh"],
+      "simple": "Colgate's MaxFresh toothpaste launched a new campaign with actor Ranveer Singh, reported on 3 and 4 December.",
+      "remember": "A very loud actor selling a very minty tube.",
+      "why": "Big celebrity deals show how competitive FMCG (fast-moving consumer goods, everyday products) advertising is.",
+      "details": [
+        "Details of the campaign film were not available in the sources reviewed."
+      ],
+      "sources": [
+        { "name": "MediaNews4U", "url": "https://www.medianews4u.com/" },
+        { "name": "License India", "url": "https://www.indianretailer.com/brandlicense/news/tag/collaboration?page=88" }
+      ]
+    },
+    {
+      "id": "vaseline-flip-the-ick",
+      "category": "brands",
+      "title": "Vaseline and Flipkart Beauty team up for 'Flip the Ick'",
+      "scene": "handshake",
+      "labels": ["Vaseline", "Flipkart Beauty"],
+      "simple": "Vaseline India and Flipkart Beauty launched 'Flip the Ick' for Gluta-Hya, targeting sticky skin, greasy residue and slow-absorbing products.",
+      "remember": "A skincare ad whose enemy is the sticky feeling, not the dry skin.",
+      "why": "Brand and e-commerce tie-ups give products a built-in place to sell.",
+      "details": [
+        "Reported by License India; I did not find the brand's own release."
+      ],
+      "sources": [
+        { "name": "License India", "url": "https://www.indianretailer.com/brandlicense/news/tag/collaboration?page=88" }
+      ]
+    },
+    {
+      "id": "it-stocks-infosys",
+      "category": "tech",
+      "title": "Indian IT stocks swing with global AI sentiment",
+      "scene": "phone",
+      "labels": ["Infosys −2%", "AI 10.5% rev"],
+      "simple": "On 15 December TCS closed 0.6% higher at ₹2,630 while Infosys fell 2% to ₹1,164.10, nearly 32% below its 52-week high. On 17 December, IT shares were the top losers. A CNBC-TV18 ranking said AI made up 10.5% of Infosys's revenue in its latest quarter.",
+      "remember": "India's IT giants are surfing a wave that keeps changing direction.",
+      "why": "IT is a huge employer, so these swings matter to jobs and to fresher hiring.",
+      "details": [
+        "On 9 December Indian IT stocks rose while global tech sold off.",
+        "Price levels differ slightly across sources."
+      ],
+      "sources": [
+        { "name": "Kotak Neo", "url": "https://www.kotakneo.com/news/stocks/infosys-share-price-falls-over-2-percent-intraday-while-wipro-and-tcs-lead-recovery-in-it-stocks/" },
+        { "name": "HDFC Sky", "url": "https://hdfcsky.com/news/sectoral-snapshot-today-december-9-2026-it-stocks-rise-amid-global-ai-selloff-consumer-durables-drag" }
+      ]
+    },
+    {
+      "id": "gold-duty-15pct",
+      "category": "policy",
+      "title": "Why a 15% gold import duty did not stop gold buying",
+      "scene": "regulator",
+      "labels": ["Duty 15%", "Gold $9.68 bn"],
+      "simple": "India raised its gold import duty from 6% to 15% in May 2026, yet gold imports more than doubled year on year to $9.68 billion in November. Commentators linked it to festival and wedding demand and to cheaper international prices.",
+      "remember": "Raising the toll on a road does not stop a wedding party from arriving.",
+      "why": "Gold imports are a big reason for India's trade gap.",
+      "details": [
+        "Gold imports were $4.02 billion in November last year."
+      ],
+      "sources": [
+        { "name": "Metals Cost", "url": "https://metalscost.com/news/india-gold-imports-more-than-double-9-68-billion-november-record-trade-gap" },
+        { "name": "Maritime Gateway", "url": "https://www.maritimegateway.com/indias-trade-deficit-hits-record-49-63-billion-in-november-as-oil-and-gold-imports-surge/" }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What was India's record trade deficit in November?",
+      "options": ["$32.5 billion", "$49.63 billion", "$9.68 billion", "$100 billion"],
+      "answer": 1,
+      "explain": "The Commerce Ministry reported a record $49.63 billion; $9.68 billion was gold imports."
+    },
+    {
+      "q": "Where did the US-India interim trade deal get signed?",
+      "options": ["Delhi", "On the sidelines of the G20 summit in Florida", "Mumbai", "Davos"],
+      "answer": 1,
+      "explain": "It was signed on 14 December on the G20 sidelines in Florida."
+    },
+    {
+      "q": "By how much did Zepto's ad revenue grow in FY26?",
+      "options": ["51%", "100%", "151%", "300%"],
+      "answer": 2,
+      "explain": "It rose 151% to ₹1,636 crore from ₹651 crore."
+    },
+    {
+      "q": "Carlsberg India's IPO is entirely an offer for sale. What does that mean?",
+      "options": ["The company gets all the money", "Existing owners sell shares and the company gets nothing", "Shares are free", "Only banks can buy"],
+      "answer": 1,
+      "explain": "In an offer for sale, existing shareholders sell, so the company itself raises no new funds."
+    },
+    {
+      "q": "What went wrong on Flipkart's first Big Billion Day in 2014?",
+      "options": ["Prices were too high", "The website struggled under the rush and the founders apologised", "It sold nothing", "Delivery stopped"],
+      "answer": 1,
+      "explain": "Heavy traffic caused problems and the founders apologised, yet the sale became an annual event."
+    }
+  ]
+}

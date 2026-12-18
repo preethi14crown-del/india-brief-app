@@ -299,5 +299,17 @@
     "simple": "When a country buys more goods and services from the world than it sells to the world.",
     "example": "You order ₹5,000 of snacks online but only earn ₹3,500 from selling your old books. Your 'trade deficit' is ₹1,500.",
     "whyNow": "Reports say India's combined trade deficit widened to $33.54 billion in November, led by petroleum and gold imports."
+  },
+  {
+    "id": "retail-media",
+    "word": "Retail media",
+    "scene": "campaign",
+    "labels": [
+      "Zepto ads ₹1,636 cr"
+    ],
+    "added": "2026-12-18",
+    "simple": "Advertising sold by a shop or app on its own platform, so brands pay to be seen where people are already buying.",
+    "example": "Like a chips brand paying the kirana shop to put its packets at eye level next to the counter.",
+    "whyNow": "Zepto's ad revenue jumped 151% to ₹1,636 crore in FY26 as quick commerce looks for profit."
   }
 ]

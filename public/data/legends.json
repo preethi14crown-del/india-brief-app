@@ -893,5 +893,54 @@
         "url": "https://en.wikipedia.org/wiki/Mondelez_India"
       }
     ]
+  },
+  {
+    "id": "flipkart-big-billion-days",
+    "name": "Flipkart Big Billion Days",
+    "era": "2014 – today",
+    "tagline": "A sale so big the website could not keep up.",
+    "added": "2026-12-18",
+    "acts": [
+      {
+        "title": "The situation",
+        "scene": "shop",
+        "labels": [
+          "2014"
+        ],
+        "text": "In 2014 Indian online shopping was still young. Flipkart wanted shoppers to buy in one big burst instead of a few items at a time."
+      },
+      {
+        "title": "The big idea",
+        "scene": "idea",
+        "labels": [
+          "One-day mega sale"
+        ],
+        "text": "Flipkart launched the Big Billion Day on 6 October 2014, a one-day festival sale with deep discounts, inspired by festive shopping seasons."
+      },
+      {
+        "title": "What happened",
+        "scene": "market-down",
+        "labels": [
+          "Site overload"
+        ],
+        "text": "Huge traffic overloaded the site, items ran out and customers complained. Flipkart's founders publicly apologised."
+      },
+      {
+        "title": "The lesson",
+        "scene": "campaign",
+        "labels": [
+          "Annual event"
+        ],
+        "text": "Despite the stumble, the sale became a yearly festival, and rivals like Amazon launched their own festive sales."
+      }
+    ],
+    "lesson": "Create a shopping moment, not just a discount, and be ready for the crowd you attract.",
+    "steal": "If you run a small online shop, plan one signature sale a year and test your site before the rush.",
+    "sources": [
+      {
+        "name": "Wikipedia: Flipkart",
+        "url": "https://en.wikipedia.org/wiki/Flipkart"
+      }
+    ]
   }
 ]
