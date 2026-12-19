@@ -942,5 +942,54 @@
         "url": "https://en.wikipedia.org/wiki/Flipkart"
       }
     ]
+  },
+  {
+    "id": "redbus",
+    "name": "redBus",
+    "era": "2006 – today",
+    "tagline": "A missed festival bus ticket became India's bus-booking giant.",
+    "added": "2026-12-19",
+    "acts": [
+      {
+        "title": "The situation",
+        "scene": "bicycle",
+        "labels": [
+          "2006"
+        ],
+        "text": "Buying an intercity bus ticket in India meant visiting agents or bus offices, and seats were hard to compare."
+      },
+      {
+        "title": "The big idea",
+        "scene": "idea",
+        "labels": [
+          "Online seats"
+        ],
+        "text": "Phanindra Sama, struggling to get a bus ticket home for a festival, started redBus with friends in Bengaluru to put bus seats online."
+      },
+      {
+        "title": "What happened",
+        "scene": "market-up",
+        "labels": [
+          "Bus operators join"
+        ],
+        "text": "Many operators listed seats on the platform, and booking buses online became common across India."
+      },
+      {
+        "title": "The lesson",
+        "scene": "handshake",
+        "labels": [
+          "2013 acquisition"
+        ],
+        "text": "In 2013 the Ibibo Group acquired redBus, showing that fixing one daily frustration can build a large company."
+      }
+    ],
+    "lesson": "Start with a real frustration you have felt yourself, then fix it for everyone else.",
+    "steal": "List the small hassles you faced this month and ask which one a simple app or service could solve.",
+    "sources": [
+      {
+        "name": "Wikipedia: RedBus",
+        "url": "https://en.wikipedia.org/wiki/RedBus"
+      }
+    ]
   }
 ]

@@ -1,0 +1,605 @@
+{
+  "date": "2026-12-19",
+  "summary": [
+    "Markets ended the week lower despite a small Friday gain, with oil and global rates in focus.",
+    "ixigo agreed to take control of Yatra, and startups like Prozo, Sugar.fit and TBX raised fresh money.",
+    "Delhi plans costlier liquor from April 2027 while the Cabinet cleared Sagarmala 2.0 and a heritage PPP policy."
+  ],
+  "marketMood": {
+    "mood": "flat",
+    "text": "Nifty 25,728.55 (+0.27%) and Sensex 83,654.40 (+0.08%) at Friday's close; week down about 0.8-1.1%."
+  },
+  "featuredLegend": "redbus",
+  "featuredWord": "open-offer",
+  "stories": [
+    {
+      "id": "week-wrap-markets",
+      "category": "markets",
+      "title": "Markets end the week in the red, even after a small Friday bounce",
+      "scene": "market-down",
+      "labels": [
+        "Nifty 25,728.55",
+        "Week −0.8%"
+      ],
+      "simple": "On Friday the Nifty rose 68 points to 25,728.55 and the Sensex rose 68 points to 83,654.40. But over the whole week the Nifty lost about 0.8% and the Sensex about 1.1%. Reports blamed higher crude oil and global interest rates for the cautious mood.",
+      "remember": "Like a cricket team that scores a nice last-over boundary but still loses the match.",
+      "why": "A weekly loss shows that investors are nervous, which can slow down IPOs, fundraising and brand spending.",
+      "details": [
+        "Closing figures are for Friday 18 December; markets are shut on Saturday.",
+        "Sources differ slightly on the weekly fall (about 1% to 1.1% for the Sensex).",
+        "Banking, IT and pharma shares led Friday's gains, per Upstox."
+      ],
+      "sources": [
+        {
+          "name": "Multibagg",
+          "url": "https://www.multibagg.ai/market-pulse/articles/nifty-sensex-muted-market-wrapup"
+        },
+        {
+          "name": "Upstox",
+          "url": "https://upstox.com/news/market-news/trading/weekly-wrap-nifty-50-and-sensex-end-in-red-amid-high-volatility-it-psu-bank-and-cement-among-top-losers/article-205315/"
+        }
+      ]
+    },
+    {
+      "id": "ixigo-yatra-deal",
+      "category": "startups",
+      "title": "ixigo agrees to take control of Yatra in a deal worth up to ₹1,408 crore",
+      "scene": "handshake",
+      "labels": [
+        "ixigo + Yatra",
+        "Up to ₹1,408 cr"
+      ],
+      "simple": "Travel app ixigo has agreed to buy a controlling stake in Yatra. It will first buy about 55.59% from a promoter company for roughly ₹959.55 crore. After that, it must also make an open offer, which lets ordinary shareholders sell to it too.",
+      "remember": "A small shop owner buying the bigger shop next door, and the next-door customers come along.",
+      "why": "It joins two travel brands, giving ixigo access to Yatra's corporate clients and hotel listings, which shows how travel apps are consolidating.",
+      "details": [
+        "Reports quote ₹1,081 crore for the share purchase and up to ₹1,408 crore when the open offer is added.",
+        "ixigo said it does not plan to delist Yatra in India.",
+        "Yatra's US-listed parent plans to delist from Nasdaq, subject to approval.",
+        "The deal is at the agreement stage; closing needs further steps."
+      ],
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/ixigo-acquire-controlling-stake-yatra-rs-1408-crore"
+        },
+        {
+          "name": "MediaNama",
+          "url": "https://www.medianama.com/2026/12/223-ixigo-acquire-majority-stake-yatra/"
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/companies/news/ixigo-to-acquire-majority-stake-in-yatra-in-rs-1081-crore-deal-126121500260_1.html"
+        }
+      ]
+    },
+    {
+      "id": "prozo-series-c",
+      "category": "startups",
+      "title": "Logistics startup Prozo raises ₹330 crore to build more warehouses",
+      "scene": "money-in",
+      "labels": [
+        "Prozo",
+        "₹330 cr Series C"
+      ],
+      "simple": "Gurugram-based Prozo, which stores and ships products for brands, raised about ₹330 crore (around $36 million) in a Series C round led by L Catterton. Oister Global also took part. The money will help it grow its warehouse and delivery network.",
+      "remember": "The invisible plumber behind every order that reaches your door on time.",
+      "why": "Quick commerce and D2C brands need strong warehouses, so logistics startups are good bets. It also means more jobs in supply chain careers.",
+      "details": [
+        "Prozo says it runs over 70 fulfilment centres in 20 cities.",
+        "Its network covers about 25,900 pin codes.",
+        "Valuation was not disclosed, per reports."
+      ],
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/"
+        },
+        {
+          "name": "Indian Startup Times",
+          "url": "https://www.indianstartuptimes.com/news/prozo-raises-rs-330-crore-in-series-c-round-led-by-l-catterton-and-oister-global/"
+        }
+      ]
+    },
+    {
+      "id": "sugarfit-series-b",
+      "category": "startups",
+      "title": "Diabetes-care startup Sugar.fit raises $17 million to open clinics",
+      "scene": "money-in",
+      "labels": [
+        "Sugar.fit",
+        "$17M Series B"
+      ],
+      "simple": "Bengaluru health startup Sugar.fit raised $17 million in a Series B round led by Bertelsmann India Investments. It plans to improve its AI tools, open more clinics and enter new markets. It helps people manage diabetes and obesity.",
+      "remember": "A health coach in your phone that now also opens a clinic around the corner.",
+      "why": "Lifestyle diseases are rising, so health-tech is a fast-growing area for startups and for jobs.",
+      "details": [
+        "Entrackr reports revenue rose 77% to ₹66.5 crore in FY25.",
+        "Total funding is about $33 million, per several outlets.",
+        "Tanglin Venture Partners and B Capital also joined."
+      ],
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/news/sugarfit-raises-17-mn-in-series-b-round-led-by-bertelsmann-india-12920433"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/sugar-fit-raises-17-mn-from-bertelsmann-to-expand-diabetes-obesity-care/"
+        }
+      ]
+    },
+    {
+      "id": "tbx-series-c",
+      "category": "startups",
+      "title": "Fintech TBX raises $30 million to build banking tools for companies",
+      "scene": "money-in",
+      "labels": [
+        "TBX",
+        "$30M Series C"
+      ],
+      "simple": "Mumbai fintech TBX, earlier called TransBnk, raised $30 million in a Series C led by Unbound. It builds technology that helps banks serve companies with trade finance and business cards. It also wants to expand to the Middle East and the US.",
+      "remember": "Not the bank, but the engine room that lets banks move faster.",
+      "why": "It shows investors still back B2B fintech, even when markets are shaky.",
+      "details": [
+        "Valuation was not disclosed.",
+        "It follows a $25 million Series B in August 2025.",
+        "Existing investors Arkam, Bessemer, Fundamentum and GMO also took part."
+      ],
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/fintech-startup-tbx-raises-30m-in-series-c-round-led-by-unbound"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/banking-infrastructure-startup-tbx-raises-30-mn-to-expand-into-middle-east-us/"
+        }
+      ]
+    },
+    {
+      "id": "unbound-fund-iii",
+      "category": "startups",
+      "title": "Unbound closes a $200 million fund for AI and fintech startups",
+      "scene": "money-in",
+      "labels": [
+        "Unbound",
+        "$200M Fund III"
+      ],
+      "simple": "Unbound, the investment firm founded by Shravin Bharti Mittal, closed its third fund at $200 million. It will back growth-stage AI and fintech firms in India and the US. It plans to lead Series B and C rounds, not just follow others.",
+      "remember": "A venture capital pocket that just got fatter.",
+      "why": "More growth money means more chances for Indian startups to scale.",
+      "details": [
+        "It plans about $10 million per company, in 10 to 12 companies.",
+        "The fund is based in Abu Dhabi Global Market, with money from sovereign funds and family offices.",
+        "Mittal is the son of Airtel founder Sunil Bharti Mittal."
+      ],
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/shravin-bharti-mittals-unbound-closes-200-mn-fund-iii-for-ai-fintech-bets/"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/shravin-bharti-mittal-founded-unbound-raises-200-million-in-fund-iii"
+        }
+      ]
+    },
+    {
+      "id": "startup-weekly-funding",
+      "category": "startups",
+      "title": "Indian startups raised about $410 million in the week of 7 to 13 December",
+      "scene": "money-in",
+      "labels": [
+        "$410M in a week",
+        "+87% vs prior week"
+      ],
+      "simple": "Inc42 says Indian startups raised about $410.2 million that week, up 87% from $219 million the week before. Navi and slice raised $100 million each. Other trackers give slightly different totals.",
+      "remember": "Funding weeks are like monsoon rain: sometimes a drizzle, sometimes a downpour.",
+      "why": "Big weekly totals signal investor confidence, which affects hiring at startups.",
+      "details": [
+        "Connect & Heal raised $50 million and Oolka $45 million.",
+        "Totals differ by tracker, from about $354 million to $435 million.",
+        "Figures for 14 to 19 December were not yet published."
+      ],
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/from-navi-to-raphe-mphibr-indian-startups-raised-about-410-mn-this-week/"
+        },
+        {
+          "name": "StartupFeed",
+          "url": "https://startupfeed.in/indian-startup-funding-7-12-december-2026/"
+        }
+      ]
+    },
+    {
+      "id": "soket-ai-seed",
+      "category": "tech",
+      "title": "Soket AI raises $27 million, mostly from the government's IndiaAI Mission",
+      "scene": "phone",
+      "labels": [
+        "Soket AI",
+        "$27M seed"
+      ],
+      "simple": "Bengaluru startup Soket AI announced a $27 million seed round led by the IndiaAI Mission. Most of the support is computing power and storage, not cash. It wants to build its own Indian AI models.",
+      "remember": "The government lent the kitchen, and the startup brings the recipes.",
+      "why": "India wants its own AI models rather than relying only on foreign ones, which could create new jobs and products.",
+      "details": [
+        "About $6 million is private money from Bajaj Finserv, Pennant Technologies and Finvolve, per TechCrunch.",
+        "Soket released EKA-1, a 26.3 billion-parameter model, in November.",
+        "The IndiaAI allocation gives access to 1,000 NVIDIA H100 GPUs, per the company."
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/?rand=23331"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/soketai-raises-27-million-seed-round-govt-india-ai-mission"
+        }
+      ]
+    },
+    {
+      "id": "rbi-model-risk",
+      "category": "economy",
+      "title": "RBI makes banks fully answerable for decisions made by AI models",
+      "scene": "regulator",
+      "labels": [
+        "RBI",
+        "Model risk rules"
+      ],
+      "simple": "On 3 December the RBI issued its final guidance on model risk management. Banks and NBFCs must have board-approved frameworks and independent checks on their models. They stay responsible even for outcomes from third-party AI models.",
+      "remember": "If your robot makes a mistake, you still can't blame the robot.",
+      "why": "It affects how banks use AI for loans and fraud checks, and creates demand for risk and compliance careers.",
+      "details": [
+        "It covers banks, NBFCs, all-India financial institutions, ARCs and credit information companies.",
+        "A draft came out in June 2026.",
+        "Check the RBI text for exact obligations; I did not open the full document."
+      ],
+      "sources": [
+        {
+          "name": "RBI",
+          "url": "https://rbi.org.in/scripts/bs_viewcontent.aspx?Id=5240"
+        },
+        {
+          "name": "exchange4media",
+          "url": "https://www.exchange4media.com/digital-news/no-black-box-ai-rbi-proposes-strict-governance-framework-for-banks-ai-systems-155794.html"
+        }
+      ]
+    },
+    {
+      "id": "carlsberg-ipo-day2",
+      "category": "markets",
+      "title": "Carlsberg India's ₹3,672 crore IPO is just under fully subscribed after Day 1",
+      "scene": "ipo",
+      "labels": [
+        "Carlsberg India",
+        "0.80x on Day 1"
+      ],
+      "simple": "Carlsberg India's IPO, a share sale to the public, opened on 17 December with a price band of ₹404 to ₹425. By the close of the first day, it was subscribed 0.80 times, so bids were below the shares on offer. It closes on 21 December.",
+      "remember": "A party where only 80 of 100 invited guests have turned up so far.",
+      "why": "A slow start can show whether investors are choosy about big IPOs.",
+      "details": [
+        "Retail portion 0.86x, institutional (QIB) 0.22x and the NII category 1.46x on Day 1.",
+        "Trackers disagree on later figures, so check NSE or BSE.",
+        "The issue is about ₹3,672 crore."
+      ],
+      "sources": [
+        {
+          "name": "IPO Watch",
+          "url": "https://ipowatch.in/carlsberg-india-ipo-subscription-status/"
+        },
+        {
+          "name": "Upstox",
+          "url": "https://upstox.com/ipo/"
+        }
+      ]
+    },
+    {
+      "id": "anjali-labtech-ipo",
+      "category": "markets",
+      "title": "Anjali Labtech's ₹1,100 crore IPO is subscribed about 3 times on Day 1",
+      "scene": "ipo",
+      "labels": [
+        "Anjali Labtech",
+        "~3.1x Day 1"
+      ],
+      "simple": "Anjali Labtech's ₹1,100 crore IPO opened on 18 December and was subscribed about 3.1 times by the day's end. Wealthy investors (NII) bid about 7 times, while big institutions had barely started. It closes on 22 December.",
+      "remember": "The cheapest tickets sold out first.",
+      "why": "It shows what kind of IPOs attract quick bids, which affects how companies time their listings.",
+      "details": [
+        "Retail 3.12x, NII 7.12x, QIB 0.01x per one source.",
+        "Allotment is expected on 23 December.",
+        "A grey-market premium of about ₹275 was reported; it is unofficial."
+      ],
+      "sources": [
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/ipos/anjali-labtech-ipo-subscription-status/"
+        },
+        {
+          "name": "IPOji",
+          "url": "https://www.ipoji.com/ipo-subscription/anjali-labtech-ipo"
+        }
+      ]
+    },
+    {
+      "id": "taco-bell-diljit",
+      "category": "brands",
+      "title": "Taco Bell swaps tacos between India and the US, with Diljit Dosanjh",
+      "scene": "campaign",
+      "labels": [
+        "Taco Bell",
+        "Diljit Dosanjh"
+      ],
+      "simple": "In its first Global Taco Exchange, Taco Bell let fans vote on which US taco to bring to India. Indian fans picked the Cheesy Double Decker Taco, launched on 10 December. In the US, fans chose India's Butter Chicken Taco.",
+      "remember": "A school exchange programme, but for tacos.",
+      "why": "Fan voting turns a menu launch into a campaign people take part in.",
+      "details": [
+        "Price in India: ₹149 veg and ₹169 non-veg, for a limited time.",
+        "Over 701,000 US votes were cast; nearly 66% picked the Butter Chicken Taco.",
+        "Whether the item is still on sale is not confirmed."
+      ],
+      "sources": [
+        {
+          "name": "afaqs",
+          "url": "https://www.afaqs.com/news/mktg/diljit-dosanjh-joins-taco-bell-for-india-us-taco-exchange-12865500"
+        },
+        {
+          "name": "Campaign India",
+          "url": "https://www.campaignindia.in/article/taco-bell-brings-cheesy-double-decker-taco-to-india-with-diljit-dosanjh/48x81ntz0p6715g97n1p0gd9nk"
+        }
+      ]
+    },
+    {
+      "id": "lt-realty-brand",
+      "category": "brands",
+      "title": "L&T Realty gets a new look and a luxury push with 'Emotion Meets Engineering'",
+      "scene": "launch",
+      "labels": [
+        "L&T Realty",
+        "New identity"
+      ],
+      "simple": "L&T Realty unveiled a new brand identity in early December. It comes with a new logo, a brand film, a redesigned website, a coffee-table book, a signature fragrance and a sonic identity. It is aiming at premium and luxury homes.",
+      "remember": "An engineer who suddenly learned to wear perfume.",
+      "why": "Real estate brands are fighting on feel and story, not only on price and location.",
+      "details": [
+        "The campaign was rolled out in Mumbai, Gurugram, Delhi NCR and Bengaluru.",
+        "The book is called 'The Codes of Luxury'.",
+        "Sources give 4 or 8 December for the unveiling."
+      ],
+      "sources": [
+        {
+          "name": "afaqs",
+          "url": "https://www.afaqs.com/news/mktg/lt-realty-unveils-new-brand-identity-with-emotion-meets-engineering-12866517"
+        },
+        {
+          "name": "exchange4media",
+          "url": "https://www.exchange4media.com/industry-briefing-news/lt-realty-unveils-new-brand-avatar-161032.html"
+        }
+      ]
+    },
+    {
+      "id": "nykaa-waali-shaadi",
+      "category": "brands",
+      "title": "Nykaa opens a nationwide contest for its 'Nykaa Waali Shaadi' wedding series",
+      "scene": "campaign",
+      "labels": [
+        "Nykaa",
+        "Wedding series"
+      ],
+      "simple": "Nykaa is running a nationwide contest to find brides for the next chapter of its Nykaa Waali Shaadi series. Brides and bridesmaids get professional beauty services and a chance to feature in the series. The series first followed four real brides.",
+      "remember": "Turning shoppers into the stars of your own ad.",
+      "why": "Content that stars real customers builds trust and gets shared.",
+      "details": [
+        "Brides can enter themselves or be nominated by friends and family.",
+        "The series began on JioCinema in an earlier season.",
+        "Exact dates of this chapter were not clear in the reports."
+      ],
+      "sources": [
+        {
+          "name": "afaqs",
+          "url": "https://www.afaqs.com/news/mktg/nykaa-celebrates-wedding-sisterhood-in-nykaa-waali-shaadi-campaign-12868383"
+        },
+        {
+          "name": "Impact",
+          "url": "https://www.impactonnet.com/more-from-impact/nykaa-opens-nationwide-contest-to-find-brides-for-next-nykaa-waali-shaadi-chapter-17899.html"
+        }
+      ]
+    },
+    {
+      "id": "quick-commerce-regulation",
+      "category": "startups",
+      "title": "Food-safety regulators have been suspending licences of quick-commerce dark stores",
+      "scene": "regulator",
+      "labels": [
+        "Dark stores",
+        "Licences suspended"
+      ],
+      "simple": "Reports say Uttar Pradesh food-safety officials suspended licences of four dark stores and warehouses in October. Another report talks of 105 food licences being suspended in November, including Blinkit and Zepto. Dark stores are small warehouses that deliver in minutes.",
+      "remember": "The speedy delivery guys now have to pass a hygiene exam.",
+      "why": "Rules on storage and safety can slow down expansion and raise costs for quick commerce.",
+      "details": [
+        "Blinkit is called the market leader in several reports.",
+        "Estimates of market share vary a lot by tracker.",
+        "This is from search summaries; I did not read the full reports."
+      ],
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/01/quick-commerce-giants-split-strategies-as-new-rivals-close-in"
+        },
+        {
+          "name": "Velcro Ventures",
+          "url": "https://velcroventures.in/research/quick-commerce-india-2026"
+        }
+      ]
+    },
+    {
+      "id": "heritage-ppp",
+      "category": "policy",
+      "title": "Cabinet approves a policy to bring private firms into India's heritage monuments",
+      "scene": "regulator",
+      "labels": [
+        "Heritage PPP",
+        "144 → 500"
+      ],
+      "simple": "On 9 December the Union Cabinet approved a National Policy for Heritage Public-Private Partnerships. Private firms can build visitor facilities at protected monuments while the government keeps care of the monuments. The number of ticketed monuments would rise from 144 to 500 in phases.",
+      "remember": "Like inviting a cafe to your museum, but the museum still stays yours.",
+      "why": "It could bring jobs in tourism, hospitality and design.",
+      "details": [
+        "It aims for about ₹10,000 crore of private investment over three years.",
+        "Concession periods can be 15 years.",
+        "Official details are on the PIB site."
+      ],
+      "sources": [
+        {
+          "name": "PM India",
+          "url": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-national-policy-for-heritage-public-private-partnerships-to-transform-indias-heritage-landscape/"
+        },
+        {
+          "name": "Decode Civils",
+          "url": "https://currentaffairs.decodecivils.com/current-affairs/2026-12-10/cabinet-approves-national-policy-for-heritage-public-private-partnerships-YdxQULJmGYI20pLpjDNQmXWZ/"
+        }
+      ]
+    },
+    {
+      "id": "sagarmala-2",
+      "category": "policy",
+      "title": "Cabinet approves Sagarmala 2.0 with about ₹8,872 crore for ports",
+      "scene": "factory",
+      "labels": [
+        "Sagarmala 2.0",
+        "₹8,872 cr"
+      ],
+      "simple": "The Cabinet cleared Sagarmala 2.0, a ten-year plan for port-led development from 2026-27 to 2035-36. The outlay is about ₹8,872 crore. It aims to strengthen India's shipping and maritime sector.",
+      "remember": "Building better doorways so goods can enter and leave faster.",
+      "why": "Better ports lower shipping costs for businesses and create logistics jobs.",
+      "details": [
+        "Cabinet also continued Northeast schemes under a PM-DevINE 2.0 framework with ₹20,000 crore.",
+        "It also approved the MSP for copra for the 2027 season.",
+        "Dates from secondary reports; check PIB."
+      ],
+      "sources": [
+        {
+          "name": "Substack Cabinet Note",
+          "url": "https://clpgnfprcfoundation.substack.com/p/note-on-cabinet-decisions-9th-december"
+        },
+        {
+          "name": "PIB",
+          "url": "https://www.pib.gov.in/allrelease.aspx?reg=3&lang=1"
+        }
+      ]
+    },
+    {
+      "id": "delhi-excise",
+      "category": "policy",
+      "title": "Delhi's new excise policy could make liquor 20-25% costlier from April 2027",
+      "scene": "regulator",
+      "labels": [
+        "Delhi",
+        "+20–25%"
+      ],
+      "simple": "The Delhi cabinet cleared a new excise policy on 8 December, to start on 1 April 2027. Reports say liquor prices could rise by 20 to 25%. Excise duty is a tax a state charges on making and selling certain goods like alcohol.",
+      "remember": "Your evening drink may soon need a bigger budget.",
+      "why": "State taxes on alcohol are a major revenue source and affect liquor brands' pricing and stocks.",
+      "details": [
+        "Reports say it could bring ₹1,000-1,200 crore a year.",
+        "Reports mention more than 75 outlets closing.",
+        "Retail prices also depend on VAT and wholesale prices."
+      ],
+      "sources": [
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/india/story/delhi-liquor-to-get-costlier-from-april-2027-as-govt-set-to-hike-excise-duty-by-20-25-571995-2026-12-08"
+        },
+        {
+          "name": "Outlook India",
+          "url": "https://www.outlookindia.com/national/delhi-cabinet-clears-new-excise-policy-how-much-more-will-you-pay-for-liquor"
+        }
+      ]
+    },
+    {
+      "id": "delhi-scrap",
+      "category": "policy",
+      "title": "Delhi's vehicle scrapping policy offers up to ₹10,000 for old vehicles",
+      "scene": "factory",
+      "labels": [
+        "Delhi",
+        "Up to ₹10,000"
+      ],
+      "simple": "On 8 December the Delhi cabinet approved a vehicle scrapping policy for 2026. Owners can get up to ₹10,000 for scrapping old vehicles. It aims to get older, polluting vehicles off the road.",
+      "remember": "Trade in the old scooter, get a little cash.",
+      "why": "Such schemes can boost demand for new vehicles and help the auto industry.",
+      "details": [
+        "It is a state cabinet decision, not a national one.",
+        "Only the ₹10,000 ceiling is reported here; conditions were not detailed."
+      ],
+      "sources": [
+        {
+          "name": "Zee Business",
+          "url": "https://www.zeebiz.com/india/news-delhi-cabinet-approves-vehicle-scrapping-policy-2026-up-to-rs-10000-for-scrapping-old-vehicles-406684"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What is an 'open offer' in the ixigo-Yatra deal?",
+      "options": [
+        "A free sale of tickets",
+        "A chance for ordinary shareholders to sell shares to the buyer",
+        "A government licence",
+        "A new ad campaign"
+      ],
+      "answer": 1,
+      "explain": "After buying a controlling stake, ixigo must offer to buy shares from public shareholders as well."
+    },
+    {
+      "q": "What did Indian fans pick in Taco Bell's Global Taco Exchange?",
+      "options": [
+        "Cheesy Double Decker Taco",
+        "Butter Chicken Taco",
+        "Cheesy Gordita Taco",
+        "Paneer Wrap"
+      ],
+      "answer": 0,
+      "explain": "Indian fans chose the Cheesy Double Decker Taco over the Cheesy Gordita Taco."
+    },
+    {
+      "q": "Who led Soket AI's $27 million seed round?",
+      "options": [
+        "Airtel",
+        "The IndiaAI Mission",
+        "Flipkart",
+        "Bertelsmann"
+      ],
+      "answer": 1,
+      "explain": "The government's IndiaAI Mission led it, mostly with computing power."
+    },
+    {
+      "q": "redBus was started after a founder struggled to do what?",
+      "options": [
+        "Book a bus ticket home for a festival",
+        "Sell tea",
+        "Rent a car",
+        "Order food"
+      ],
+      "answer": 0,
+      "explain": "Founder Phanindra Sama's trouble booking a ticket home inspired redBus."
+    },
+    {
+      "q": "By how much could Delhi liquor prices rise from April 2027, per reports?",
+      "options": [
+        "2-5%",
+        "20-25%",
+        "50%",
+        "No change"
+      ],
+      "answer": 1,
+      "explain": "Reports say about 20-25% after the new excise policy."
+    }
+  ]
+}

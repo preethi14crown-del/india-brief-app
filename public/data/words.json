@@ -311,5 +311,18 @@
     "simple": "Advertising sold by a shop or app on its own platform, so brands pay to be seen where people are already buying.",
     "example": "Like a chips brand paying the kirana shop to put its packets at eye level next to the counter.",
     "whyNow": "Zepto's ad revenue jumped 151% to ₹1,636 crore in FY26 as quick commerce looks for profit."
+  },
+  {
+    "id": "open-offer",
+    "word": "Open offer",
+    "scene": "handshake",
+    "labels": [
+      "Buyer",
+      "Small shareholders"
+    ],
+    "added": "2026-12-19",
+    "simple": "When a buyer takes a big stake in a listed company, it must offer to buy shares from ordinary shareholders too, at a stated price.",
+    "example": "Your friend buys the whole pizza shop, then must offer to buy slices from other customers who own a share.",
+    "whyNow": "ixigo's deal for Yatra includes an open offer worth up to ₹448.78 crore, per reports."
   }
 ]
