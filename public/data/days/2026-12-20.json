@@ -1,0 +1,522 @@
+{
+  "date": "2026-12-20",
+  "summary": [
+    "Markets ended the week lower as global rate worries grew, and inflation stayed above the RBI's 6% limit.",
+    "EVs, quick commerce and a Northeast spending plan made the economic news.",
+    "Startups raised about $340 million this week; Bisleri and NikeSKIMS made brand launches."
+  ],
+  "marketMood": {
+    "mood": "down",
+    "text": "Sensex ~83,654, Nifty ~25,729 at Friday 18 Dec close; both lower for the week (sources differ slightly)."
+  },
+  "featuredLegend": "bajaj-chetak",
+  "featuredWord": "current-account-deficit",
+  "stories": [
+    {
+      "id": "markets-weekly-loss",
+      "category": "markets",
+      "title": "Sensex and Nifty end the week lower as global rate worries bite",
+      "scene": "market-down",
+      "labels": [
+        "Sensex ~83,654",
+        "Weekly loss"
+      ],
+      "simple": "Indian markets were closed on Saturday, so the last close was Friday 18 December. Reports put the Sensex near 83,654 and the Nifty near 25,729, and both ended the week lower. Investors were nervous because rich-country central banks are raising interest rates.",
+      "remember": "Like students going quiet before an exam: nobody wants to buy big when the news says 'rates going up'.",
+      "why": "Share prices drive mutual fund and SIP returns, and falling markets can slow IPO plans and startup hiring.",
+      "details": [
+        "Sources differ slightly on the exact Nifty close, so treat the numbers as approximate.",
+        "One report said the Nifty lost about 0.75% and the Sensex about 1.1% over the week.",
+        "Markets are shut on weekends, so there was no trading on 19 December."
+      ],
+      "sources": [
+        {
+          "name": "Social News XYZ",
+          "url": "https://www.socialnews.xyz/2026/12/19/sensex-nifty-post-weekly-losses-over-global-monetary-tightening/"
+        },
+        {
+          "name": "HDFC Sky",
+          "url": "https://hdfcsky.com/news/bse-nse-sensex-december-18-2026-open-report-sensex-nifty-open-lower-as-crude-oil-global-cues-and-boj-rate-hike-keep-investors-cautious"
+        }
+      ]
+    },
+    {
+      "id": "rbi-hike-6pct",
+      "category": "economy",
+      "title": "RBI raises its repo rate by 0.5 points to 6%, says one report",
+      "scene": "bank",
+      "labels": [
+        "Repo 6%",
+        "+50 bps"
+      ],
+      "simple": "One report says the RBI raised the repo rate, the rate at which banks borrow from the RBI, by 50 basis points (0.5 percentage points) to 6% on 4 December. The reason: inflation has moved above the RBI's comfort band. Another data site still shows 5.50%, so the figure is not fully confirmed.",
+      "remember": "The RBI turned the money tap down so the bucket of inflation stops overflowing.",
+      "why": "A higher repo rate usually makes home, car and business loans costlier, which can slow spending.",
+      "details": [
+        "Yahoo Finance reported a 5-1 vote in the rate committee.",
+        "Trading Economics showed a different rate, so check the RBI's own release before relying on this.",
+        "The RBI's comfort band for inflation is 2% to 6%."
+      ],
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/policy/articles/india-rbi-doubles-down-50bp-193634943.html"
+        },
+        {
+          "name": "Trading Economics",
+          "url": "https://tradingeconomics.com/india/interest-rate"
+        }
+      ]
+    },
+    {
+      "id": "cpi-617",
+      "category": "economy",
+      "title": "Retail inflation is 6.17% in November, above the RBI's 6% limit",
+      "scene": "bank",
+      "labels": [
+        "CPI 6.17%",
+        "Above 6% cap"
+      ],
+      "simple": "Retail inflation, the rise in everyday prices, was 6.17% in November 2026, up from 6.09% in October. It is above the RBI's upper limit of 6% for a second month. Food items like cereals, pulses and vegetables are pushing it up.",
+      "remember": "Your thali costs more, and so does everything else on the receipt.",
+      "why": "Higher prices reduce what a rupee can buy and push the RBI to keep rates high.",
+      "details": [
+        "The rupee was reported to be holding near 92 per US dollar.",
+        "Fuel prices also pushed the October number, per an HDFC review."
+      ],
+      "sources": [
+        {
+          "name": "Trading Economics",
+          "url": "https://tradingeconomics.com/india/inflation-cpi"
+        },
+        {
+          "name": "Adalytica",
+          "url": "https://adalytica.com/news/india-inflation-rbi-tolerance-band-2ae2f457"
+        }
+      ]
+    },
+    {
+      "id": "cad-192bn",
+      "category": "economy",
+      "title": "India's current account deficit widens to $19.2 billion",
+      "scene": "oil-global",
+      "labels": [
+        "CAD $19.2 bn",
+        "~2.0% of GDP"
+      ],
+      "simple": "The current account deficit (CAD) is the gap when a country pays the world more than it earns from it. An HDFC review says it grew to $19.2 billion, about 2.0% of GDP, in the July-September quarter. It also says October's trade deficit jumped mainly because of big gold imports.",
+      "remember": "Spending more abroad than you earn from abroad, like ordering imported chocolates on a small allowance.",
+      "why": "A bigger gap can weaken the rupee and make imports like fuel and electronics costlier.",
+      "details": [
+        "The same review says nominal GDP grew 12.5% year on year in Q2 of FY27.",
+        "Nominal GDP means growth without adjusting for price rises."
+      ],
+      "sources": [
+        {
+          "name": "HDFC Mutual Fund",
+          "url": "https://www.hdfcfund.com/learn/macros-markets-more/market-review/market-review-december-2026"
+        }
+      ]
+    },
+    {
+      "id": "fed-hike-dec",
+      "category": "global",
+      "title": "US Fed raises rates again and signals more in 2027",
+      "scene": "oil-global",
+      "labels": [
+        "Fed +25 bps",
+        "4.00-4.25%"
+      ],
+      "simple": "A news summary says the US Federal Reserve raised its key rate by 0.25 points to 4.00-4.25% on 10 December and signalled about 0.5 points more in 2027. When US rates rise, global investors often pull money out of emerging markets like India.",
+      "remember": "When the big kid in class raises prices, every shop on the street feels it.",
+      "why": "It pressures the rupee and Indian shares, and can raise costs for companies that borrow in dollars.",
+      "details": [
+        "On 10 December the Sensex was down about 579 points in the afternoon.",
+        "This is from a search summary, so check the Fed's statement for exact details."
+      ],
+      "sources": [
+        {
+          "name": "Telangana Today",
+          "url": "https://telanganatoday.com/nifty-sensex-post-notable-weekly-losses-amid-global-interest-rate-concerns"
+        }
+      ]
+    },
+    {
+      "id": "startup-week-340",
+      "category": "startups",
+      "title": "Indian startups raise about $340 million in the week of 14-19 December",
+      "scene": "money-in",
+      "labels": [
+        "$340 mn",
+        "28 startups"
+      ],
+      "simple": "Entrackr says 28 Indian startups raised about $340 million this week, down 13% from $390 million the week before. The deals included 8 growth-stage and 17 early-stage rounds.",
+      "remember": "A big pizza shared among 28 hungry startups, slightly smaller than last week's.",
+      "why": "Funding numbers show how confident investors are, which affects startup hiring and careers.",
+      "details": [
+        "3 rounds had undisclosed amounts.",
+        "Entrackr's report is the only source I found for these totals."
+      ],
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-14-dec-19-12927593"
+        }
+      ]
+    },
+    {
+      "id": "solara-nabhdrishti",
+      "category": "startups",
+      "title": "Solara gets ₹250 crore and Nabhdrishti Aerospace ₹77 crore",
+      "scene": "money-in",
+      "labels": [
+        "Solara ₹250 cr",
+        "Nabhdrishti ₹77 cr"
+      ],
+      "simple": "Hyderabad-based SOLARA raised ₹250 crore from Faering Capital in its first institutional round, meaning money from professional investors. Nabhdrishti Aerospace raised ₹77 crore from 35North Ventures.",
+      "remember": "Two startups got their big pocket-money cheques this week.",
+      "why": "Funding for a first round signals investors believe in the business model early.",
+      "details": [
+        "Both deals appear in Entrackr's weekly report.",
+        "The report's page does not describe what each startup does in detail."
+      ],
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-14-dec-19-12927593"
+        }
+      ]
+    },
+    {
+      "id": "appl-containers-ipo",
+      "category": "markets",
+      "title": "Appl Containers IPO opens with institutions keen",
+      "scene": "ipo",
+      "labels": [
+        "₹774-819 band",
+        "QIB 10.71x"
+      ],
+      "simple": "Appl Containers' IPO is open from 17 to 21 December with a price band of ₹774-819 per share. A DSIJ page showed qualified institutional buyers (big funds) had bid for 10.71 times the shares set aside for them, while rich individual investors had bid only 0.21 times.",
+      "remember": "The big funds queued early; the individuals were still reading the menu.",
+      "why": "Subscription numbers hint at how a listing may go, though they do not guarantee it.",
+      "details": [
+        "Numbers were a snapshot on the DSIJ page and change daily.",
+        "Carlsberg India's IPO was also running this week."
+      ],
+      "sources": [
+        {
+          "name": "DSIJ",
+          "url": "https://insights.dsij.in/markets/ipos/ipo-details/appl-containers-ltd-3729"
+        },
+        {
+          "name": "Outlook Money",
+          "url": "https://www.outlookmoney.com/invest/upcoming-ipos-this-week-eight-mainboard-four-sme-ipos-to-open"
+        }
+      ]
+    },
+    {
+      "id": "ev-mid-dec",
+      "category": "brands",
+      "title": "Tata leads India's electric car sales in mid-December",
+      "scene": "factory",
+      "labels": [
+        "Tata ~36%",
+        "Mahindra ~23%"
+      ],
+      "simple": "Early-December registrations of electric cars show Tata with about 36% share and Mahindra about 23%. Around 15,756 electric cars were registered so far in December. Maruti Suzuki, whose first EV (the e Vitara) came in February 2026, is behind them.",
+      "remember": "In the EV race, Tata is the tortoise who bought the best shoes and is now sprinting.",
+      "why": "EVs are a big career and brand area: car makers, charging and batteries all need talent.",
+      "details": [
+        "Tata and Mahindra made up about 70% of EV growth in January-November 2026.",
+        "Mahindra recorded 75,166 EV registrations in that period.",
+        "Mid-month numbers are partial and sources count differently."
+      ],
+      "sources": [
+        {
+          "name": "EVFY",
+          "url": "https://www.evfy.in/news/india-registers-15756-electric-cars-so-far-in-december-2026-tata-holds-36-share-as-kia-and-maruti-gain-ground"
+        },
+        {
+          "name": "Autocar India",
+          "url": "https://www.autocarindia.com/car-news/tata-mahindra-account-for-nearly-70-percent-of-indias-ev-growth-in-2026-441475"
+        }
+      ]
+    },
+    {
+      "id": "northeast-cabinet",
+      "category": "policy",
+      "title": "Cabinet extends a Northeast development scheme to FY31",
+      "scene": "people-map",
+      "labels": [
+        "~₹20,000 cr",
+        "Till FY31"
+      ],
+      "simple": "The Union Cabinet approved extending a Northeast development scheme till FY31, with about ₹20,000 crore reported for roads and other regional infrastructure. DD News reports a different amount, ₹30,000 crore for 2026-31, so the exact figure is unclear.",
+      "remember": "Like extending a long road trip's fuel budget for five more years.",
+      "why": "Better roads and links open new markets for brands and jobs in the region.",
+      "details": [
+        "The two sources disagree on the amount.",
+        "Check PIB for the official number."
+      ],
+      "sources": [
+        {
+          "name": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/business/union-cabinet-approves-20000-crore-northeast-development-scheme-extension-till-fy31"
+        }
+      ]
+    },
+    {
+      "id": "qcom-orders",
+      "category": "startups",
+      "title": "Blinkit leads quick commerce with about 46.6% of orders",
+      "scene": "delivery-race",
+      "labels": [
+        "Blinkit 46.6%",
+        "Zepto 32.5%"
+      ],
+      "simple": "Business Today's numbers for FY26 show Blinkit with about 916.6 million orders, Zepto about 640.2 million and Instamart about 412.2 million. That works out to shares of 46.6%, 32.5% and 20.9%.",
+      "remember": "Three delivery riders, one race, and Blinkit is clearly ahead.",
+      "why": "Market share decides who gets the best brand tie-ups and ad money.",
+      "details": [
+        "Another estimate cited by Inc42 gives Blinkit about 44%, Zepto 25%, Instamart 20%.",
+        "Estimates differ by method."
+      ],
+      "sources": [
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/latest/trends/photo/blinkit-vs-zepto-vs-instamart-who-gets-the-most-orders-from-each-dark-store-572688-2026-12-12"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/features/quick-commerce-in-2026-a-tale-of-two-balance-sheets/"
+        }
+      ]
+    },
+    {
+      "id": "frai-1000",
+      "category": "policy",
+      "title": "Retailers' body asks for a ₹1,000 minimum order on quick commerce",
+      "scene": "regulator",
+      "labels": [
+        "Min order ₹1,000",
+        "FRAI"
+      ],
+      "simple": "An industry body called FRAI has asked for a minimum order value of ₹1,000 on quick-commerce platforms to protect small kirana stores. This is a demand, not a rule.",
+      "remember": "Kirana shops asking the speedy delivery apps to stop selling single chewing gums.",
+      "why": "If a rule like this came, it would change how brands plan small packs and discounts.",
+      "details": [
+        "Reported around 10 December.",
+        "No government decision was reported in the search results."
+      ],
+      "sources": [
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/latest/trends/photo/blinkit-vs-zepto-vs-instamart-who-gets-the-most-orders-from-each-dark-store-572688-2026-12-12"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/features/quick-commerces-2027-mantra-not-just-quick-delivery-quick-profit-too/"
+        }
+      ]
+    },
+    {
+      "id": "blinkit-profit",
+      "category": "startups",
+      "title": "Blinkit makes operating profit while Swiggy and Zepto still lose money",
+      "scene": "money-out",
+      "labels": [
+        "Blinkit EBITDA +",
+        "Zepto loss >$600 mn"
+      ],
+      "simple": "Kotak Neo says Blinkit has reached EBITDA profit, which means profit before interest, tax and some costs. Swiggy's quick-commerce business had a loss of about $460 million in a year, and Zepto's losses were over $600 million.",
+      "remember": "One runner has started earning prizes; the other two are still paying for the shoes.",
+      "why": "Profit is what decides whether a startup can keep hiring or must raise money again.",
+      "details": [
+        "Zepto has filed draft IPO papers with Sebi, per the same search results.",
+        "Figures are from an analyst note, not company filings."
+      ],
+      "sources": [
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/sectors/amazon-flipkart-quick-commerce-eternal-swiggy-competition/"
+        }
+      ]
+    },
+    {
+      "id": "bisleri-origin",
+      "category": "brands",
+      "title": "Bisleri launches Origin hydration drink with Ishaan Khatter",
+      "scene": "launch",
+      "labels": [
+        "Bisleri Origin",
+        "Ishaan Khatter"
+      ],
+      "simple": "Afaqs and exchange4media headlines say Bisleri launched Origin, a hydration drink, on 16 December with actor Ishaan Khatter as the brand face. Only the headline was visible, so details are limited.",
+      "remember": "The water brand put on a sports jersey.",
+      "why": "It shows a classic brand stretching into new categories using a celebrity.",
+      "details": [
+        "I could not open the full article, so price and flavours are unknown.",
+        "Bisleri is also a legend in this app."
+      ],
+      "sources": [
+        {
+          "name": "afaqs",
+          "url": "https://www.afaqs.com/news/mktg"
+        }
+      ]
+    },
+    {
+      "id": "nikeskims-india",
+      "category": "brands",
+      "title": "NikeSKIMS makes its India debut",
+      "scene": "launch",
+      "labels": [
+        "NikeSKIMS",
+        "Activewear"
+      ],
+      "simple": "A headline on afaqs dated 16 December says NikeSKIMS, a tie-up of Nike and SKIMS, is entering India with activewear. Only the headline was visible to me.",
+      "remember": "Two global brands sharing one gym bag.",
+      "why": "Global collabs are betting on India's growing fitness and fashion spending.",
+      "details": [
+        "Details such as price and stores were not visible.",
+        "Check the full article for facts."
+      ],
+      "sources": [
+        {
+          "name": "afaqs",
+          "url": "https://www.afaqs.com/news/mktg"
+        }
+      ]
+    },
+    {
+      "id": "aeroplane-rice",
+      "category": "brands",
+      "title": "Aeroplane Rice names Rashmika Mandanna brand ambassador",
+      "scene": "campaign",
+      "labels": [
+        "Rashmika Mandanna",
+        "Aeroplane Rice"
+      ],
+      "simple": "Afaqs reports that Aeroplane Rice named actor Rashmika Mandanna as its brand ambassador on 3 December, with a film campaign planned along with Fatima Sana Shaikh.",
+      "remember": "Even rice grains now want a movie star.",
+      "why": "Staples brands use celebrities to look modern and win young shoppers.",
+      "details": [
+        "Only the headline snippet was visible.",
+        "A brand ambassador is a famous face paid to represent a brand."
+      ],
+      "sources": [
+        {
+          "name": "afaqs",
+          "url": "https://www.afaqs.com/news/mktg"
+        }
+      ]
+    },
+    {
+      "id": "ad-market-forecast",
+      "category": "brands",
+      "title": "India's ad market forecast to reach $14.5 billion in 2027",
+      "scene": "campaign",
+      "labels": [
+        "+6% growth",
+        "$14.5 bn"
+      ],
+      "simple": "Exchange4media reports Dentsu expects India's ad market to grow 6% to $14.5 billion in 2027. Another forecast, from WPP Media, says 11.1% growth in 2026 and 13.4% in 2027, so the two do not match.",
+      "remember": "More ads, more jingles stuck in your head.",
+      "why": "Ad spend decides how many marketing and media jobs exist.",
+      "details": [
+        "Forecasts differ because each firm counts differently.",
+        "Check each report before quoting numbers."
+      ],
+      "sources": [
+        {
+          "name": "exchange4media",
+          "url": "https://www.exchange4media.com/latest-news.html"
+        }
+      ]
+    },
+    {
+      "id": "indigo-kl",
+      "category": "global",
+      "title": "IndiGo starts daily Kuala Lumpur flights from 20 December",
+      "scene": "launch",
+      "labels": [
+        "Delhi to KL",
+        "From 20 Dec"
+      ],
+      "simple": "A Business Standard item from November says IndiGo will fly daily non-stop to Kuala Lumpur from 20 December, and add more flights on Delhi-Singapore and Delhi-Bangkok routes.",
+      "remember": "More flight tickets to Southeast Asia for the holiday season.",
+      "why": "Airlines are chasing international travel as Indian travellers spend more abroad.",
+      "details": [
+        "Mumbai flights also plan a phased move to Navi Mumbai airport starting December 2026.",
+        "Info is from a Business Standard topic page."
+      ],
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/amp/topic/indigo-airlines"
+        },
+        {
+          "name": "Inside Flyer",
+          "url": "https://www.insideflyer.com/posts/airlines-schedule-mumbai-flight-shifts-to-navi-mumbai/"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What is the full form of CAD in economy news?",
+      "options": [
+        "Credit and Debit",
+        "Current Account Deficit",
+        "Central Asset Duty",
+        "Cash Against Delivery"
+      ],
+      "answer": 1,
+      "explain": "CAD means current account deficit: India paying the world more than it earns."
+    },
+    {
+      "q": "Which company led electric car registrations in early December with about 36% share?",
+      "options": [
+        "Maruti Suzuki",
+        "Kia",
+        "Tata",
+        "Mahindra"
+      ],
+      "answer": 2,
+      "explain": "Tata held about 36%, with Mahindra second."
+    },
+    {
+      "q": "Retail inflation in November 2026 was reported at about...",
+      "options": [
+        "4.2%",
+        "5.1%",
+        "6.17%",
+        "8.5%"
+      ],
+      "answer": 2,
+      "explain": "It was 6.17%, above the RBI's 6% upper limit."
+    },
+    {
+      "q": "In what year was the Bajaj Chetak scooter launched?",
+      "options": [
+        "1950",
+        "1972",
+        "1991",
+        "2005"
+      ],
+      "answer": 1,
+      "explain": "Bajaj launched the Chetak scooter in 1972."
+    },
+    {
+      "q": "Which quick-commerce firm had the biggest share of FY26 orders in the data reported?",
+      "options": [
+        "Zepto",
+        "Instamart",
+        "Blinkit",
+        "BigBasket"
+      ],
+      "answer": 2,
+      "explain": "Blinkit had about 46.6% of orders."
+    }
+  ]
+}

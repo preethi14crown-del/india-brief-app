@@ -991,5 +991,54 @@
         "url": "https://en.wikipedia.org/wiki/RedBus"
       }
     ]
+  },
+  {
+    "id": "bajaj-chetak",
+    "name": "Bajaj Chetak",
+    "era": "1972 – today",
+    "tagline": "The scooter a whole generation waited years to own.",
+    "added": "2026-12-20",
+    "acts": [
+      {
+        "title": "The situation",
+        "scene": "factory",
+        "labels": [
+          "1972"
+        ],
+        "text": "Bajaj Auto launched the Chetak scooter in 1972. Scooters were the family vehicle of middle-class India, and demand was higher than supply."
+      },
+      {
+        "title": "The big idea",
+        "scene": "idea",
+        "labels": [
+          "Hamara Bajaj"
+        ],
+        "text": "Bajaj built a brand around family and togetherness. Its later 'Hamara Bajaj' advertising made the scooter feel like part of the household."
+      },
+      {
+        "title": "What happened",
+        "scene": "market-up",
+        "labels": [
+          "Long waiting lists"
+        ],
+        "text": "For years, buyers commonly had to wait to get a Chetak, and owning one became a symbol of arriving in the middle class."
+      },
+      {
+        "title": "The lesson",
+        "scene": "launch",
+        "labels": [
+          "Electric, 2020"
+        ],
+        "text": "Scooter production ended in 2009 as bikes took over. In 2020 Bajaj brought the Chetak name back as an electric scooter, using old affection for a new product."
+      }
+    ],
+    "lesson": "A brand people love can be reborn in a new form if it keeps its feeling and updates the product.",
+    "steal": "If you ever launch something, look for an old, loved name or story you can revive instead of starting from zero.",
+    "sources": [
+      {
+        "name": "Wikipedia: Bajaj Chetak",
+        "url": "https://en.wikipedia.org/wiki/Bajaj_Chetak"
+      }
+    ]
   }
 ]
