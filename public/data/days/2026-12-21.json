@@ -1,0 +1,574 @@
+{
+  "date": "2026-12-21",
+  "summary": [
+    "Markets edged up at Friday's close and India's trade gap hit a record $49.63 billion in November.",
+    "Skillmatics, Constl and a Jio-Accenture AI venture led the funding news; Carlsberg and Svatantra IPOs are in focus.",
+    "Haldiram's, Lifestyle and others rolled out year-end campaigns while the government questions Meta over WhatsApp AI."
+  ],
+  "marketMood": {
+    "mood": "up",
+    "text": "Sensex about 83,654 and Nifty about 25,728 at Friday 18 Dec close, per The Hawk and Scanx. Other sources differ."
+  },
+  "featuredLegend": "surf-excel-daag-achhe-hain",
+  "featuredWord": "price-band",
+  "stories": [
+    {
+      "id": "markets-dec18-close",
+      "category": "markets",
+      "title": "Markets ended last week slightly higher",
+      "scene": "market-up",
+      "labels": [
+        "Sensex 83,654",
+        "Nifty 25,728"
+      ],
+      "simple": "On Friday 18 December the Sensex closed at about 83,654 and the Nifty at about 25,728, both a little higher than the day before. The Sensex and Nifty are the two main scoreboards for big Indian company shares.",
+      "remember": "Like a cricket team scoring a quiet single after a few tense overs: not a six, but still moving forward.",
+      "why": "Daily moves like this show whether investors feel brave or nervous, which affects share prices of the brands you study.",
+      "details": [
+        "Thursday 17 Dec closes were Sensex 83,586.55 and Nifty 25,660.25, per The Hawk.",
+        "One other site reported very different Friday levels, so these figures are from the two sources that agree. Check NSE/BSE for exact numbers."
+      ],
+      "sources": [
+        {
+          "name": "The Hawk",
+          "url": "https://www.thehawk.in/share-market-today/2026-12-18"
+        },
+        {
+          "name": "Scanx",
+          "url": "https://scanx.trade/stock-market-news/markets/market-today-closing-bell-update-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-18-12-2026/59134705"
+        }
+      ]
+    },
+    {
+      "id": "trade-gap-record-nov",
+      "category": "economy",
+      "title": "India's trade gap hit a record in November",
+      "scene": "oil-global",
+      "labels": [
+        "$49.63 bn gap",
+        "Gold + oil"
+      ],
+      "simple": "India's goods trade deficit, meaning imports minus exports, hit a record $49.63 billion in November 2026. Gold imports jumped to $9.6 billion and crude oil and petroleum imports nearly doubled to $26.8 billion, according to reports.",
+      "remember": "It is like a family spending far more on gold jewellery and petrol than it earns by selling things abroad that month.",
+      "why": "A bigger trade gap needs more dollars, which can pressure the rupee and make imported goods costlier.",
+      "details": [
+        "Including services, the overall deficit was reported at $33.54 billion.",
+        "Figures are provisional and can be revised.",
+        "Festive-season gold buying was cited as one reason."
+      ],
+      "sources": [
+        {
+          "name": "Business World",
+          "url": "https://www.businessworld.in/article/india-s-trade-deficit-hits-record-49-63-billion-in-nov-as-gold-imports-surge-638196"
+        },
+        {
+          "name": "Deccan Chronicle",
+          "url": "https://deccanchronicle.com/business/goods-trade-deficit-widens-to-record-4963-bn-2013824"
+        }
+      ]
+    },
+    {
+      "id": "rbi-twin-pressure",
+      "category": "economy",
+      "title": "RBI under 'twin pressure' from inflation and trade gap",
+      "scene": "bank",
+      "labels": [
+        "RBI repo 6%",
+        "CPI 6.1%"
+      ],
+      "simple": "Retail inflation was 6.1% in October, above the RBI's 6% upper limit. The RBI raised its main rate, the repo rate (the rate at which banks borrow from it), by 50 basis points to 6% on 4 December. Business Standard says the record trade gap adds more pressure.",
+      "remember": "Inflation is a pot boiling over; the RBI keeps turning the heat down while the trade gap pokes from the side.",
+      "why": "Higher rates make home, car and business loans costlier, and traders expect at least one more hike.",
+      "details": [
+        "The RBI raised its 2026-27 growth forecast to 7.5%.",
+        "The Q2 (July-Sept) economy grew 7.9%.",
+        "The December vote was 5-1; one member wanted a 25-basis-point hike."
+      ],
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/economy/news/rbi-faces-twin-pressure-as-inflation-tops-6-trade-gap-hits-record-126121500226_1.html"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/policy/articles/india-rbi-doubles-down-50bp-193634943.html"
+        }
+      ]
+    },
+    {
+      "id": "sagarmala-2",
+      "category": "policy",
+      "title": "Cabinet approves Sagarmala 2.0 for ports",
+      "scene": "regulator",
+      "labels": [
+        "₹8,872 cr",
+        "10 years"
+      ],
+      "simple": "On 9 December the Union Cabinet approved Sagarmala 2.0, a port-led development scheme with about ₹8,872.85 crore of government support from FY2026-27 to FY2035-36.",
+      "remember": "Think of it as building better 'bus stops' for ships so goods reach customers faster and cheaper.",
+      "why": "Cheaper, faster shipping can lower costs for exporters, FMCG firms and e-commerce companies.",
+      "details": [
+        "Targets include about 160 MTPA (million tonnes per year) of new port capacity and 18 island projects. These are goals, not finished work.",
+        "Central aid generally covers up to 50% of project cost."
+      ],
+      "sources": [
+        {
+          "name": "All India Radio News",
+          "url": "https://newsonair.gov.in/union-cabinet-approves-sagarmala-2-0-with-outlay-of-rs-8872-crore-for-10-years/"
+        },
+        {
+          "name": "The Week",
+          "url": "https://www.theweek.in/news/maritime/2026/12/09/sagarmala-2-scheme-approved.amp.html"
+        }
+      ]
+    },
+    {
+      "id": "cabinet-heritage-copra",
+      "category": "policy",
+      "title": "Cabinet backs private money for heritage sites, sets copra MSP",
+      "scene": "people-map",
+      "labels": [
+        "Heritage PPP",
+        "Copra MSP"
+      ],
+      "simple": "The same 9 December Cabinet meeting approved a National Policy for Heritage Public-Private Partnerships to improve visitor facilities at centrally protected monuments. It also fixed the Minimum Support Price (MSP, a guaranteed buying price) for copra for the 2027 season and continued Northeast development schemes.",
+      "remember": "The government is inviting companies to run the cafe and washrooms at the monument, not to move the Taj Mahal.",
+      "why": "It opens a business chance in tourism services and could create local jobs.",
+      "details": [
+        "A Heritage Investment Cell will be set up in the Archaeological Survey of India.",
+        "The Northeast schemes of the DoNER ministry continue for FY2026-27 to FY2030-31."
+      ],
+      "sources": [
+        {
+          "name": "Note on Cabinet Decisions, 9 Dec 2026",
+          "url": "https://clpgnfprcfoundation.substack.com/p/note-on-cabinet-decisions-9th-december"
+        }
+      ]
+    },
+    {
+      "id": "skillmatics-600cr",
+      "category": "startups",
+      "title": "Toy maker Skillmatics raises ₹600 crore",
+      "scene": "money-in",
+      "labels": [
+        "₹600 cr",
+        "Premji Invest"
+      ],
+      "simple": "Educational toys and games brand Skillmatics raised about ₹600 crore (roughly $65 million) in a round led by Premji Invest, with Asiana Fund and Sofina also in. It plans to grow in India, the US and the UK.",
+      "remember": "Learning toys that kids actually want: the parents pay, the investors cheer.",
+      "why": "It shows investors still back Indian consumer brands that sell abroad.",
+      "details": [
+        "The round mixes new shares and shares sold by existing holders.",
+        "Valuation was not disclosed in the reports I saw."
+      ],
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/toy-maker-skillmatics-raises-₹600-cr-from-premji-invest-sofina/"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/toys-games-brand-skillmatics-raises-rs-600-cr-funding-premji-invest"
+        }
+      ]
+    },
+    {
+      "id": "constl-60m",
+      "category": "startups",
+      "title": "Constl raises $60 million for fibre networks",
+      "scene": "money-in",
+      "labels": [
+        "$60 mn",
+        "360 ONE Asset"
+      ],
+      "simple": "Constl, part of Space World Group, raised about $60 million in equity from funds managed by 360 ONE Asset to expand fibre connectivity for AI and data centres.",
+      "remember": "AI needs fast roads for data, and Constl is laying the roads.",
+      "why": "AI boom means demand for cables, data centres and network engineers.",
+      "details": [
+        "It had also secured about $90 million of project financing in September, per reports.",
+        "Valuation was not disclosed."
+      ],
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/constl-raises-60m-in-equity-from-360-one-asset"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/constl-raises-60-mn-to-scale-fibre-connectivity-for-ai-data-centres/"
+        }
+      ]
+    },
+    {
+      "id": "startup-week-253",
+      "category": "startups",
+      "title": "Indian startups raised about $253 million this week",
+      "scene": "money-in",
+      "labels": [
+        "$253 mn",
+        "−38% vs last wk"
+      ],
+      "simple": "Inc42 counts about $253.1 million raised by Indian startups between 14 and 18 December, down 38% from $410.2 million the week before. Skillmatics led with $65 million.",
+      "remember": "A big cheque week followed by a quieter one, like the month after a big wedding.",
+      "why": "Funding swings show how easily money for new companies and jobs can speed up or slow down.",
+      "details": [
+        "Other outlets count different totals because they include different deals."
+      ],
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/"
+        }
+      ]
+    },
+    {
+      "id": "carlsberg-ipo",
+      "category": "markets",
+      "title": "Carlsberg India's IPO closes today",
+      "scene": "ipo",
+      "labels": [
+        "₹404–425 band",
+        "Pure OFS"
+      ],
+      "simple": "Carlsberg India's IPO opened 17 December and is set to close 21 December, with listing planned for 24 December. It is entirely an offer for sale: the owner, South Asian Breweries, sells shares and the company gets no new money. The price band is ₹404-425.",
+      "remember": "The owner is selling part of the pub, and the pub itself gets none of the cash.",
+      "why": "Brand-led consumer IPOs give students a live case of how a beer maker is valued.",
+      "details": [
+        "Reported FY26 profit rose 22% to ₹534.5 crore while revenue fell 2.2% to ₹8,708.8 crore.",
+        "Size was reported at roughly ₹3,673 crore."
+      ],
+      "sources": [
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/ipos/carlsberg-india-ipo-opens-on-17-december-with-8-64-crore-shares-in-pure-ofs-as-promoter-sells-its-stake/"
+        },
+        {
+          "name": "Free Press Journal",
+          "url": "https://freepressjournal.in/business/eight-ipos-set-to-hit-primary-market-next-week-carlsberg-india-svatantra-microfin-lead-the-rush"
+        }
+      ]
+    },
+    {
+      "id": "svatantra-ipo",
+      "category": "markets",
+      "title": "Svatantra Microfin's big IPO is in play",
+      "scene": "ipo",
+      "labels": [
+        "₹104–110 band",
+        "Microfinance"
+      ],
+      "simple": "Svatantra Microfin, the Ananya Birla-led lender that gives small loans, planned an IPO with a price band of ₹104-110, a fresh issue of ₹1,365 crore and an offer for sale of ₹750 crore. Reports differ on the dates since another report says it opens 22 December.",
+      "remember": "Small loans, big headline: a bank for people who borrow ₹30,000 not ₹3 crore.",
+      "why": "Microfinance IPOs test whether investors trust lending to small borrowers.",
+      "details": [
+        "Total issue reported at about ₹2,116 crore in one source, and ₹3,409 crore in BusinessToday. Numbers conflict, so verify."
+      ],
+      "sources": [
+        {
+          "name": "IndMoney",
+          "url": "https://www.indmoney.com/blog/ipo/upcoming-ipos-this-week-carlsberg-svatantra-ipo-listings"
+        },
+        {
+          "name": "BusinessToday",
+          "url": "https://www.businesstoday.in/markets/ipo-corner/story/ipos-this-week-9-issues-worth-rs-10500-crore-to-close-carlsberg-sagar-defence-among-key-names-574554-2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "ipo-week-9-issues",
+      "category": "markets",
+      "title": "Nine IPOs close this week worth about ₹10,500 crore",
+      "scene": "ipo",
+      "labels": [
+        "9 issues",
+        "₹10,500 cr"
+      ],
+      "simple": "BusinessToday says nine issues worth about ₹10,500 crore close this week, including Carlsberg India, Hotel Polo Towers, Appl Containers and Ujin Pharma. Listings for several are planned for 24 December.",
+      "remember": "The primary market is a crowded year-end sale with queues at every counter.",
+      "why": "Heavy IPO supply shows companies rushing to raise money before year end.",
+      "details": [
+        "Anjali Labtech and NDR InvIT Trust close on 22 December."
+      ],
+      "sources": [
+        {
+          "name": "BusinessToday",
+          "url": "https://www.businesstoday.in/markets/ipo-corner/story/ipos-this-week-9-issues-worth-rs-10500-crore-to-close-carlsberg-sagar-defence-among-key-names-574554-2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "jio-accenture-480m",
+      "category": "tech",
+      "title": "Jio and Accenture plan a $480 million AI company",
+      "scene": "handshake",
+      "labels": [
+        "$480 mn",
+        "50:50 JV"
+      ],
+      "simple": "Jio Platforms and Accenture announced a 50:50 joint venture, each putting in $240 million, to build AI products that automate enterprise operations. It will first serve telecom, retail and energy customers.",
+      "remember": "Two big players mixing a telecom company's reach with a consulting firm's brain.",
+      "why": "Shows Indian groups trying to sell AI services abroad, not only use them.",
+      "details": [
+        "Reliance group firms are meant to be the first customers.",
+        "Operations are expected by mid-to-late 2027, per reports."
+      ],
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/accenture-jio-to-form-new-company-with-480-mn-investment-for-ai-led-autonomous-offerings"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/jio-partners-accenture-to-expand-into-enterprise-ai-business/"
+        }
+      ]
+    },
+    {
+      "id": "meta-muse-meity",
+      "category": "tech",
+      "title": "Government to question Meta over WhatsApp AI limits",
+      "scene": "phone",
+      "labels": [
+        "MeitY",
+        "WhatsApp AI"
+      ],
+      "simple": "IT minister Ashwini Vaishnaw said the government will summon Meta to explain why WhatsApp restricts rival general-purpose AI assistants, days after Meta launched its own agent, Muse, in India.",
+      "remember": "It's like a mall owner banning other chaiwalas but opening his own stall.",
+      "why": "It shows how big platforms controlling distribution can face competition scrutiny.",
+      "details": [
+        "Rivals Instinct and Twin reportedly lost WhatsApp access.",
+        "Meta says its Business API is for businesses talking to customers."
+      ],
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/meta-muse-meta-faces-govt-scrutiny-over-whatsapp-ai-restrictions/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
+        }
+      ]
+    },
+    {
+      "id": "soket-eka1",
+      "category": "tech",
+      "title": "Soket AI raises $27 million, releases EKA-1 model",
+      "scene": "idea",
+      "labels": [
+        "$27 mn",
+        "IndiaAI Mission"
+      ],
+      "simple": "A news digest reports Soket AI raised $27 million in a round led by the IndiaAI Mission and released a model called EKA-1.",
+      "remember": "A home-grown AI brain getting government pocket money.",
+      "why": "Shows the government acting as an investor in Indian AI.",
+      "details": [
+        "Based on a daily AI-news digest headline; check the original report."
+      ],
+      "sources": [
+        {
+          "name": "AI News digest, 18 Dec 2026",
+          "url": "https://aienews.org/digest/2026-12-18/"
+        }
+      ]
+    },
+    {
+      "id": "bharatgen-search",
+      "category": "tech",
+      "title": "IIT Bombay-led BharatGen launches multilingual AI search",
+      "scene": "phone",
+      "labels": [
+        "BharatGen",
+        "Multilingual"
+      ],
+      "simple": "A 18 December digest says IIT Bombay-led BharatGen launched a multilingual AI search model for India.",
+      "remember": "Google that understands your mother tongue, not only English.",
+      "why": "More Indian-language AI widens the market for apps and brands outside English-speaking users.",
+      "details": [
+        "Based on a digest headline; details not confirmed."
+      ],
+      "sources": [
+        {
+          "name": "AI News digest, 18 Dec 2026",
+          "url": "https://aienews.org/digest/2026-12-18/"
+        }
+      ]
+    },
+    {
+      "id": "haldirams-flavourverse",
+      "category": "brands",
+      "title": "Haldiram's turns winter food into a 'Flavourverse'",
+      "scene": "campaign",
+      "labels": [
+        "Flavourverse",
+        "Winter menu"
+      ],
+      "simple": "Haldiram's launched 'The Flavourverse' campaign around its winter menu, using pop-culture style storytelling to link regional winter dishes with cravings and memories. Delhi-NCR is the main focus market.",
+      "remember": "Snacks get a superhero universe, with saag as the hero.",
+      "why": "Shows an old family brand borrowing entertainment tricks to drive restaurant visits and online orders.",
+      "details": [
+        "Goals include trial of the winter menu, footfall and online orders."
+      ],
+      "sources": [
+        {
+          "name": "afaqs",
+          "url": "https://www.afaqs.com/news/advertising/haldirams-launches-flavourverse-campaign-around-winter-menu-12920437"
+        },
+        {
+          "name": "MediaNews4U",
+          "url": "https://www.medianews4u.com/haldirams-launches-the-flavourverse-campaign-to-celebrate-indias-winter-food-traditions/"
+        }
+      ]
+    },
+    {
+      "id": "retail-year-end-sales",
+      "category": "brands",
+      "title": "Retailers push year-end sale campaigns with film stars",
+      "scene": "shop",
+      "labels": [
+        "Lifestyle",
+        "Home Centre"
+      ],
+      "simple": "Lifestyle launched its Lifestyle Sale campaign with brand ambassador Sharvari, and Home Centre launched 'The Baddest Sale of the Year' with Gulshan Grover.",
+      "remember": "Even discounts need a celebrity.",
+      "why": "Year-end sales are a major test of retail footfall and celebrity-led ads.",
+      "details": [
+        "Both campaigns were reported in a December brand-announcement roundup."
+      ],
+      "sources": [
+        {
+          "name": "Local Samosa",
+          "url": "https://www.localsamosa.com/business/brand-announcements-december-second-week-2026-12898044"
+        }
+      ]
+    },
+    {
+      "id": "thumpn-decembrrring",
+      "category": "brands",
+      "title": "thumpN's 'DecemBRRRING IT' campaign",
+      "scene": "tv",
+      "labels": [
+        "thumpN",
+        "Live events"
+      ],
+      "simple": "Live entertainment and ticketing platform thumpN launched a month-long multi-city campaign called DecemBRRRING IT to celebrate India's December entertainment season.",
+      "remember": "December: cold outside, concerts inside.",
+      "why": "Shows how event platforms use the winter gig season to build their brand.",
+      "details": [
+        "The campaign runs through December."
+      ],
+      "sources": [
+        {
+          "name": "MediaNews4U",
+          "url": "https://www.medianews4u.com/thumpn-launches-decembrrring-it-campaign-to-celebrate-indias-december-entertainment-ecosystem/"
+        }
+      ]
+    },
+    {
+      "id": "away-ai-negotiate",
+      "category": "brands",
+      "title": "Away AI's first ad: 'Ab India Karega Negotiate!'",
+      "scene": "campaign",
+      "labels": [
+        "Away AI",
+        "Aakash Gupta"
+      ],
+      "simple": "Away AI launched its first ad campaign, 'Ab India Karega Negotiate!', featuring Aakash Gupta, a comedian.",
+      "remember": "Bargaining like at the sabzi market, now with an AI helper.",
+      "why": "An example of a new AI brand using humour and an Indian habit to explain itself.",
+      "details": [
+        "I only saw the headline, so details of the product are not confirmed."
+      ],
+      "sources": [
+        {
+          "name": "MediaNews4U",
+          "url": "https://www.medianews4u.com/away-ai-launches-first-ad-campaign-ab-india-karega-negotiate-featuring-aakash-gupta/"
+        }
+      ]
+    },
+    {
+      "id": "qcom-balance-sheets",
+      "category": "brands",
+      "title": "Quick commerce: Blinkit ahead, Instamart still losing",
+      "scene": "delivery-race",
+      "labels": [
+        "Blinkit profit",
+        "Instamart loss"
+      ],
+      "simple": "Inc42 says Blinkit now posts positive adjusted EBITDA (profit before some costs), while Swiggy Instamart keeps posting losses. One research note says the three big players handled about ₹93,600 crore of orders in the year to March 2026, about double the year before.",
+      "remember": "A race where one runner has found his rhythm and the others still sprint on loan.",
+      "why": "Which quick-commerce app survives affects ad spends, delivery jobs and dark-store rentals.",
+      "details": [
+        "Market-share and store counts vary by source, so treat them as estimates.",
+        "Zepto is reported to be under pressure to show profit before an IPO."
+      ],
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/features/quick-commerce-in-2026-a-tale-of-two-balance-sheets/"
+        },
+        {
+          "name": "Velcro Ventures",
+          "url": "https://velcroventures.in/research/quick-commerce-india-2026"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What was the size of India's record November 2026 goods trade deficit?",
+      "options": [
+        "$24.53 billion",
+        "$33.54 billion",
+        "$49.63 billion",
+        "$9.6 billion"
+      ],
+      "answer": 2,
+      "explain": "Reports put the record goods trade deficit at $49.63 billion; $33.54 billion was the combined goods and services gap."
+    },
+    {
+      "q": "In Carlsberg India's IPO, who gets the money?",
+      "options": [
+        "The company",
+        "The selling promoter",
+        "The RBI",
+        "SEBI"
+      ],
+      "answer": 1,
+      "explain": "It is a pure offer for sale, so promoter South Asian Breweries receives the money."
+    },
+    {
+      "q": "Which two firms plan a 50:50 AI venture worth $480 million?",
+      "options": [
+        "Jio and Accenture",
+        "Airtel and Meta",
+        "Infosys and TCS",
+        "Zepto and Blinkit"
+      ],
+      "answer": 0,
+      "explain": "Jio Platforms and Accenture each commit $240 million."
+    },
+    {
+      "q": "Surf Excel's famous tagline suggests that stains are...",
+      "options": [
+        "Dangerous",
+        "Good, because they show kids are playing",
+        "Impossible to remove",
+        "Free"
+      ],
+      "answer": 1,
+      "explain": "'Daag Achhe Hain' reframes stains as a sign of good things happening."
+    },
+    {
+      "q": "What does a price band in an IPO mean?",
+      "options": [
+        "The minimum number of shares",
+        "The range in which investors can bid per share",
+        "The tax on shares",
+        "The listing date"
+      ],
+      "answer": 1,
+      "explain": "It is the lowest and highest price per share at which investors can bid."
+    }
+  ]
+}

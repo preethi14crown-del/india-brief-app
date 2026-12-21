@@ -1040,5 +1040,54 @@
         "url": "https://en.wikipedia.org/wiki/Bajaj_Chetak"
       }
     ]
+  },
+  {
+    "id": "surf-excel-daag-achhe-hain",
+    "name": "Surf Excel: Daag Achhe Hain",
+    "era": "2005 – today",
+    "tagline": "The detergent that taught India that stains can be good.",
+    "added": "2026-12-21",
+    "acts": [
+      {
+        "title": "The situation",
+        "scene": "shop",
+        "labels": [
+          "Detergent"
+        ],
+        "text": "Detergent ads usually showed a stain, a scary voice and a miracle cleaning. Many brands said the same thing: dirt is bad."
+      },
+      {
+        "title": "The big idea",
+        "scene": "idea",
+        "labels": [
+          "Daag Achhe Hain"
+        ],
+        "text": "Surf Excel, a Hindustan Unilever brand, flipped the story with the line 'Daag Achhe Hain', meaning 'stains are good'. The stain became proof that a child was playing, helping or being kind."
+      },
+      {
+        "title": "What happened",
+        "scene": "tv",
+        "labels": [
+          "Emotional ads"
+        ],
+        "text": "Ads built around small acts of kindness became a long-running series that people remember. The brand stopped shouting about cleaning power and sold a feeling."
+      },
+      {
+        "title": "The lesson",
+        "scene": "campaign",
+        "labels": [
+          "Brand feeling"
+        ],
+        "text": "When every competitor sells the same product benefit, a fresh emotion can set a brand apart."
+      }
+    ],
+    "lesson": "Turn the problem your product solves into a story people feel good about.",
+    "steal": "Before pitching features, ask what feeling your customer has about the problem, and tell a story about that feeling.",
+    "sources": [
+      {
+        "name": "Wikipedia: Surf Excel",
+        "url": "https://en.wikipedia.org/wiki/Surf_Excel"
+      }
+    ]
   }
 ]

@@ -337,5 +337,18 @@
     "simple": "The gap when a country pays the rest of the world more for goods, services and income than it earns from it.",
     "example": "You spend more on online shopping each month than your pocket money plus tuition earnings.",
     "whyNow": "An HDFC review says India's CAD widened to $19.2 billion, about 2.0% of GDP, in the July-September quarter."
+  },
+  {
+    "id": "price-band",
+    "word": "Price band",
+    "scene": "ipo",
+    "labels": [
+      "₹404–425",
+      "Bid range"
+    ],
+    "added": "2026-12-21",
+    "simple": "The range of prices per share within which investors can bid in an IPO. The final issue price is set inside this range.",
+    "example": "Like a wedding hall giving a budget range: you may bid anywhere between the lowest and highest price, but not outside.",
+    "whyNow": "Carlsberg India's IPO band is ₹404-425 and Svatantra Microfin's is ₹104-110."
   }
 ]
