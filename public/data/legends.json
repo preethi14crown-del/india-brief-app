@@ -1089,5 +1089,54 @@
         "url": "https://en.wikipedia.org/wiki/Surf_Excel"
       }
     ]
+  },
+  {
+    "id": "tata-nano",
+    "name": "Tata Nano: the ₹1 lakh car",
+    "era": "2008 – 2019",
+    "tagline": "The car built to replace the family scooter, and the lesson of the word 'cheap'.",
+    "added": "2026-12-22",
+    "acts": [
+      {
+        "title": "The situation",
+        "scene": "bicycle",
+        "labels": [
+          "Family on a scooter"
+        ],
+        "text": "Ratan Tata of the Tata group often saw whole families riding on one scooter. He wanted to give them a safer, affordable four-wheeler."
+      },
+      {
+        "title": "The big idea",
+        "scene": "idea",
+        "labels": [
+          "₹1 lakh target"
+        ],
+        "text": "Tata Motors set a bold target price of about ₹1 lakh and showed the Nano at the 2008 Auto Expo in Delhi. It was designed as a small, simple car to make a first car possible for many families."
+      },
+      {
+        "title": "What happened",
+        "scene": "factory",
+        "labels": [
+          "Singur to Sanand"
+        ],
+        "text": "The plan to build it in Singur, West Bengal, ran into land protests, and Tata moved production to Sanand in Gujarat in 2008. The Nano launched in 2009 but sales never reached the dream, and the car was wound down by 2019."
+      },
+      {
+        "title": "The lesson",
+        "scene": "campaign",
+        "labels": [
+          "Cheap vs aspirational"
+        ],
+        "text": "Many buyers did not want to be seen in 'the cheapest car'. People buy status and aspiration, not just a low price."
+      }
+    ],
+    "lesson": "A low price alone is not a strategy. Customers also buy how a product makes them feel, so positioning matters as much as cost.",
+    "steal": "If you launch an affordable product, sell the pride and the upgrade, not the 'cheap' label, like a smart first-gadget brand for students.",
+    "sources": [
+      {
+        "name": "Wikipedia: Tata Nano",
+        "url": "https://en.wikipedia.org/wiki/Tata_Nano"
+      }
+    ]
   }
 ]

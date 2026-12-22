@@ -350,5 +350,18 @@
     "simple": "The range of prices per share within which investors can bid in an IPO. The final issue price is set inside this range.",
     "example": "Like a wedding hall giving a budget range: you may bid anywhere between the lowest and highest price, but not outside.",
     "whyNow": "Carlsberg India's IPO band is ₹404-425 and Svatantra Microfin's is ₹104-110."
+  },
+  {
+    "id": "free-trade-agreement",
+    "word": "Free trade agreement (FTA)",
+    "scene": "handshake",
+    "labels": [
+      "India-EU",
+      "Fewer duties"
+    ],
+    "added": "2026-12-22",
+    "simple": "A deal between countries to cut or remove import taxes (duties) on many goods and services they trade with each other.",
+    "example": "Like two neighbouring colonies agreeing that their shops can sell to each other's residents without paying an entry fee at the gate.",
+    "whyNow": "India and the EU are reported to have signed an FTA on 16 December, and India and the US agreed an interim trade deal."
   }
 ]

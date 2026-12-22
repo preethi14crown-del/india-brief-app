@@ -1,0 +1,375 @@
+{
+  "date": "2026-12-22",
+  "summary": [
+    "Indian shares slipped on Monday 21 Dec as public sector banks and pharma stocks dragged the market, while the rupee closed near 92.37 per dollar.",
+    "Big trade news: India and the US substantially agreed an interim trade deal, and the EU free trade agreement was reported signed in Brussels.",
+    "Startups kept raising money (Navi, Country Delight, Blume's new fund), and Sagar Defence's IPO opens today."
+  ],
+  "marketMood": {
+    "mood": "down",
+    "text": "Sensex about 83,278 (-0.45%) and Nifty about 25,563 (-0.65%) at Monday 21 Dec close, per The Hawk. Business Standard's closing-auction figures differ slightly."
+  },
+  "featuredLegend": "tata-nano",
+  "featuredWord": "free-trade-agreement",
+  "stories": [
+    {
+      "id": "markets-dec21-close",
+      "category": "markets",
+      "title": "Sensex and Nifty slip as PSU banks and pharma drag",
+      "scene": "market-down",
+      "labels": ["Sensex 83,278", "Nifty 25,563", "-0.65%"],
+      "simple": "On Monday 21 December the Sensex closed at about 83,278, down about 377 points, and the Nifty at about 25,563, down about 166 points. Public sector bank (PSU bank, a bank owned mostly by the government) and pharma shares pulled the market down.",
+      "remember": "Like a class where two noisy benches (PSU banks and pharma) made the whole room lose marks.",
+      "why": "Falling bank shares can make lending and loan-linked brands nervous, and it shows investors are cautious about oil prices and the strong dollar.",
+      "details": [
+        "The Nifty Midcap 100 fell about 1.29% and the Nifty Smallcap 100 about 0.91%, per The Hawk.",
+        "Reports blamed elevated crude oil prices, a stronger dollar and higher US bond yields along with domestic selling.",
+        "Business Standard's closing-auction numbers (Sensex 83,171.41, Nifty 25,553.70) differ a little from the final settlement figures, so check NSE/BSE for exact levels."
+      ],
+      "sources": [
+        { "name": "The Hawk", "url": "https://www.thehawk.in/share-market-today/2026-12-21" },
+        { "name": "Business Standard", "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html" },
+        { "name": "HDFC Sky", "url": "https://hdfcsky.com/news/market-close-report-today-december-21-2026-nifty-sensex-decline-as-psu-banks-pharma-stocks-drag" }
+      ]
+    },
+    {
+      "id": "rupee-92-oil-90",
+      "category": "economy",
+      "title": "Rupee closes slightly weaker at 92.37 as oil stays high",
+      "scene": "oil-global",
+      "labels": ["₹92.37 per $", "Brent ~$90"],
+      "simple": "The rupee ended Monday a little weaker at about 92.37 per US dollar. Costlier oil pushed it down, while foreign investors buying Indian shares gave it some support.",
+      "remember": "A tug-of-war: oil pulls the rupee down, foreign share-buyers pull it up, and it ended almost where it started.",
+      "why": "India buys most of its oil abroad, so a weaker rupee and dearer crude can push up petrol, transport and product prices for brands.",
+      "details": [
+        "Brent crude, the global oil benchmark, hovered around $90 a barrel, per the report. Other sites quoted slightly different prices, so treat the figure as approximate.",
+        "Traders linked dollar selling by foreign banks to overseas inflows into Indian stocks."
+      ],
+      "sources": [
+        { "name": "Business Recorder", "url": "https://brecorder.com/news/40454619/indian-rupee-ends-subdued-trading-session-a-tad-lower-as-traders-gauge-oil-flows" }
+      ]
+    },
+    {
+      "id": "india-us-interim-deal",
+      "category": "policy",
+      "title": "India and US agree an interim trade deal",
+      "scene": "handshake",
+      "labels": ["17% US duty", "$500 bn by 2030"],
+      "simple": "India and the US substantially finished an interim (temporary, partial) trade deal around 14 December. Reports say most Indian goods would face an extra US duty of about 17%, and both sides aim for $500 billion of trade by 2030.",
+      "remember": "Like two shopkeepers agreeing a starter price list now and promising to write the full contract later.",
+      "why": "Lower US duties help Indian exporters of clothes, leather and medicines win orders; it can also change jobs and prices in those industries.",
+      "details": [
+        "Some reports say 18% instead of 17%, and some call 17% only proposed. The final text still has to be signed and approved.",
+        "One analysis says relief from extra duties for over 1,850 product categories worth about $16 billion. Treat that as an estimate.",
+        "Indian textiles and apparel exports to the US are about $10 billion a year, per a report; the minister said a part of that would get concessional duty."
+      ],
+      "sources": [
+        { "name": "US News (ANI report)", "url": "https://www.usnews.com/news/top-news/articles/2026-12-14/india-us-likely-to-sign-trade-deal-on-monday-afternoon-ani-reports" },
+        { "name": "Khaleej Times", "url": "https://www.khaleejtimes.com/business/india-us-trade-deal-benefit-textiles-drugs-farm-exports" },
+        { "name": "Tribune India", "url": "https://www.tribuneindia.com/news/business/industry-hails-lowering-of-us-tariffs-lists-key-export-sectors-that-will-gain/" }
+      ]
+    },
+    {
+      "id": "india-eu-fta-signed",
+      "category": "global",
+      "title": "India-EU free trade agreement reported signed in Brussels",
+      "scene": "handshake",
+      "labels": ["India-EU FTA", "Signed 16 Dec"],
+      "simple": "YourStory reports India signed its free trade agreement (FTA, a deal to cut taxes on each other's goods) with the European Union on 16 December in Brussels. Talks ended in January 2026 after nearly two decades of on-and-off effort. It still needs ratification before it takes effect.",
+      "remember": "A gate between two big shopping malls that, once opened, makes many items cheaper on both sides.",
+      "why": "Indian textile, leather and other labour-heavy exporters may gain, while European cars and wine could get cheaper in India, changing competition for brands.",
+      "details": [
+        "The European Commission says tariffs on goods making up about 96.6% of EU exports to India will be removed or cut; car duties fall from 110% to as low as 10%.",
+        "India gets preferential access on 96.8% of EU tariff lines, covering 99.5% of Indian exports by value, per the Commission.",
+        "Climate rules like the EU carbon border tax remain a challenge for Indian exporters."
+      ],
+      "sources": [
+        { "name": "YourStory", "url": "https://yourstory.com/2026/12/india-and-eu-seal-historic-fta-after-nearly-two-decades" },
+        { "name": "European Commission", "url": "https://commission.europa.eu/topics/trade/eu-india-trade-agreement_cs" },
+        { "name": "Business Today", "url": "https://www.businesstoday.in/amp/latest/economy/story/india-eu-fta-textiles-leather-labour-intensive-exports-boost-for-india-machinery-autos-win-for-eu-513100-2026-01-27" }
+      ]
+    },
+    {
+      "id": "auto-nov-record-dec-muted",
+      "category": "economy",
+      "title": "Record November for autos, but dealers expect a quiet December",
+      "scene": "factory",
+      "labels": ["41.72 lakh units", "EV 10.4%"],
+      "simple": "India's auto retail sales hit a record 41.72 lakh vehicles in November, up 21.23%. Electric vehicles (EVs) crossed 10% of retail sales for January to November. But dealers expect December to be calmer because showrooms are full of unsold cars.",
+      "remember": "A festival feast followed by leftovers: November was the feast, December is eating what's still in the fridge.",
+      "why": "Full showrooms can mean year-end discounts for buyers and tighter cash for dealers; EV growth shows where car brands are heading.",
+      "details": [
+        "EV sales reached a record 3.44 lakh units in November; January-November EV sales were about 32.1 lakh, roughly 50% higher than last year.",
+        "Only 40.1% of dealers expect growth in December, and passenger-vehicle stock is 41-43 days, more than double last year's level, per the report.",
+        "Electric three-wheeler sales fell 7.37% month on month and 2.5% year on year."
+      ],
+      "sources": [
+        { "name": "The Hawk", "url": "https://www.thehawk.in/news/economy-and-business/automobile/indias-auto-sector-clocks-historic-sales-at-over-41-lakh-units-in-nov-evs-at-record-high" },
+        { "name": "Team-BHP", "url": "https://www.team-bhp.com/news/india-ev-penetration-crosses-10-cy2026-grows-50-yoy" },
+        { "name": "News Minimalist", "url": "https://www.newsminimalist.com/articles/indian-auto-dealers-expect-muted-december-sales-despite-record-november" }
+      ]
+    },
+    {
+      "id": "sagar-defence-ipo-opens",
+      "category": "markets",
+      "title": "Sagar Defence Engineering IPO opens today at ₹93-98",
+      "scene": "ipo",
+      "labels": ["₹93-98 band", "₹3,409 cr issue"],
+      "simple": "Sagar Defence Engineering's IPO (the first time a company sells shares to the public) is open for bidding from 22 to 24 December. The price band is ₹93-98 per share and the issue is about ₹3,409.5 crore. A minimum retail bid is one lot of 153 shares, about ₹14,994 at the top price.",
+      "remember": "A big sale with a price tag range: you can bid anywhere in the range, but you must buy at least one boxed lot.",
+      "why": "Defence is a hot theme, but one report notes the top price is about 200 times its FY26 earnings per share, so buyers are paying a lot for expected growth.",
+      "details": [
+        "Allotment is tentatively 28 December and the shares will list on NSE.",
+        "Sources disagree on how much is fresh issue versus offer for sale (OFS, existing holders selling): one says ₹1,200 cr fresh plus ₹2,212 cr OFS, another says fully OFS.",
+        "Not investment advice: check the official prospectus."
+      ],
+      "sources": [
+        { "name": "Kotak Neo", "url": "https://www.kotakneo.com/news/ipos/sagar-defence-ipo-opens-on-22-december-at-93-98-price-band-185-percent-profit-growth-puts-defence-stock-in-focus/" },
+        { "name": "INDmoney", "url": "https://www.indmoney.com/blog/ipo/sagar-defence-engineering-ipo-price-band-valuation" },
+        { "name": "Chittorgarh", "url": "https://www.chittorgarh.com/ipo/sagar-defence-engineering-ipo/3233/" }
+      ]
+    },
+    {
+      "id": "ipo-calendar-christmas-week",
+      "category": "markets",
+      "title": "A busy IPO week: Supreet Chemicals, Krishna Buildspace and more",
+      "scene": "ipo",
+      "labels": ["Supreet ₹400 cr", "Svatantra lists 23 Dec"],
+      "simple": "Besides Sagar Defence, Supreet Chemicals (₹400 crore, price band ₹134-142) and Krishna Buildspace (about ₹134.64 crore) also open on 22 December. Svatantra Microfin and Sillverton Industries list on 23 December, and Carlsberg India's shares are expected to list on 24 December.",
+      "remember": "Like a street with many shops opening the same morning: some will draw queues, others empty aisles.",
+      "why": "A crowded IPO calendar shows companies feel the market is open to new share sales, which helps founders and investors cash out or raise money.",
+      "details": [
+        "Sillverton's issue was subscribed 7.48 times and Svatantra's 2.31 times, per the report.",
+        "Carlsberg India's IPO was about 2.32 times subscribed on day 2; the final number was not confirmed in my sources.",
+        "Dates differ slightly between sites, so check exchange notices."
+      ],
+      "sources": [
+        { "name": "ETV Bharat", "url": "https://www.etvbharat.com/en/business/sagar-defense-engineering-ipo-krishna-buildspace-ipo-supreet-chemicals-ipo-ecofuel-systems-ipo-neptune-holidays-ipo-maharaja-polyfab-ipo-enn26122102163" },
+        { "name": "Kotak Neo (Carlsberg)", "url": "https://www.kotakneo.com/news/ipos/carlsberg-ipo-subscription-status/" },
+        { "name": "INDmoney", "url": "https://www.indmoney.com/blog/ipo/upcoming-ipos-this-week-sagar-defence-supreet-chemicals-krishna-buildspace" }
+      ]
+    },
+    {
+      "id": "navi-100m-elevation-prosus",
+      "category": "founders",
+      "title": "Sachin Bansal's Navi raises another $100 million",
+      "scene": "money-in",
+      "labels": ["Navi", "$100 mn", "Series B"],
+      "simple": "Navi, the fintech company started by Flipkart co-founder Sachin Bansal, raised $100 million in a round led by Elevation Capital with Prosus also joining. This follows an earlier $100 million from Prosus announced in August 2026, its first outside institutional money.",
+      "remember": "Like a student who skipped coaching for years and then signed up for two big batches in four months.",
+      "why": "It shows investors still back Indian fintech lenders with a serious founder, and Navi is reported to be heading toward an IPO.",
+      "details": [
+        "Navi did not disclose valuation or each investor's share.",
+        "Together the two rounds make about $200 million of institutional funding."
+      ],
+      "sources": [
+        { "name": "YourStory", "url": "https://yourstory.com/2026/12/navi-raises-additional-usd-100m-from-elevation-capital-prosus" },
+        { "name": "Inc42", "url": "https://inc42.com/buzz/sachin-bansals-navi-bags-100-mn-from-elevation-capital-prosus/" }
+      ]
+    },
+    {
+      "id": "country-delight-temasek-25m",
+      "category": "startups",
+      "title": "Country Delight gets $25 million from Temasek",
+      "scene": "money-in",
+      "labels": ["Country Delight", "$25 mn", "Temasek"],
+      "simple": "Dairy and grocery delivery startup Country Delight raised $25 million from its existing investor Temasek. The money will expand dairy capacity, strengthen supply chains and push a protein-focused dairy range.",
+      "remember": "A milkman with a phone app, and now a bigger fridge funded by a Singapore investor.",
+      "why": "It shows protein and fresh-food brands are attracting money, and that subscription delivery in food can scale.",
+      "details": [
+        "Entrackr describes it as a convertible instrument that comes before the next priced equity round.",
+        "The Week says Temasek's total investment is now $125 million.",
+        "Indian Startup News, citing Mint, says the company is exploring a $200-300 million IPO over 12-18 months. That is a report, not a confirmed plan."
+      ],
+      "sources": [
+        { "name": "Entrackr", "url": "https://entrackr.com/news/country-delight-raises-25-mn-from-temasek-12910649" },
+        { "name": "The Week", "url": "https://www.theweek.in/news/biz-tech/2026/12/15/country-delight-raises-25-million-temasek.amp.html" },
+        { "name": "YourStory", "url": "https://yourstory.com/2026/12/funding-country-delight-25million-from-existing-investor-temasek" }
+      ]
+    },
+    {
+      "id": "blume-fund-v-2400cr",
+      "category": "startups",
+      "title": "Blume Ventures closes its fifth fund at ₹2,400 crore",
+      "scene": "money-in",
+      "labels": ["Blume Fund V", "₹2,400 cr"],
+      "simple": "Blume Ventures, a venture capital (VC, a firm that invests other people's money in young companies) firm, closed Fund V at ₹2,400 crore, about $260 million. It plans to back deeptech, AI, consumer and fintech startups with first cheques of $2-6 million.",
+      "remember": "A bigger piggy bank for baby startups, with half kept aside for giving them a second helping.",
+      "why": "More early-stage money means more new brands and jobs, and the government RDI Fund taking part shows policy support for deeptech.",
+      "details": [
+        "Over 98% of commitments came from institutions; 25 investors took part, per one report.",
+        "Blume's assets under management are reported at about $900 million.",
+        "The final close was extended to accommodate an allocation from the government's Research, Development and Innovation (RDI) Fund."
+      ],
+      "sources": [
+        { "name": "YourStory", "url": "https://yourstory.com/2026/12/blume-ventures-closes-fund-v-at-rs-2400-crore" },
+        { "name": "DealStreetAsia", "url": "https://dealstreetasia.com/stories/blume-ventures-flagship-504470" },
+        { "name": "Entrackr", "url": "https://entrackr.com/snippets/blume-ventures-closes-fifth-fund-at-260-mn-12920601" }
+      ]
+    },
+    {
+      "id": "truecaller-taskgenie",
+      "category": "tech",
+      "title": "Truecaller to buy the maker of AI call assistant hiRobin",
+      "scene": "phone",
+      "labels": ["Truecaller", "TaskGenie", "hiRobin"],
+      "simple": "Truecaller agreed to buy 100% of Bengaluru startup TaskGenie, which makes hiRobin, an AI assistant that can make and answer phone calls for you. The price was not disclosed and the deal is expected to close in early 2027.",
+      "remember": "Your phone's bouncer who used to just say who is calling now also picks up and talks for you.",
+      "why": "It shows caller-ID apps moving into AI agents, which could change how customer calls, bookings and spam are handled.",
+      "details": [
+        "Truecaller says hiRobin has passed one million downloads.",
+        "A report says the deal will be paid for from existing cash."
+      ],
+      "sources": [
+        { "name": "YourStory", "url": "https://yourstory.com/2026/12/truecaller-acquire-taskgenie-developer-ai-call-agent-hirobin" },
+        { "name": "Inc42", "url": "https://inc42.com/buzz/truecaller-to-acquire-ai-calling-startup-taskgenie/" },
+        { "name": "Entrackr", "url": "https://entrackr.com/snippets/truecaller-to-acquire-ai-voice-assistant-startup-taskgenie-creator-of-hirobin-12921223" }
+      ]
+    },
+    {
+      "id": "dream11-ai-relaunch",
+      "category": "tech",
+      "title": "Dream11 plans an AI-powered sports platform in January",
+      "scene": "phone",
+      "labels": ["Dream11", "AI platform", "Jan 2027"],
+      "simple": "Dream11 says it will relaunch in mid-January 2027 as an AI-powered platform for sports fans and creators. It earlier stopped prize-based fantasy contests after India banned real-money gaming, and completed its pivot in August 2026.",
+      "remember": "A cricket team that lost its main bowler and is now rebuilding as a data-driven fan club.",
+      "why": "It is a case study of a unicorn changing its business after a law changed, a theme every brand student should know.",
+      "details": [
+        "Co-founder Harsh Jain announced the plan on 17 December, per reports.",
+        "The company says the platform will tailor content to preferred sports, leagues, teams and players. Features and how it will earn money have not been confirmed.",
+        "Dream11 has said it has about 300 million users."
+      ],
+      "sources": [
+        { "name": "Inc42", "url": "https://inc42.com/buzz/dream11-to-begin-new-innings-with-ai-platform-for-sports-fans/" },
+        { "name": "YourStory", "url": "https://yourstory.com/2026/12/dream11-to-relaunch-as-ai-powered-sports-platform-in-january" },
+        { "name": "Exchange4media", "url": "https://www.exchange4media.com/industry-briefing-news/dream11-pivots-from-fantasy-sports-to-ai-led-sports-relaunch-set-for-jan-2027-161482.html" }
+      ]
+    },
+    {
+      "id": "bharat-forge-amca",
+      "category": "policy",
+      "title": "Bharat Forge-led team wins ₹15,000 crore stealth fighter prototype bid",
+      "scene": "factory",
+      "labels": ["AMCA", "₹15,000 cr", "5 prototypes"],
+      "simple": "A group led by Bharat Forge, with BEML and Data Patterns, won the contest to build prototypes of India's fifth-generation stealth fighter, the AMCA. The project is worth about ₹15,000 crore and covers five prototype aircraft.",
+      "remember": "A private company getting the keys to build India's first homemade stealth jet prototypes, like a startup landing the biggest school project.",
+      "why": "It shows the government letting private firms into big defence manufacturing, which can create engineering jobs and supplier opportunities.",
+      "details": [
+        "The team beat Tata Advanced Systems and a team led by L&T. One report says its offer was at least 10% cheaper than the second-lowest bid.",
+        "The contract is not final yet: negotiations were expected to end by December, with work starting in January 2027, per defence ministry sources quoted in reports.",
+        "Deliveries are due within 30-64 months of signing the commercial contract."
+      ],
+      "sources": [
+        { "name": "Deccan Herald", "url": "https://www.deccanherald.com/india/bharat-forge-led-consortium-wins-bid-to-develop-indias-fifth-generation-fighter-jet-4245670" },
+        { "name": "Swarajya", "url": "https://swarajyamag.com/news-brief/bharat-forge-led-consortium-beats-tata-lt-to-build-indias-indigenous-fifth-generation-stealth-fighter" },
+        { "name": "Global Defense Corp", "url": "https://www.globaldefensecorp.com/2026/12/09/bharat-forge-led-consortium-wins-1-62-billion-contract-to-develop-indias-fifth-gen-fighter-jet/" }
+      ]
+    },
+    {
+      "id": "adani-sapne-film",
+      "category": "brands",
+      "title": "Adani Group's 'Sapne' film: infrastructure as dreams",
+      "scene": "campaign",
+      "labels": ["Adani", "Sapne", "Ogilvy India"],
+      "simple": "Adani Group's new film 'Sapne' follows a child named Khushi whose paper creations turn into symbols of possibility. It is part of the group's #HumKarkeDikhateHain campaign, made by Ogilvy India, and shifts the message from what the group builds to the dreams behind it.",
+      "remember": "A paper aeroplane carrying the weight of ports and power lines.",
+      "why": "Big infrastructure groups use emotional storytelling to build trust with ordinary people, which is brand strategy beyond selling a product.",
+      "details": [
+        "The line is 'Sapne dekhte bhi hain aur sach bhi kar jaate hain'.",
+        "It will run across broadcast, digital and social. The exact launch date was not shown in my sources, though afaqs listed it in mid-December."
+      ],
+      "sources": [
+        { "name": "afaqs", "url": "https://www.afaqs.com/news/advertising/adani-groups-sapne-celebrates-the-dreams-driving-indias-progress-12917859" },
+        { "name": "MediaInfoline", "url": "https://www.mediainfoline.com/advertising/adani-group-unveils-sapne-a-new-chapter-in-humkarkedikhatehain-celebrating-the-dreams-behind-indias-progress" }
+      ]
+    },
+    {
+      "id": "lifestyle-sharvari-sale",
+      "category": "brands",
+      "title": "Lifestyle's winter sale gets a Sharvari dance film",
+      "scene": "shop",
+      "labels": ["Lifestyle", "Up to 50% off"],
+      "simple": "Retailer Lifestyle launched a campaign for its sale with brand ambassador Sharvari, built on the line 'I Found It At Lifestyle'. The film shows her dancing through outfit changes to an original track, promoting winterwear and partywear with discounts of up to 50%.",
+      "remember": "A fashion show wrapped inside a sale flyer.",
+      "why": "Year-end sales are when retailers fight for footfall, and a celebrity face plus a catchy track helps one brand stand out from the rest.",
+      "details": [
+        "The sale runs in stores and on the website, with up to 50% off national, international and private-label products.",
+        "afaqs listed the story around 18 December; the page itself showed no date, so check the brand for exact sale dates."
+      ],
+      "sources": [
+        { "name": "afaqs", "url": "https://www.afaqs.com/news/advertising/sharvari-adds-a-touch-of-glamour-to-lifestyles-latest-sale-campaign-12921368" }
+      ]
+    },
+    {
+      "id": "phonepe-invest-campaign",
+      "category": "brands",
+      "title": "PhonePe Invest's first campaign: 'Smart Investing Sab Ke Liye'",
+      "scene": "tv",
+      "labels": ["PhonePe Invest", "Ogilvy India"],
+      "simple": "PhonePe Invest launched its first brand campaign with Ogilvy India, built on 'Smart Investing Sab Ke Liye'. It stars the Portfolio Optimiser tool and runs for 12 weeks across TV, digital and print in several languages.",
+      "remember": "Investing advice that comes from your friend's phone and not from a man in a suit.",
+      "why": "It shows payments apps turning into investing brands, competing for first-time investors from smaller towns.",
+      "details": [
+        "The platform was renamed from Share.Market in October 2026, per reports.",
+        "PhonePe Invest says registrations rose 80% and new customer additions 50% in October 2026.",
+        "The sources do not show the exact launch date, so it may be a few weeks old."
+      ],
+      "sources": [
+        { "name": "MediaInfoline", "url": "https://www.mediainfoline.com/advertising/phonepe-invest-launches-its-first-campaign-with-ogilvy-india" },
+        { "name": "StartupTalky", "url": "https://startuptalky.com/news/phonepe-invest-gains-momentum/" }
+      ]
+    },
+    {
+      "id": "data-centres-water-anger",
+      "category": "tech",
+      "title": "India's AI data-centre boom meets water worries",
+      "scene": "phone",
+      "labels": ["Data centres", "Water"],
+      "simple": "As AI pushes companies to build giant data centres, residents in places like Visakhapatnam, Thane and a village near Yotta's park in Uttar Pradesh worry about groundwater. India has more than 300 data centres, and these huge computer warehouses need water for cooling.",
+      "remember": "Every AI answer sips a little water, and in dry towns people are counting the sips.",
+      "why": "Local protests can delay projects worth billions, so tech and infrastructure brands must plan for community trust, not just electricity.",
+      "details": [
+        "Google's $15 billion Visakhapatnam project faces opposition over water and wildlife; Google told Reuters it would use advanced air cooling.",
+        "Unlike the EU, India does not require data centres to report water use, per Down To Earth.",
+        "These reports are from August to October 2026; the issue is ongoing, not a new event today."
+      ],
+      "sources": [
+        { "name": "The Next Web", "url": "https://thenextweb.com/news/google-india-data-centre-water-wildlife-visakhapatnam" },
+        { "name": "Down To Earth", "url": "https://www.downtoearth.org.in/science-technology/indias-digital-thirst-data-centres-are-rising-in-water-scarce-regions-and-locals-are-paying-the-price" }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Which groups of stocks mainly dragged the Sensex and Nifty down on 21 December?",
+      "options": ["IT and FMCG", "PSU banks and pharma", "Auto and power", "Telecom and media"],
+      "answer": 1,
+      "explain": "Reports said public sector banks and pharma stocks dragged the market, along with high oil prices and a stronger dollar."
+    },
+    {
+      "q": "What is the upper price band of Sagar Defence Engineering's IPO?",
+      "options": ["₹93", "₹98", "₹142", "₹425"],
+      "answer": 1,
+      "explain": "The band is ₹93-98 per share, so ₹98 is the upper end."
+    },
+    {
+      "q": "Truecaller agreed to buy TaskGenie. What does TaskGenie's hiRobin do?",
+      "options": ["Delivers groceries", "Makes and answers calls with AI", "Sells insurance", "Streams cricket"],
+      "answer": 1,
+      "explain": "hiRobin is an AI call assistant that can make and answer phone calls for users."
+    },
+    {
+      "q": "How many prototype aircraft will the Bharat Forge-led team build for the AMCA project?",
+      "options": ["One", "Three", "Five", "Ten"],
+      "answer": 2,
+      "explain": "The winning consortium will build five prototypes of the fifth-generation stealth fighter."
+    },
+    {
+      "q": "The Tata Nano was famous for aiming at what price?",
+      "options": ["₹1 lakh", "₹5 lakh", "₹10 lakh", "₹50,000"],
+      "answer": 0,
+      "explain": "Tata Motors promised a very cheap car, about ₹1 lakh, but the 'cheap car' image also hurt the Nano's appeal."
+    }
+  ]
+}
