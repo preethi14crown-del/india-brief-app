@@ -363,5 +363,18 @@
     "simple": "A deal between countries to cut or remove import taxes (duties) on many goods and services they trade with each other.",
     "example": "Like two neighbouring colonies agreeing that their shops can sell to each other's residents without paying an entry fee at the gate.",
     "whyNow": "India and the EU are reported to have signed an FTA on 16 December, and India and the US agreed an interim trade deal."
+  },
+  {
+    "id": "oversubscription",
+    "word": "Oversubscription",
+    "scene": "ipo",
+    "labels": [
+      "~65x",
+      "Demand > supply"
+    ],
+    "added": "2026-12-23",
+    "simple": "When investors ask for more shares in an IPO than are on offer. 65x means 65 shares were asked for each one available.",
+    "example": "Like 65 friends asking for one slice of the last pizza.",
+    "whyNow": "Carlsberg India's IPO was booked about 65 times by 21 December."
   }
 ]

@@ -1138,5 +1138,56 @@
         "url": "https://en.wikipedia.org/wiki/Tata_Nano"
       }
     ]
+  },
+  {
+    "id": "rooh-afza",
+    "name": "Rooh Afza",
+    "era": "1907 – today",
+    "tagline": "A red summer sherbet that outlived a partition.",
+    "added": "2026-12-23",
+    "acts": [
+      {
+        "title": "The situation",
+        "scene": "factory",
+        "labels": [
+          "1907",
+          "Old Delhi"
+        ],
+        "text": "In 1907, Hamdard in Delhi launched Rooh Afza, a sweet herbal-fruit syrup meant to cool people in the heat."
+      },
+      {
+        "title": "The big idea",
+        "scene": "idea",
+        "labels": [
+          "Cooling sherbet"
+        ],
+        "text": "Instead of a medicine you dread, make a drink you want: mix it with water or milk and it becomes a sherbet people look forward to."
+      },
+      {
+        "title": "What happened",
+        "scene": "market-up",
+        "labels": [
+          "Ramadan",
+          "3 countries"
+        ],
+        "text": "After Partition, the brand continued separately in India, Pakistan and Bangladesh. It became strongly linked with iftar in Ramadan, and in 2019 a supply shortage in India made big news."
+      },
+      {
+        "title": "The lesson",
+        "scene": "campaign",
+        "labels": [
+          "Ritual"
+        ],
+        "text": "Tie a product to a ritual and the ritual brings customers back every year."
+      }
+    ],
+    "lesson": "Own a moment in people's lives (summer, iftar) and your brand becomes a habit, not an ad.",
+    "steal": "Pick a recurring moment for your own idea, like exam week or festival season, and be the default product for it.",
+    "sources": [
+      {
+        "name": "Wikipedia: Rooh Afza",
+        "url": "https://en.wikipedia.org/wiki/Rooh_Afza"
+      }
+    ]
   }
 ]

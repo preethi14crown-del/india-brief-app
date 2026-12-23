@@ -1,0 +1,553 @@
+{
+  "date": "2026-12-23",
+  "summary": [
+    "Sensex and Nifty fell for a second day on 22 December as oil near $90 hit sentiment, and the rupee slid to about 92.79.",
+    "Carlsberg India's IPO was booked about 65 times; Pernod Ricard India reportedly eyes a $1 billion listing.",
+    "Instamart is trimming smaller cities while Blinkit turned profitable; Haldiram's and Colgate MaxFresh launched new campaigns."
+  ],
+  "marketMood": {
+    "mood": "down",
+    "text": "Sensex about 82,810-82,830 (−0.5%) and Nifty about 25,450-25,465 (−0.4%) at the 22 Dec close; sources differ slightly."
+  },
+  "featuredLegend": "rooh-afza",
+  "featuredWord": "oversubscription",
+  "stories": [
+    {
+      "id": "markets-second-fall",
+      "category": "markets",
+      "title": "Sensex and Nifty fall for a second day as oil stays hot",
+      "scene": "market-down",
+      "labels": [
+        "Sensex −0.5%",
+        "Nifty ~25,450",
+        "Oil ~$90"
+      ],
+      "simple": "Indian shares ended lower on Tuesday 22 December, the second fall in a row. The Sensex (the index of 30 big BSE companies) lost about 450-470 points to close near 82,800, and the Nifty (the NSE's 50-company index) ended near 25,450. Reports blamed crude oil near $90 a barrel and weak global signals.",
+      "remember": "Think of the Sensex as the class's average marks: when oil costs more, everyone's marks wobble.",
+      "why": "Costly oil raises costs for airlines, paint and FMCG makers, so it can hit profits and share prices together.",
+      "details": [
+        "Two reports give slightly different closes (Sensex 82,806.55 vs 82,831.56), so treat figures as approximate.",
+        "Midcap and smallcap stocks fell more than the big indices, per IANS-based reports.",
+        "Nifty Bank closed near 62,739, down about 0.27%, per one report."
+      ],
+      "sources": [
+        {
+          "name": "HDFC Sky",
+          "url": "https://hdfcsky.com/news/market-close-report-today-december-22-2026-sensex-nifty-decline-for-second-day-as-oil-remains-on-boil"
+        },
+        {
+          "name": "IndustryWired",
+          "url": "https://industrywired.com/stocks/closing-bell-sensex-slumps-471-points-nifty-ends-below-25450-on-market-sell-off-12936861"
+        }
+      ]
+    },
+    {
+      "id": "rupee-fifth-loss",
+      "category": "economy",
+      "title": "Rupee slips for a fifth straight session to about 92.79",
+      "scene": "oil-global",
+      "labels": [
+        "₹92.79 / $",
+        "5th loss in row",
+        "Brent ~$91"
+      ],
+      "simple": "The rupee fell about 39 paise (a paisa is one-hundredth of a rupee) to roughly 92.79 per US dollar on 22 December, its fifth straight losing day. Rising crude oil, a stronger dollar and weak shares were blamed. These are provisional figures.",
+      "remember": "The rupee is like a student whose pocket money is fixed while petrol keeps getting dearer.",
+      "why": "India buys most of its oil in dollars, so a weaker rupee makes imports, travel abroad and foreign education costlier.",
+      "details": [
+        "The rupee lost about 80 paise over five sessions, per CNBC-TV18.",
+        "Brent crude was quoted near $91.6 in futures trade at one point; early trade showed about $90.2, so the day's direction was mixed.",
+        "Another outlet showed 92.42, but that appears to be Monday's session."
+      ],
+      "sources": [
+        {
+          "name": "CNBC-TV18 via TradingView",
+          "url": "https://www.tradingview.com/news/cnbctv:c21823a1c094b:0/"
+        },
+        {
+          "name": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/business/rupee-sinks-39-paise-to-9279-against-us-dollar-crude-oil-rally-fuels-fifth-straight-day-of-losses"
+        }
+      ]
+    },
+    {
+      "id": "oil-90-india",
+      "category": "global",
+      "title": "Why oil near $90 a barrel worries India",
+      "scene": "oil-global",
+      "labels": [
+        "Brent ~$90",
+        "Imports",
+        "Rupee"
+      ],
+      "simple": "Global oil prices are hovering around $90 a barrel, and Indian market reports name this as a key reason shares and the rupee are under pressure. India imports most of the crude it uses, so higher oil prices raise its import bill.",
+      "remember": "Oil is India's biggest monthly 'Swiggy order': when the price goes up, the whole household budget feels it.",
+      "why": "Higher fuel costs can push up transport and food prices, and squeeze profits of airlines and manufacturers.",
+      "details": [
+        "Brent is the global benchmark price for crude oil.",
+        "Market reports on 22 December linked the falls in shares and the rupee to crude.",
+        "A weaker rupee makes the oil bill even bigger in rupee terms."
+      ],
+      "sources": [
+        {
+          "name": "HDFC Sky",
+          "url": "https://hdfcsky.com/news/market-close-report-today-december-22-2026-sensex-nifty-decline-for-second-day-as-oil-remains-on-boil"
+        },
+        {
+          "name": "CNBC-TV18 via TradingView",
+          "url": "https://www.tradingview.com/news/cnbctv:c21823a1c094b:0/"
+        }
+      ]
+    },
+    {
+      "id": "rbi-hike-6pc",
+      "category": "economy",
+      "title": "RBI raised the repo rate by 0.5 points to 6% to fight inflation",
+      "scene": "bank",
+      "labels": [
+        "Repo 6%",
+        "+50 bps",
+        "CPI 6.09%"
+      ],
+      "simple": "This month the RBI's Monetary Policy Committee raised the repo rate (the interest rate at which banks borrow from the RBI) by 50 basis points to 6%. Retail inflation in October 2026 was 6.09%, above the RBI's 6% upper limit. The RBI also nudged its FY27 inflation projection up to 5.3%.",
+      "remember": "A rate hike is the RBI gently pressing the brake pedal so prices don't speed away.",
+      "why": "Home and car loans can get costlier, while savers may earn a bit more on deposits.",
+      "details": [
+        "50 basis points = 0.50 percentage points.",
+        "MSF rate and Bank Rate were adjusted to 6.25%.",
+        "Sources differ slightly on the exact announcement date in early December."
+      ],
+      "sources": [
+        {
+          "name": "DD News: RBI December policy highlights",
+          "url": "https://ddnews.gov.in/en/highlights-of-the-reserve-banks-december-2026-monetary-policy/"
+        },
+        {
+          "name": "Drishti IAS",
+          "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/rbi-monetary-policy-review-december-2026"
+        }
+      ]
+    },
+    {
+      "id": "exports-fdi",
+      "category": "economy",
+      "title": "Exports up over 16% and FDI improves in the first half of FY27",
+      "scene": "market-up",
+      "labels": [
+        "Exports $568 bn",
+        "+16% YoY",
+        "FDI $9.5 bn"
+      ],
+      "simple": "India's total exports grew over 16% year-on-year to $568 billion in April-October of FY 2026-27. Net FDI (foreign direct investment, money foreign companies put into businesses in India) rose to $9.5 billion in the first half, up from $8.1 billion a year earlier.",
+      "remember": "Exports are India's school-fair stall; this year more customers came and they spent more.",
+      "why": "Strong exports and FDI support jobs, factories and the rupee.",
+      "details": [
+        "FY27 means the financial year April 2026 to March 2027.",
+        "The figures come from the RBI's December policy highlights as reported by DD News.",
+        "India and Sri Lanka also held trade and investment talks in New Delhi on 17-18 December."
+      ],
+      "sources": [
+        {
+          "name": "DD News: RBI December policy highlights",
+          "url": "https://ddnews.gov.in/en/highlights-of-the-reserve-banks-december-2026-monetary-policy/"
+        }
+      ]
+    },
+    {
+      "id": "carlsberg-ipo-64x",
+      "category": "markets",
+      "title": "Carlsberg India's IPO was booked about 65 times",
+      "scene": "ipo",
+      "labels": [
+        "~64.7x booked",
+        "₹404-425",
+        "Lists ~24 Dec"
+      ],
+      "simple": "Carlsberg India's IPO ran from 17 to 21 December at a price band of ₹404-425 per share. By the last figure seen (21 December, about 5 pm), it was subscribed roughly 64.7 times, with institutional buyers (QIBs) at about 178 times and retail investors at about 7.7 times. Listing is tentatively set for 24 December.",
+      "remember": "Imagine 65 people fighting for every one chair at a party: that is 'oversubscribed'.",
+      "why": "Big demand for a beer maker's IPO shows investors are hungry for consumer brands.",
+      "details": [
+        "Unofficial grey market premium was reported at about ₹98 (+23%), but it is no guarantee of listing price.",
+        "Listing date is reported as 23 or 24 December by different sources.",
+        "Final subscription figures at close may differ from this snapshot."
+      ],
+      "sources": [
+        {
+          "name": "IPO Watch",
+          "url": "https://ipowatch.in/carlsberg-india-ipo-subscription-status/"
+        },
+        {
+          "name": "Groww",
+          "url": "https://groww.in/ipo/carlsberg-india-ipo"
+        }
+      ]
+    },
+    {
+      "id": "pernod-ipo",
+      "category": "markets",
+      "title": "Pernod Ricard's India unit reportedly eyes a $1 billion IPO",
+      "scene": "ipo",
+      "labels": [
+        "Up to $1 bn",
+        "Offer for sale",
+        "Royal Stag owner"
+      ],
+      "simple": "Reports say Pernod Ricard India, maker of brands like Royal Stag and Absolut, was set to file draft IPO papers with SEBI in confidence, aiming to raise up to $1 billion through an offer for sale (existing owners sell shares). The company has told reporters its IPO talks are exploratory.",
+      "remember": "A confidential filing is like sending your exam answer to the teacher privately before showing the class.",
+      "why": "A listing would give investors a rare pure-play on India's growing premium spirits market.",
+      "details": [
+        "Reports put FY26 revenue from operations at ₹23,701 crore, down 13.6% after the sale of Imperial Blue.",
+        "Goldman Sachs and JPMorgan were reported among appointed banks.",
+        "This was not officially confirmed in the sources I saw; the filing may not be public."
+      ],
+      "sources": [
+        {
+          "name": "Free Press Journal",
+          "url": "https://freepressjournal.in/business/pernod-ricard-india-gears-up-for-1-billion-ipo-french-spirits-giant-eyes-dalal-street-debut"
+        },
+        {
+          "name": "IPO Guru",
+          "url": "https://www.ipoguru.in/news/pernod-ricard-india-ipo-confidential-filing-1-billion-ofs"
+        }
+      ]
+    },
+    {
+      "id": "instamart-10-cities",
+      "category": "startups",
+      "title": "Instamart steps back from about 10 smaller cities",
+      "scene": "delivery-race",
+      "labels": [
+        "10 cities",
+        "1,240 dark stores",
+        "Swiggy +10%"
+      ],
+      "simple": "Swiggy told the stock exchanges on 9 December that it is 'recalibrating' Instamart in some Tier-II and Tier-III cities after checking demand, store use and unit economics. Reports say about 10 cities are affected. Swiggy said there is no material impact on its turnover or profit.",
+      "remember": "Even a delivery boy can't earn if every order is a 20-minute ride for one packet of chips.",
+      "why": "Quick commerce works only where enough orders come from a small area, so small cities are the first to be trimmed.",
+      "details": [
+        "Instamart had 1,240 dark stores in 100+ cities at 30 Sept 2026.",
+        "Deccan Herald reported 340 roles cut and 69 new stores; this is from one outlet.",
+        "Swiggy shares rose by up to 10% on the day the reports surfaced."
+      ],
+      "sources": [
+        {
+          "name": "Storyboard18",
+          "url": "https://www.storyboard18.com/brand-marketing/swiggy-scales-back-instamart-in-select-smaller-cities-ws-l-116414.htm"
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/markets/news/swiggy-rebounds-4-from-record-low-even-as-instamart-plans-10-city-exit-126120900175_1.html"
+        },
+        {
+          "name": "Deccan Herald",
+          "url": "https://www.deccanherald.com/business/companies/instamart-to-scale-back-operations-in-10-smaller-cities-4247171"
+        }
+      ]
+    },
+    {
+      "id": "blinkit-vs-instamart",
+      "category": "startups",
+      "title": "Blinkit makes profit while Instamart still loses money",
+      "scene": "delivery-race",
+      "labels": [
+        "Blinkit +₹184 cr",
+        "Instamart −₹895 cr",
+        "Zepto IPO on hold"
+      ],
+      "simple": "In July-September 2026, Blinkit reported adjusted EBITDA (profit before interest, tax and some costs) of about +₹184 crore on net order value of ₹20,940 crore. Instamart posted an adjusted EBITDA loss of ₹895 crore. Zepto has put its listing on hold.",
+      "remember": "Same race, but Blinkit has reached the snack counter while Instamart is still running.",
+      "why": "The winner in quick commerce may be whoever reaches profit first, which shapes jobs and brand ad spends.",
+      "details": [
+        "Market share estimates vary: one gives Blinkit about 44%, Zepto 25%, Instamart 20%.",
+        "Zepto reportedly deferred listing to focus on execution.",
+        "These figures come from an Inc42 analysis and company results as reported."
+      ],
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/features/quick-commerce-in-2026-a-tale-of-two-balance-sheets/"
+        }
+      ]
+    },
+    {
+      "id": "haldirams-flavourverse",
+      "category": "brands",
+      "title": "Haldiram's 'Flavourverse' turns winter food into a universe",
+      "scene": "campaign",
+      "labels": [
+        "Flavourverse",
+        "Winter menu",
+        "Delhi-NCR"
+      ],
+      "simple": "Haldiram's launched a campaign called 'Flavourverse' around its winter menu, linking regional winter dishes to food memories. The menu runs from 7 December 2026 to 7 February 2027 and features dishes like sarson ka saag with makki ki roti and gajar ka halwa.",
+      "remember": "Like a Marvel-style universe, but the superheroes are saag and halwa.",
+      "why": "Seasonal menus give a brand a reason to be talked about again and again each year.",
+      "details": [
+        "Delhi-NCR is the main focus market.",
+        "Orders are also available on Swiggy and Zomato.",
+        "Tushar Mehta, VP Growth & Marketing, said it invites people to explore more of Indian cuisine."
+      ],
+      "sources": [
+        {
+          "name": "afaqs",
+          "url": "https://www.afaqs.com/news/advertising/haldirams-launches-flavourverse-campaign-around-winter-menu-12920437"
+        },
+        {
+          "name": "MediaNews4U",
+          "url": "https://www.medianews4u.com/haldirams-launches-the-flavourverse-campaign-to-celebrate-indias-winter-food-traditions/"
+        }
+      ]
+    },
+    {
+      "id": "colgate-maxfresh-ranveer",
+      "category": "brands",
+      "title": "Colgate MaxFresh brings back Ranveer Singh",
+      "scene": "campaign",
+      "labels": [
+        "0 to MaxFresh",
+        "10 seconds",
+        "Ranveer Singh"
+      ],
+      "simple": "Colgate MaxFresh launched '0 to MaxFresh in 10 Seconds', again with actor Ranveer Singh. The film plays on groggy mornings and says the toothpaste gives an instant burst of freshness. The brand will extend it through youth-focused experiences.",
+      "remember": "Zero to hero before you've even had chai.",
+      "why": "A comeback of a celebrity partnership shows how brands reuse what worked.",
+      "details": [
+        "Coverage is dated 3-4 December 2026.",
+        "In 2023 the brand ran a relaunch without a celebrity, so this is a reunion.",
+        "Akash Parekh of Colgate-Palmolive India called it the return of an iconic partnership."
+      ],
+      "sources": [
+        {
+          "name": "afaqs",
+          "url": "https://www.afaqs.com/news/advertising/ranveer-singh-takes-on-groggy-mornings-with-colgate-maxfresh-12862646"
+        },
+        {
+          "name": "MediaNews4U",
+          "url": "https://www.medianews4u.com/colgate-maxfresh-reunites-with-ranveer-singh-for-0-to-maxfresh-in-10-seconds-campaign/"
+        }
+      ]
+    },
+    {
+      "id": "queo-campaign",
+      "category": "brands",
+      "title": "QUEO bathware gets Farhan Akhtar and Ananya Panday",
+      "scene": "campaign",
+      "labels": [
+        "QUEO",
+        "2 films",
+        "CTV + digital"
+      ],
+      "simple": "Luxury bathware brand QUEO unveiled a two-film campaign with Farhan Akhtar and Ananya Panday. It uses humour to tell the story of the brand's design and smart bathware, and will run on connected TV, digital, print, outdoor and social media.",
+      "remember": "Even a tap can get two film stars.",
+      "why": "Premium home brands are spending on celebrities to look aspirational.",
+      "details": [
+        "Reported on 19 December 2026.",
+        "CTV means connected TV, i.e. internet-connected TV screens."
+      ],
+      "sources": [
+        {
+          "name": "MediaNews4U",
+          "url": "https://www.medianews4u.com/queo-unveils-two-film-luxury-bathware-campaign-featuring-farhan-akhtar-and-ananya-panday/"
+        }
+      ]
+    },
+    {
+      "id": "traya-talks",
+      "category": "startups",
+      "title": "Traya reportedly in talks for fresh funding from Verlinvest",
+      "scene": "money-in",
+      "labels": [
+        "Traya",
+        "Verlinvest",
+        "~₹300 cr"
+      ],
+      "simple": "Inc42 reported that hair-care startup Traya is in talks to raise around ₹300 crore from Belgian investor Verlinvest, valuing it at about ₹2,500-3,000 crore. The round was not finalised when reported. Other reports on 22 December mention a larger ₹500 crore figure, so the amount is unconfirmed.",
+      "remember": "Think of it as a startup getting a bigger pocket for its hair-care shelf.",
+      "why": "D2C (direct-to-consumer) brands keep attracting investors even as they chase profit.",
+      "details": [
+        "Inc42 said Traya slipped into a ₹22.5 crore loss in FY25 (January 2026 report).",
+        "Amounts and round names differ between sources.",
+        "Neither Traya nor Verlinvest had commented in the Inc42 report."
+      ],
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/?p=576233"
+        },
+        {
+          "name": "YourStory daily roundup, 22 Dec",
+          "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-22-2026"
+        }
+      ]
+    },
+    {
+      "id": "navi-ipo-filing",
+      "category": "startups",
+      "title": "Navi raises $100 million and files for a ₹3,000 crore IPO",
+      "scene": "ipo",
+      "labels": [
+        "$100 mn",
+        "₹3,000 cr IPO",
+        "Sachin Bansal"
+      ],
+      "simple": "Sachin Bansal's fintech Navi raised $100 million in early December and filed draft papers with SEBI for a ₹3,000 crore IPO, according to startup roundups. Reports say it has turned profitable.",
+      "remember": "A startup that first learned to spend, now learning to earn.",
+      "why": "More startup IPOs mean more ways for investors to cash out and for employees to benefit.",
+      "details": [
+        "Another firm, slice, also raised $100 million around the same time.",
+        "A draft red herring prospectus (DRHP) is the IPO paperwork filed with SEBI.",
+        "Figures come from roundups, so check company filings."
+      ],
+      "sources": [
+        {
+          "name": "StartupTalky, 11 Dec",
+          "url": "https://startuptalky.com/news/daily-indian-funding-roundup-key-news-11-december-2026/"
+        },
+        {
+          "name": "StartupTalky, 8 Dec",
+          "url": "https://startuptalky.com/news/daily-indian-funding-roundup-key-news-8-december-2026/"
+        }
+      ]
+    },
+    {
+      "id": "funding-roundup-22",
+      "category": "startups",
+      "title": "Metafin, Triton and more raise money",
+      "scene": "money-in",
+      "labels": [
+        "Metafin ₹150 cr",
+        "Triton ₹275 cr",
+        "18 rounds / $1.11 bn"
+      ],
+      "simple": "On 22 December, solar-financing platform Metafin raised ₹150 crore in a Series B round, and Triton Investment Advisors closed its Fund II at ₹275 crore with SIDBI as its first institutional investor. Zoomedo (aquaculture tech) raised $350,000 pre-seed.",
+      "remember": "Money keeps flowing, in small and big bucket sizes.",
+      "why": "Clean energy and deep tech are getting a chunk of startup money.",
+      "details": [
+        "A weekly tracker counted 18 India rounds worth about $1.11 billion, including Country Delight at $253 million.",
+        "Series B is an early growth round after Series A.",
+        "A91 Partners also reportedly invested ₹250 crore in Bergner India."
+      ],
+      "sources": [
+        {
+          "name": "YourStory daily roundup, 22 Dec",
+          "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-22-2026"
+        },
+        {
+          "name": "Parsers weekly funding",
+          "url": "https://parsers.substack.com/p/weekly-funding-rounds-statistics-259"
+        }
+      ]
+    },
+    {
+      "id": "indigo-share-68",
+      "category": "policy",
+      "title": "IndiGo's share of domestic flying rises to 68%",
+      "scene": "launch",
+      "labels": [
+        "IndiGo 68%",
+        "Traffic −8-9%",
+        "Two groups 90.7%"
+      ],
+      "simple": "A Jefferies report says IndiGo's domestic market share rose to 68% in November from 66.2% in October. Domestic passenger traffic fell about 8-9% year-on-year, but a December recovery is expected as jet fuel gets cheaper. A trade-body letter warned two airline groups hold 90.7% of the market.",
+      "remember": "If one auto-wala owns 68 of every 100 rides, fares need watching.",
+      "why": "Little competition can mean fewer choices and higher fares for travellers.",
+      "details": [
+        "Source reports are secondary, so numbers are as reported.",
+        "Lower ATF (aviation turbine fuel) prices are cited as a support.",
+        "The trade body asked the government to step in."
+      ],
+      "sources": [
+        {
+          "name": "BW Businessworld",
+          "url": "https://www.businessworld.in/article/india-aviation-traffic-set-for-december-recovery-as-atf-prices-fall-report-639448"
+        }
+      ]
+    },
+    {
+      "id": "openai-telangana",
+      "category": "tech",
+      "title": "OpenAI explores AI data centres and a centre of excellence in Telangana",
+      "scene": "phone",
+      "labels": [
+        "OpenAI",
+        "Telangana",
+        "AI data centres"
+      ],
+      "simple": "OpenAI's CTO of Compute met Telangana's Chief Minister in Hyderabad on 12 December. Both sides agreed to explore a global AI centre of excellence and a plan for AI computing and data centres. Money, location and timelines have not been disclosed.",
+      "remember": "Think of AI data centres as giant libraries that never sleep, and power bills to match.",
+      "why": "Big AI investment could create engineering jobs but strains power and water supply.",
+      "details": [
+        "Bloomberg separately reported OpenAI planning at least a 1 GW India data centre.",
+        "Details of the Telangana plan are not finalised.",
+        "GW (gigawatt) measures a data centre's power capacity."
+      ],
+      "sources": [
+        {
+          "name": "APAC News Network",
+          "url": "https://apacnewsnetwork.com/2026/12/openai-eyes-telangana-for-massive-ai-data-centres-what-comes-next/"
+        },
+        {
+          "name": "Data Centre Magazine",
+          "url": "https://datacentremagazine.com/news/openai-plans-1gw-india-data-center-in-stargate-ai-push"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "By how much did the RBI raise the repo rate this month?",
+      "options": [
+        "25 bps",
+        "50 bps",
+        "75 bps",
+        "100 bps"
+      ],
+      "answer": 1,
+      "explain": "The MPC raised it by 50 basis points to 6%."
+    },
+    {
+      "q": "Roughly how many times was the Carlsberg India IPO booked (last reported)?",
+      "options": [
+        "About 3x",
+        "About 12x",
+        "About 65x",
+        "About 200x"
+      ],
+      "answer": 2,
+      "explain": "It was around 64.7 times by 21 December."
+    },
+    {
+      "q": "Which company reported adjusted EBITDA of about +₹184 crore in July-September 2026?",
+      "options": [
+        "Instamart",
+        "Zepto",
+        "Blinkit",
+        "BigBasket"
+      ],
+      "answer": 2,
+      "explain": "Blinkit turned adjusted EBITDA-positive; Instamart lost ₹895 crore."
+    },
+    {
+      "q": "When did Rooh Afza first launch?",
+      "options": [
+        "1907",
+        "1947",
+        "1975",
+        "1991"
+      ],
+      "answer": 0,
+      "explain": "Rooh Afza was launched in 1907 in Delhi by Hamdard."
+    },
+    {
+      "q": "What is the rupee doing as of 22 December?",
+      "options": [
+        "Strengthening for 5 days",
+        "Weakening for 5 days",
+        "Flat",
+        "Pegged to the dollar"
+      ],
+      "answer": 1,
+      "explain": "It fell for a fifth session to about 92.79 per dollar."
+    }
+  ]
+}
