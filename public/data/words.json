@@ -376,5 +376,17 @@
     "simple": "When investors ask for more shares in an IPO than are on offer. 65x means 65 shares were asked for each one available.",
     "example": "Like 65 friends asking for one slice of the last pizza.",
     "whyNow": "Carlsberg India's IPO was booked about 65 times by 21 December."
+  },
+  {
+    "id": "secondary-sale",
+    "word": "Secondary sale",
+    "scene": "handshake",
+    "labels": [
+      "Primary vs secondary"
+    ],
+    "added": "2026-12-24",
+    "simple": "When existing shareholders sell their shares to new investors, so the company itself receives no new money from that part. A primary sale is when the company issues new shares and gets the cash.",
+    "example": "You sell your old phone to a friend: the phone maker gets nothing. That is secondary. If the maker sells a new phone, that is primary.",
+    "whyNow": "Skillmatics' ₹600 crore round and Kwality Wall's deal for Go Zero both mix primary and secondary parts."
   }
 ]

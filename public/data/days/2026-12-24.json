@@ -1,0 +1,572 @@
+{
+  "date": "2026-12-24",
+  "summary": [
+    "Sensex (+134) and Nifty (25,526) rebounded on 23 Dec as oil eased, while the rupee closed near 92.85 and inflation stays above 6%.",
+    "Carlsberg India lists today after a 64.75x-booked IPO, and Pernod Ricard India has quietly filed for one.",
+    "Kwality Wall's buys into Go Zero, Bisleri launches Origin, and a cloud outage grounded about 270 IndiGo flights."
+  ],
+  "marketMood": {
+    "mood": "up",
+    "text": "Sensex about 82,965 (+0.16%) and Nifty about 25,526 (+0.24%) at the 23 Dec close."
+  },
+  "featuredLegend": "hero-honda",
+  "featuredWord": "secondary-sale",
+  "stories": [
+    {
+      "id": "markets-snap-streak",
+      "category": "markets",
+      "title": "Sensex and Nifty bounce back after two falls",
+      "scene": "market-up",
+      "labels": [
+        "Sensex +134",
+        "Nifty 25,526",
+        "Oil eased"
+      ],
+      "simple": "Indian shares ended higher on Wednesday 23 December. The Sensex (index of 30 big BSE companies) rose about 134 points to 82,965, and the Nifty (NSE's 50-company index) gained about 61 points to 25,526. Reports say crude oil fell after US President Donald Trump ruled out immediate military action against Iran.",
+      "remember": "Like a cricket team that was 2 down and suddenly scores a boundary: not a win yet, but everyone breathes again.",
+      "why": "When oil calms down, airlines, paint and FMCG companies worry less about costs, so shares often feel better.",
+      "details": [
+        "Eternal, Cipla and Tata Consumer were top gainers; IT stocks dragged, per the HDFC Sky report.",
+        "Both indices are still down about 2.8% in December after their biggest monthly gains in over six years in November.",
+        "Close figures can differ slightly between sources."
+      ],
+      "sources": [
+        {
+          "name": "HDFC Sky",
+          "url": "https://hdfcsky.com/news/market-close-report-today-december-23-2026-sensex-nifty-snap-two-day-losing-streak-as-crude-oil-reverses-gains"
+        },
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/market-news/closing-bell-23-december-2026-sensex-snaps-two-day-losing-streak-gains-134-points-nifty-above-25500/"
+        }
+      ]
+    },
+    {
+      "id": "rupee-92-85",
+      "category": "economy",
+      "title": "Rupee ends near 92.85 as year-end dollar demand bites",
+      "scene": "oil-global",
+      "labels": [
+        "₹92.85 / $",
+        "3-week low ~93",
+        "Brent ~$90"
+      ],
+      "simple": "The rupee closed at about 92.85 per US dollar on 23 December, slightly weaker than 92.79 the day before. During the day it touched about 93, a three-week low. Reports blamed year-end dollar demand and high oil prices.",
+      "remember": "Imagine everyone at a mela wanting dollars at once: the dollar's price goes up, and the rupee looks smaller.",
+      "why": "A weaker rupee makes imported things (oil, phones, gold) costlier, which can push up prices for brands and shoppers.",
+      "details": [
+        "Brent crude was reported near $90.64 by Kotak Neo, but sources use different contracts, so treat oil figures as approximate.",
+        "The rupee has weakened about 1% over six sessions, per Business Recorder."
+      ],
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40454991/indian-rupee-dips-as-year-end-flows-oil-worries-pinch"
+        },
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/market-news/closing-bell-23-december-2026-sensex-snaps-two-day-losing-streak-gains-134-points-nifty-above-25500/"
+        }
+      ]
+    },
+    {
+      "id": "inflation-trade-gap",
+      "category": "economy",
+      "title": "Inflation above 6% and a record trade gap worry economists",
+      "scene": "bank",
+      "labels": [
+        "CPI 6.17%",
+        "Gap $49.63 bn",
+        "Food 9.04%"
+      ],
+      "simple": "Reports say India's retail inflation (how fast everyday prices rise) was about 6.17% in November, above the RBI's 6% upper comfort limit for a second month. The trade deficit (imports minus exports of goods) hit a record of about $49.63 billion, driven by oil, gold and electronics.",
+      "remember": "It's like spending more at the market than you earn from selling your old books, while prices also climb.",
+      "why": "High inflation can mean costlier loans and pricier products; a big trade gap puts pressure on the rupee.",
+      "details": [
+        "Food inflation was reported at 9.04%.",
+        "Wholesale inflation was reported to ease to 11.92% from 12.29%.",
+        "Some outlets differ on export growth, so check the Commerce Ministry data for exact figures."
+      ],
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/amp/economy/news/rbi-faces-twin-pressure-as-inflation-tops-6-trade-gap-hits-record-126121500226_1.html"
+        },
+        {
+          "name": "Univest",
+          "url": "https://univest.in/blogs/india-trade-deficit-hits-record-49-63-billion-dollars-in-november-2026-what-it-means"
+        }
+      ]
+    },
+    {
+      "id": "winter-session-bills",
+      "category": "policy",
+      "title": "Parliament's short winter session lines up GST and bank bills",
+      "scene": "regulator",
+      "labels": [
+        "21-30 Dec",
+        "3 GST bills",
+        "Bank reform bill"
+      ],
+      "simple": "Parliament's winter session runs from 21 to 30 December 2026. The government listed bills including three GST amendment bills (changes to the Central, Integrated and Union Territory GST laws) and the Banking Corporate Governance Reforms Bill, 2026, which aims to modernise governance of public sector banks.",
+      "remember": "Think of it as a one-week exam week for new laws: many bills, very little time.",
+      "why": "GST rule changes affect every business's paperwork and tax; bank governance changes can affect lending and jobs in banking.",
+      "details": [
+        "The GST bills aim to give effect to recommendations of the 57th GST Council meeting.",
+        "Finance Minister Nirmala Sitharaman introduced three GST amendment bills in the Lok Sabha, per Deccan Herald.",
+        "These are pre-session plans: whether each bill passes was not reported in the sources I saw."
+      ],
+      "sources": [
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/india/story/parliament-winter-session-2026-begins-today-heres-a-look-at-proposed-bills-on-agenda-574594-2026-12-21"
+        },
+        {
+          "name": "Deccan Herald",
+          "url": "https://deccanherald.com/india/finance-minister-nirmala-sitharaman-introduces-3-gst-amendment-bills-in-lok-sabha-4262152"
+        }
+      ]
+    },
+    {
+      "id": "carlsberg-listing",
+      "category": "startups",
+      "title": "Carlsberg India lists today after a 64x-booked IPO",
+      "scene": "ipo",
+      "labels": [
+        "₹3,673 cr IPO",
+        "₹404-425 band",
+        "64.75x booked"
+      ],
+      "simple": "Carlsberg India's IPO (when a company first sells shares to the public) raised about ₹3,673 crore in a price band of ₹404-425 per share and was subscribed about 64.75 times, meaning investors bid for 64 times the shares on offer. Shares were scheduled to list on BSE and NSE on 24 December.",
+      "remember": "Like 65 people queueing for one samosa: the samosa is very popular.",
+      "why": "A strong beer IPO shows investors believe in India's premium alcohol and FMCG growth.",
+      "details": [
+        "The issue was entirely an offer for sale: promoter South Asian Breweries sold shares, so the company got no fresh money.",
+        "HDFC Securities set a ₹600 target by December 2027, about 41% above the upper band.",
+        "Carlsberg is described as India's second-largest brewer with roughly 19-20% market share. Listing-day results were not available when I wrote this."
+      ],
+      "sources": [
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/markets/ipo-corner/story/carlsberg-india-ipo-hdfc-securities-sees-over-40-upside-ahead-of-listing-check-target-price-575325-2026-12-23"
+        },
+        {
+          "name": "Multibagg",
+          "url": "https://www.multibagg.ai/market-pulse/articles/carlsberg-india-ipo-listing-demand"
+        }
+      ]
+    },
+    {
+      "id": "pernod-ipo-filing",
+      "category": "startups",
+      "title": "Pernod Ricard's India unit quietly files for an IPO",
+      "scene": "ipo",
+      "labels": [
+        "Confidential filing",
+        "Up to $1 bn?",
+        "Offer for sale"
+      ],
+      "simple": "Pernod Ricard India, the unit behind brands like Royal Stag, has confidentially filed draft IPO papers with the market regulator, per a newspaper notice on 21 December. Reports say it could raise up to about $1 billion, but the size is not official.",
+      "remember": "It's like telling the teacher you will take the stage, without yet sharing your song.",
+      "why": "Big liquor listings like this show Indian consumers trading up to premium spirits.",
+      "details": [
+        "Reports describe an offer-for-sale structure, so the parent would sell shares.",
+        "Another report mentions about $700 million at up to a $4 billion valuation, so size and value are unconfirmed.",
+        "The listing is not final."
+      ],
+      "sources": [
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/markets/ipo-corner/story/pernod-ricard-india-confidentially-files-ipo-papers-likely-to-raise-1-billion-issue-574658-2026-12-21"
+        },
+        {
+          "name": "Entrepreneur India",
+          "url": "https://india.entrepreneur.com/business-news/pernod-ricard-india-confidentially-files-draft-ipo-papers"
+        }
+      ]
+    },
+    {
+      "id": "bisleri-origin",
+      "category": "brands",
+      "title": "Bisleri steps beyond water with Origin hydration drink",
+      "scene": "launch",
+      "labels": [
+        "Origin",
+        "Ishaan Khatter",
+        "₹40 / 250 ml"
+      ],
+      "simple": "Bisleri has launched Origin, a ready-to-serve fruit drink with vitamins, electrolytes and fluids, and named actor Ishaan Khatter as its face. It costs ₹40 for 250 ml and ₹70 for 500 ml, and is sold on quick-commerce apps, modern trade and general stores.",
+      "remember": "Bisleri is the water bottle that decided to join the gym.",
+      "why": "Famous brands stretching into new categories show how brands chase fitness and wellness spending.",
+      "details": [
+        "The campaign is called #FindYourOrigin.",
+        "Bisleri tried non-water drinks before, such as Urzza in 2014.",
+        "Launch dates vary slightly across outlets (around 16-17 December)."
+      ],
+      "sources": [
+        {
+          "name": "afaqs",
+          "url": "https://www.afaqs.com/news/mktg/bisleri-launches-origin-hydration-drink-ishaan-khatter-is-the-brand-face-12915360"
+        },
+        {
+          "name": "Social Samosa",
+          "url": "https://www.socialsamosa.com/industry-updates/bisleri-fruit-beverage-origin-ishaan-khatter-as-brand-face-12917394"
+        }
+      ]
+    },
+    {
+      "id": "kwality-walls-go-zero",
+      "category": "brands",
+      "title": "Kwality Wall's buys into ice-cream startup Go Zero",
+      "scene": "handshake",
+      "labels": [
+        "63.67% stake",
+        "₹429.75 cr",
+        "₹600 cr value"
+      ],
+      "simple": "Kwality Wall's (India) agreed on 16 December to buy a 63.67% stake in SKKY Desserts, the owner of ice-cream brand Go Zero, for ₹429.75 crore. The deal values the startup at ₹600 crore before the investment.",
+      "remember": "A big ice-cream seller adopting a fast-growing small one, and bringing its freezers along.",
+      "why": "Large FMCG firms increasingly buy fast-growing D2C brands instead of building from scratch.",
+      "details": [
+        "Go Zero's turnover rose to ₹103.32 crore in FY26 from ₹42.12 crore a year earlier.",
+        "It expects ₹200-220 crore in FY27.",
+        "Founder Kiran Shah and the team continue after the first tranche; the rest is expected to be bought later."
+      ],
+      "sources": [
+        {
+          "name": "afaqs",
+          "url": "https://www.afaqs.com/news/brands/kwality-walls-india-to-acquire-637-stake-in-go-zero-12916848"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/kwality-walls-to-acquire-637-stake-in-go-zero-for-rs-430-cr-eyes-full-buyout"
+        }
+      ]
+    },
+    {
+      "id": "skillmatics-600cr",
+      "category": "startups",
+      "title": "Skillmatics raises ₹600 crore led by Premji Invest",
+      "scene": "money-in",
+      "labels": [
+        "₹600 cr",
+        "~$65 mn",
+        "Premji Invest"
+      ],
+      "simple": "Educational games maker Skillmatics raised about ₹600 crore (roughly $65 million) in a round led by Premji Invest, with Asiana Fund and Sofina also taking part. The company plans new product categories and a bigger presence in the US, India and the UK.",
+      "remember": "A toy company that learned that kids' homework can be a game, and investors now agree.",
+      "why": "Indian brands built for global markets are now winning big cheques.",
+      "details": [
+        "The round mixes new money and existing investors selling shares, so only part is fresh capital.",
+        "Valuation was not disclosed."
+      ],
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/toys-games-brand-skillmatics-raises-rs-600-cr-funding-premji-invest"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/toy-maker-skillmatics-raises-₹600-cr-from-premji-invest-sofina/"
+        }
+      ]
+    },
+    {
+      "id": "navi-100m",
+      "category": "startups",
+      "title": "Navi raises $100 million from Elevation and Prosus",
+      "scene": "money-in",
+      "labels": [
+        "$100 mn",
+        "Series B",
+        "Elevation Capital"
+      ],
+      "simple": "Sachin Bansal's fintech Navi raised $100 million in a Series B round led by Elevation Capital, with Prosus joining. This follows another $100 million from Prosus in August 2026, so announced institutional funding is about $200 million.",
+      "remember": "Navi got a second helping from investors, and one new chef joined the board.",
+      "why": "Fintech funding is picking up again, which matters for jobs and competition in digital lending.",
+      "details": [
+        "Elevation Capital will join Navi's board.",
+        "Reports said Navi sought a $2 billion valuation; the earlier round was reportedly near $1.3 billion."
+      ],
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/navi-raises-additional-usd-100m-from-elevation-capital-prosus"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/sachin-bansals-navi-bags-100-mn-from-elevation-capital-prosus/"
+        }
+      ]
+    },
+    {
+      "id": "funding-week-253",
+      "category": "startups",
+      "title": "Startup funding cooled to about $253 million last week",
+      "scene": "money-in",
+      "labels": [
+        "$253.1 mn",
+        "−38% week",
+        "14-18 Dec"
+      ],
+      "simple": "Inc42 reports Indian startups raised about $253.1 million between 14 and 18 December, around 38% lower than the previous week's total. Skillmatics' $65 million round was the largest.",
+      "remember": "After a big shopping week, the wallet takes a nap.",
+      "why": "Weekly funding totals show whether new startup jobs and growth plans are likely to continue.",
+      "details": [
+        "Other trackers show different totals because they count different dates and deal types.",
+        "The previous week was about $410 million per Inc42."
+      ],
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/"
+        }
+      ]
+    },
+    {
+      "id": "quick-commerce-gap",
+      "category": "startups",
+      "title": "Blinkit makes money while rivals still lose on each order",
+      "scene": "delivery-race",
+      "labels": [
+        "Blinkit +₹184 cr",
+        "Instamart −₹895 cr",
+        "Zepto IPO on hold"
+      ],
+      "simple": "Reports say Blinkit turned adjusted EBITDA-positive (profit before some costs) at +₹184 crore in July-September 2026, while Swiggy's Instamart posted an adjusted EBITDA loss of ₹895 crore in the same period. One analysis says Zepto has reportedly put its IPO on hold.",
+      "remember": "In the 10-minute race, one runner is earning prize money while the others are still paying for shoes.",
+      "why": "Profit and loss per order decides which delivery apps survive, and it shapes brand ad budgets on them.",
+      "details": [
+        "Per-order loss figures from an analysis of Zepto's IPO filings are estimates.",
+        "Market share estimates vary by source."
+      ],
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/features/quick-commerce-in-2026-a-tale-of-two-balance-sheets/"
+        },
+        {
+          "name": "Bharat Samachar",
+          "url": "https://bharatsamachar.com/corporate-india/quick-commerce-profitability-india/"
+        }
+      ]
+    },
+    {
+      "id": "indigo-azure-outage",
+      "category": "tech",
+      "title": "One cloud outage grounded about 270 IndiGo flights",
+      "scene": "phone",
+      "labels": [
+        "Azure outage",
+        "~270 cancelled",
+        "~12% flights"
+      ],
+      "simple": "On 14 December a Microsoft Azure (cloud computing) outage hit IndiGo's booking and check-in systems. The airline cancelled roughly 250-290 flights, about 12% of its schedule, then restored systems. It offered full refunds or free rescheduling.",
+      "remember": "The planes were fine; the app that tells them where to go lost its signal.",
+      "why": "Companies running on one cloud provider can be stopped by one outage, a lesson for every tech-led brand.",
+      "details": [
+        "Counts vary by source (about 250 to 287).",
+        "One report said 51,264 passengers were affected.",
+        "Cirium data reportedly showed only 24.8% of flights left on time that day."
+      ],
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/microsoft-azure-outage-disrupts-270-indigo-flights"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/indigo-restores-systems-after-microsoft-azure-outage-around-12-of-flights-cancelled/"
+        }
+      ]
+    },
+    {
+      "id": "navi-mumbai-flights",
+      "category": "brands",
+      "title": "IndiGo and Air India group to move 12 international flights to Navi Mumbai airport",
+      "scene": "launch",
+      "labels": [
+        "Navi Mumbai",
+        "12 intl flights",
+        "Dec 2026"
+      ],
+      "simple": "IndiGo and the Air India Group plan to shift 12 international flights to Navi Mumbai International Airport from December 2026, a headline from Swarajya reported.",
+      "remember": "Mumbai just got a second front door for flights.",
+      "why": "A new airport can cut crowding and open new routes for travellers and cargo.",
+      "details": [
+        "I only saw the headline, so check the details on the exact routes and dates."
+      ],
+      "sources": [
+        {
+          "name": "Swarajya",
+          "url": "https://swarajyamag.com/news-brief/indigo-and-air-india-group-to-shift-12-international-flights-to-navi-mumbai-airport-from-december-2026"
+        }
+      ]
+    },
+    {
+      "id": "telecom-tariff-talk",
+      "category": "tech",
+      "title": "Analysts expect a 12-15% mobile tariff rise in 2027",
+      "scene": "phone",
+      "labels": [
+        "12-15% hike?",
+        "Jio Airtel Vi",
+        "Not announced"
+      ],
+      "simple": "Brokerage Equirus Securities expects Jio, Airtel and Vodafone Idea to raise mobile tariffs by 12-15% in 2027. As of 23 December, no operator has formally announced a hike.",
+      "remember": "A prediction, not a price tag: nobody has changed the recharge amount yet.",
+      "why": "Higher tariffs raise telecom earnings per user, and cost every phone user more.",
+      "details": [
+        "Another site claims a December 2026 hike plan, which conflicts with the 2027 timing, so treat timing as unconfirmed.",
+        "Airtel reportedly raised its 84-day plan from ₹859 to ₹899."
+      ],
+      "sources": [
+        {
+          "name": "Sentinel Assam",
+          "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/jio-airtel-and-vodafone-idea-may-raise-recharge-tariffs-by-1215-in-2027"
+        },
+        {
+          "name": "India Observers",
+          "url": "https://indiaobservers.com/jio-airtel-vi-recharge-plan-changes"
+        }
+      ]
+    },
+    {
+      "id": "ev-sales-3-lakh",
+      "category": "economy",
+      "title": "India's electric car sales pass 3 lakh in a year for the first time",
+      "scene": "factory",
+      "labels": [
+        "3,04,701 EVs",
+        "Tata ~40%",
+        "Mahindra 69,660"
+      ],
+      "simple": "Autocar India's analysis of Vahan registration data says electric passenger vehicles passed 3 lakh units in a calendar year for the first time, at 3,04,701 between 1 January and 9 November 2026. Tata had about 40% share and Mahindra 69,660 units.",
+      "remember": "EVs have stopped being the quiet kid and are now crowding the school bus.",
+      "why": "More EVs change demand for batteries, charging and oil imports.",
+      "details": [
+        "Maruti's e-Vitara sold 12,390 units, about 4% share.",
+        "Data runs only to 9 November."
+      ],
+      "sources": [
+        {
+          "name": "Autocar India",
+          "url": "https://www.autocarindia.com/car-news/annual-ev-sales-cross-3-lakh-mark-for-the-first-time-in-2026-441297"
+        }
+      ]
+    },
+    {
+      "id": "startup-layoffs-4300",
+      "category": "startups",
+      "title": "Indian startups cut over 4,300 jobs in 2026",
+      "scene": "money-out",
+      "labels": [
+        "4,300+ jobs",
+        "17 startups",
+        "Instamart −340"
+      ],
+      "simple": "Inc42 counts 17 Indian startups that laid off over 4,300 people in 2026, with Livspace the biggest at 1,000. Swiggy's Instamart unit cut about 340 jobs in late November.",
+      "remember": "Funding goes up and down like a lift, and teams ride it with it.",
+      "why": "Shows why careers in startups need a skills plan and savings.",
+      "details": [
+        "Another report says tech layoffs put over 18,000 jobs at risk in India, including AI-linked restructuring.",
+        "Spinny cut 50-60 tech jobs ahead of its IPO on 2 December."
+      ],
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/flipkarts-year-of-reset-layoffs-in-2026-more/"
+        },
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/technology/news/story/tech-layoffs-in-india-in-2026-ai-push-and-restructuring-have-put-over-18000-jobs-at-risk-571087-2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "nykaa-waali-shaadi",
+      "category": "brands",
+      "title": "Nykaa's wedding campaign celebrates the bridal sisterhood",
+      "scene": "campaign",
+      "labels": [
+        "Nykaa Waali Shaadi",
+        "Season 2",
+        "Till 31 Dec"
+      ],
+      "simple": "Nykaa's 'Nykaa Waali Shaadi' campaign celebrates the friendships around a wedding. Terms for Season 2 list a campaign period of 15 October to 31 December 2026, where selected brides may get a chance to be featured.",
+      "remember": "The bride is the star, but her girl gang runs the show.",
+      "why": "Wedding season is a huge beauty-spending moment, and Nykaa turns it into content.",
+      "details": [
+        "Selection is not guaranteed by entry, per the terms.",
+        "Check Nykaa's official page for the exact benefits."
+      ],
+      "sources": [
+        {
+          "name": "afaqs",
+          "url": "https://www.afaqs.com/news/mktg/nykaa-celebrates-wedding-sisterhood-in-nykaa-waali-shaadi-campaign-12868383"
+        },
+        {
+          "name": "Nykaa",
+          "url": "https://www.nykaa.com/nykaa-wali-shaadi-t-and-c/lp"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What does 'Secondary sale' mean in a funding round?",
+      "options": [
+        "The company prints new shares",
+        "Existing shareholders sell shares to new investors",
+        "A sale of old inventory",
+        "A second round of layoffs"
+      ],
+      "answer": 1,
+      "explain": "In a secondary sale, existing shareholders sell their shares, so the company gets no new money from that part."
+    },
+    {
+      "q": "Carlsberg India's IPO was subscribed about how many times?",
+      "options": [
+        "6.5x",
+        "16x",
+        "64.75x",
+        "647x"
+      ],
+      "answer": 2,
+      "explain": "It was booked about 64.75 times, meaning demand was far greater than the shares offered."
+    },
+    {
+      "q": "Which company agreed to buy 63.67% of Go Zero?",
+      "options": [
+        "Bisleri",
+        "Kwality Wall's (India)",
+        "Nykaa",
+        "Pernod Ricard"
+      ],
+      "answer": 1,
+      "explain": "Kwality Wall's agreed to pay ₹429.75 crore for the stake in SKKY Desserts, which owns Go Zero."
+    },
+    {
+      "q": "What caused IndiGo's mass cancellations on 14 December?",
+      "options": [
+        "A pilots' strike",
+        "Fog",
+        "A Microsoft Azure cloud outage",
+        "A fuel shortage"
+      ],
+      "answer": 2,
+      "explain": "An Azure outage hit IndiGo's booking and check-in systems."
+    },
+    {
+      "q": "Hero Honda's famous slogan said 'Fill it, shut it, ...'?",
+      "options": [
+        "Race it",
+        "Forget it",
+        "Sell it",
+        "Wash it"
+      ],
+      "answer": 1,
+      "explain": "'Fill it – Shut it – Forget it' sold the idea of a fuel-efficient bike you never worry about."
+    }
+  ]
+}

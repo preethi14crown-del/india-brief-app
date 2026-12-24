@@ -1189,5 +1189,55 @@
         "url": "https://en.wikipedia.org/wiki/Rooh_Afza"
       }
     ]
+  },
+  {
+    "id": "hero-honda",
+    "name": "Hero Honda",
+    "era": "1984 – today",
+    "tagline": "Fill it, shut it, forget it: the bike that put India on two wheels.",
+    "added": "2026-12-24",
+    "acts": [
+      {
+        "title": "The situation",
+        "scene": "factory",
+        "labels": [
+          "1984"
+        ],
+        "text": "In the early 1980s most Indians commuted by cycle, scooter or bus. Hero Group and Japan's Honda formed a joint venture in 1984 to make fuel-efficient motorcycles in India."
+      },
+      {
+        "title": "The big idea",
+        "scene": "idea",
+        "labels": [
+          "Efficiency"
+        ],
+        "text": "Instead of selling speed, the company sold reliability and low fuel use. Its slogan 'Fill it, shut it, forget it' promised a bike you could ride without worry."
+      },
+      {
+        "title": "What happened",
+        "scene": "market-up",
+        "labels": [
+          "Splendor",
+          "Mass market"
+        ],
+        "text": "Models like the CD100 and later the Splendor became household names, and Hero Honda grew into one of the largest two-wheeler makers in the world."
+      },
+      {
+        "title": "The lesson",
+        "scene": "campaign",
+        "labels": [
+          "Simple promise"
+        ],
+        "text": "The partners later parted ways around 2010-2011 and the Indian side became Hero MotoCorp, but the brand's simple promise had already built huge trust."
+      }
+    ],
+    "lesson": "A simple, believable promise about what customers care about most (here, mileage and reliability) can beat flashy features.",
+    "steal": "Pick one thing your product does best and say it in a sentence a child could repeat.",
+    "sources": [
+      {
+        "name": "Wikipedia: Hero MotoCorp",
+        "url": "https://en.wikipedia.org/wiki/Hero_MotoCorp"
+      }
+    ]
   }
 ]
