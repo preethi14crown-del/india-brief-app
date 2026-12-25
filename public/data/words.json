@@ -388,5 +388,17 @@
     "simple": "When existing shareholders sell their shares to new investors, so the company itself receives no new money from that part. A primary sale is when the company issues new shares and gets the cash.",
     "example": "You sell your old phone to a friend: the phone maker gets nothing. That is secondary. If the maker sells a new phone, that is primary.",
     "whyNow": "Skillmatics' ₹600 crore round and Kwality Wall's deal for Go Zero both mix primary and secondary parts."
+  },
+  {
+    "id": "post-money-valuation",
+    "word": "Post-money valuation",
+    "scene": "money-in",
+    "labels": [
+      "Pre + new money"
+    ],
+    "added": "2026-12-25",
+    "simple": "What a company is worth right after a new investment: its value before the money (pre-money) plus the new money added.",
+    "example": "If your pizza stall is worth ₹10 and a friend adds ₹2, it is worth ₹12 afterwards. That ₹12 is the post-money value.",
+    "whyNow": "Traya's ₹500 crore round was reported at about ₹3,000–3,200 crore post-money."
   }
 ]

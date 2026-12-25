@@ -1239,5 +1239,57 @@
         "url": "https://en.wikipedia.org/wiki/Hero_MotoCorp"
       }
     ]
+  },
+  {
+    "id": "hindustan-ambassador",
+    "name": "Hindustan Ambassador",
+    "era": "1958 – 2014",
+    "tagline": "The rounded 'king of Indian roads'.",
+    "added": "2026-12-25",
+    "acts": [
+      {
+        "title": "The situation",
+        "scene": "factory",
+        "labels": [
+          "1958",
+          "Uttarpara"
+        ],
+        "text": "Hindustan Motors began making the Ambassador in 1958 at its plant in Uttarpara, West Bengal. It was based on the British Morris Oxford Series III."
+      },
+      {
+        "title": "The big idea",
+        "scene": "idea",
+        "labels": [
+          "Tough",
+          "Roomy"
+        ],
+        "text": "Instead of redesigning every few years, the company kept a sturdy, roomy car that Indian roads and mechanics understood well."
+      },
+      {
+        "title": "What happened",
+        "scene": "market-up",
+        "labels": [
+          "Govt car",
+          "Taxi"
+        ],
+        "text": "It became a favourite for government officials and for taxis across the country, and for decades there were few rivals."
+      },
+      {
+        "title": "The lesson",
+        "scene": "market-down",
+        "labels": [
+          "Ended 2014"
+        ],
+        "text": "When Indians got newer, more fuel-efficient cars from rivals, the old design fell behind. Production stopped in 2014."
+      }
+    ],
+    "lesson": "Being loved is not enough: if the product never changes while customers' needs do, even a king can lose the road.",
+    "steal": "Every year, ask what a new rival is offering and update your own skills or project before someone else does.",
+    "sources": [
+      {
+        "name": "Wikipedia: Hindustan Ambassador",
+        "url": "https://en.wikipedia.org/wiki/Hindustan_Ambassador"
+      }
+    ]
   }
 ]

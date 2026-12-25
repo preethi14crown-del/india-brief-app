@@ -1,0 +1,496 @@
+{
+  "date": "2026-12-25",
+  "summary": [
+    "Sensex and Nifty fell ahead of Christmas, while the RBI bulletin showed 7.9% growth but inflation above 6%.",
+    "IPO news was busy: Acko filed its draft papers, SEBI relaxed SME IPO rules and Sagar Defence started slowly.",
+    "Traya raised ₹500 crore, Nike joined Myntra's fast delivery and India may open airport slots to new airlines."
+  ],
+  "marketMood": {
+    "mood": "down",
+    "text": "Sensex closed at 82,179, down 786 points; Nifty 50 at 25,280, down about 0.96% (close of 24 Dec)."
+  },
+  "featuredLegend": "hindustan-ambassador",
+  "featuredWord": "post-money-valuation",
+  "stories": [
+    {
+      "id": "markets-xmas-eve-fall",
+      "category": "markets",
+      "title": "Sensex and Nifty slip ahead of Christmas",
+      "scene": "market-down",
+      "labels": [
+        "Sensex −786",
+        "Nifty 25,280",
+        "IT, FMCG −2%"
+      ],
+      "simple": "Indian shares ended lower on Thursday 24 December. The Sensex (index of 30 big BSE companies) fell 786 points, about 0.95%, to 82,179. The Nifty 50 (NSE's index of 50 big firms) lost about 0.96% to 25,280.",
+      "remember": "Like a class where half the students are already on holiday and the rest get nervous: low crowd, big mood swings.",
+      "why": "Falling shares can dent the savings of mutual fund investors and make companies think twice about launching IPOs.",
+      "details": [
+        "Reports tied the fall to worries about US interest rates, high bond yields and a thin holiday mood among foreign investors.",
+        "Nifty IT, FMCG, Auto and Realty fell the most; Nifty Bank fell the least."
+      ],
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/markets/news/stock-market-live-december-24-nse-bse-sensex-today-nifty50-gift-nifty-carlsberg-india-ipo-listing-today-126122400079_1.html"
+        },
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/market-news/closing-bell-24-december-2026-sensex-and-nifty-50-tumble-ahead-of-christmas-close-in-negative-territory/"
+        }
+      ]
+    },
+    {
+      "id": "rbi-bulletin-growth",
+      "category": "economy",
+      "title": "RBI bulletin: economy strong, but prices are stubborn",
+      "scene": "bank",
+      "labels": [
+        "GDP 7.9%",
+        "RBI Bulletin",
+        "Repo 6.00%"
+      ],
+      "simple": "The RBI's December bulletin, released on 24 December, says the economy is resilient. Real GDP (growth after removing price rises) grew 7.9% in the July–September quarter, and early signs for the next quarter look good too.",
+      "remember": "A student topping the exam but whose canteen bill keeps rising: great marks, uncomfortable pocket.",
+      "why": "Strong growth is good for jobs and hiring, but sticky prices keep interest rates high, so loans stay costly.",
+      "details": [
+        "Reports say the Monetary Policy Committee has raised the repo rate (the rate at which banks borrow from the RBI) to 6.00%, with a 50 basis point hike.",
+        "The bulletin reflects RBI staff views, not necessarily the RBI's official view."
+      ],
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/amp/economy/news/inflation-risks-deepen-but-indian-economy-remains-resilient-rbi-bulletin-126122401038_1.html"
+        },
+        {
+          "name": "ANI",
+          "url": "https://www.aninews.in/news/business/indian-economy-remains-resilient-in-q3-but-inflationary-pressures-becoming-broad-based-rbi-bulletin20261224192038/"
+        }
+      ]
+    },
+    {
+      "id": "cpi-above-6",
+      "category": "economy",
+      "title": "Retail inflation tops 6% for a second month",
+      "scene": "bank",
+      "labels": [
+        "CPI 6.17%",
+        "Food 9.04%",
+        "Above RBI limit"
+      ],
+      "simple": "Retail inflation (CPI, how fast everyday prices rise) was 6.17% in November. That is above the RBI's 6% upper comfort limit for the second month in a row. Food prices, up 9.04%, did most of the damage.",
+      "remember": "Your thali costs 9% more than last year, but your pocket money did not get the memo.",
+      "why": "Higher food prices cut what families can spend on brands, and they make rate cuts less likely.",
+      "details": [
+        "The RBI says price pressure is spreading to more items, not just food.",
+        "Households also now expect higher inflation a year from now, per the bulletin."
+      ],
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/amp/economy/news/inflation-risks-deepen-but-indian-economy-remains-resilient-rbi-bulletin-126122401038_1.html"
+        },
+        {
+          "name": "Nation Press",
+          "url": "https://www.nationpress.com/national/rbi-bulletin-growth-strong-inflation-sticky"
+        }
+      ]
+    },
+    {
+      "id": "rupee-firm-trade-gap",
+      "category": "economy",
+      "title": "Rupee stays firm, but the trade gap has nearly doubled",
+      "scene": "oil-global",
+      "labels": [
+        "Rupee firm",
+        "Oil lower",
+        "Trade gap ×2"
+      ],
+      "simple": "The RBI bulletin says the rupee gained in November and stayed firm in early December. It credits cheaper crude oil, foreign investors returning, and RBI's own steps. But the trade deficit (imports minus exports) nearly doubled because of gold and oil imports.",
+      "remember": "Like a shopkeeper who sells more but also buys much more stock: busy, but the cash box is watched closely.",
+      "why": "A firm rupee keeps imports like fuel and phones cheaper, but a big trade gap is a worry for the future.",
+      "details": [
+        "Exports were described as strong.",
+        "The figures come from the RBI bulletin as reported by the media."
+      ],
+      "sources": [
+        {
+          "name": "The Hawk",
+          "url": "https://www.thehawk.in/news/economy-and-business/indias-economy-still-resilient-external-sector-gaining-strength-rbi-bulletin"
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/amp/economy/news/inflation-risks-deepen-but-indian-economy-remains-resilient-rbi-bulletin-126122401038_1.html"
+        }
+      ]
+    },
+    {
+      "id": "acko-drhp",
+      "category": "startups",
+      "title": "Digital insurer Acko files for an IPO",
+      "scene": "ipo",
+      "labels": [
+        "Acko",
+        "₹1,250 cr fresh",
+        "SEBI DRHP"
+      ],
+      "simple": "Acko, the digital insurance startup, filed its DRHP (draft red herring prospectus, the draft IPO papers) with SEBI on 22 December. It plans a fresh issue of up to ₹1,250 crore plus an offer for sale of up to 1.9 crore shares by existing investors.",
+      "remember": "It is like a startup posting its report card on the school notice board before the big exam.",
+      "why": "If listed, Acko would join the wave of new-age companies on the stock market, and insurance startups get more attention.",
+      "details": [
+        "Some media put the total near ₹3,000 crore; that is a press estimate, not the filed number.",
+        "Reports say ₹800 crore of the fresh issue would go into its general and life insurance units.",
+        "FY26 net loss narrowed about 30% to ₹225.9 crore."
+      ],
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/amazon-backed-acko-files-drhp-for-₹1250-cr-fresh-issue/"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/acko-files-draft-papers-for-ipo-with-rs-1250-crore-fresh-issue"
+        },
+        {
+          "name": "Business Today",
+          "url": "https://businesstoday.in/markets/ipo-corner/story/acko-files-drhp-with-sebi-to-launch-ipo-eyes-rs-1250-crore-fresh-issue-574910-2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "sebi-sme-ipo",
+      "category": "policy",
+      "title": "SEBI changes the rules for small-company IPOs",
+      "scene": "regulator",
+      "labels": [
+        "SME IPO",
+        "Min ₹1 lakh",
+        "500 allottees"
+      ],
+      "simple": "Reports say SEBI cleared a big overhaul of SME IPOs (IPOs of small companies) on 22 December. The minimum application is halved to ₹1 lakh from ₹2 lakh, and a minimum of 500 allottees is needed, up from 200.",
+      "remember": "Think of a small-town fair: the entry ticket gets cheaper, but the organisers must now invite more people.",
+      "why": "Smaller tickets let more everyday investors in, and more allottees may make trading easier.",
+      "details": [
+        "Reports also say single-share trading will be allowed.",
+        "The details come from press reports; the notified SEBI rules should be checked for the effective date."
+      ],
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/sebi-halves-minimum-sme-ipo-application-size-to-₹1-lakh/"
+        },
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/markets/ipo-corner/story/sebi-cuts-sme-ipo-minimum-investment-from-rs2-lakh-to-rs1-lakh-allows-single-share-trading-575129-2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "sagar-defence-ipo-weak",
+      "category": "markets",
+      "title": "Sagar Defence's ₹3,409 crore IPO starts slowly",
+      "scene": "ipo",
+      "labels": [
+        "Sagar Defence",
+        "₹3,409 cr",
+        "Day 1: ~0.1x"
+      ],
+      "simple": "Sagar Defence Engineering's IPO is an offer for sale (existing shareholders sell, so the company gets no money). On day one it was subscribed only about 0.09 to 0.11 times, meaning bids covered a tiny part of the shares on offer.",
+      "remember": "Like opening a huge restaurant and having only a few tables filled on day one; the weekend rush may still come.",
+      "why": "Weak early demand can hint at investor caution on big, pricey IPOs, but big institutions often bid on the last day.",
+      "details": [
+        "The IPO ran 22–24 December; allotment is slated for 28 December and listing on 30 December.",
+        "The issue reportedly raised ₹1,508 crore from anchor investors (big institutions who invest a day before).",
+        "Final subscription numbers were not available when this was written."
+      ],
+      "sources": [
+        {
+          "name": "Groww",
+          "url": "https://groww.in/blog/sagar-defence-engineering-ipo-day-1-subscription-status-timeline-and-key-issue-details"
+        },
+        {
+          "name": "News24",
+          "url": "https://news24online.com/business/ipo/sagar-defence-engineering-raises-1508-crore-anchor/965142/"
+        }
+      ]
+    },
+    {
+      "id": "shriram-food-ipo",
+      "category": "markets",
+      "title": "Shriram Food Industry's ₹150 crore IPO opens 28 December",
+      "scene": "ipo",
+      "labels": [
+        "Shriram Food",
+        "₹52–57 band",
+        "Opens 28 Dec"
+      ],
+      "simple": "Shriram Food Industry will open a mainboard IPO of about ₹150 crore on 28 December. The price band (range in which you can bid) is ₹52 to ₹57 per share. It is a mix of fresh shares and an offer for sale.",
+      "remember": "A small snack stall joining the big food court: little bag, big dreams.",
+      "why": "Small IPOs like this let investors back smaller brands, but they are riskier than big names.",
+      "details": [
+        "The issue closes on 30 December, with allotment on 31 December.",
+        "Sources disagree on the lot size (260 vs 105 shares), so check the final prospectus."
+      ],
+      "sources": [
+        {
+          "name": "Groww",
+          "url": "https://groww.in/blog/shriram-food-industry-ipo-to-open-on-december-28-2026"
+        },
+        {
+          "name": "Chittorgarh",
+          "url": "https://www.chittorgarh.com/ipo/shriram-food-industry-ipo/2613/"
+        }
+      ]
+    },
+    {
+      "id": "traya-series-c",
+      "category": "startups",
+      "title": "Hair-health brand Traya raises ₹500 crore",
+      "scene": "money-in",
+      "labels": [
+        "Traya",
+        "₹500 cr",
+        "Verlinvest"
+      ],
+      "simple": "Traya, a hair-care and hair-health brand, raised about ₹500 crore (around $54 million) in a Series C round (a later-stage funding round) led by Belgian investor Verlinvest. The money will go into offline centres, research and going global.",
+      "remember": "A hair-fall brand growing roots in real shops, not just on your phone.",
+      "why": "It shows D2C (direct-to-consumer) brands are opening physical stores to keep growing.",
+      "details": [
+        "Inc42 reports ₹150 crore is fresh money and ₹350 crore buys shares from existing holders.",
+        "Reports put the valuation at roughly ₹3,000–3,200 crore.",
+        "Traya says it has served over 2 million customers."
+      ],
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/hair-health-startup-traya-raises-rs-500-cr-from-verlinvest"
+        },
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/news/traya-raises-54-mn-from-verlinvest-in-series-c-round-12936072"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/update-exclusive-traya-raises-₹500-cr-from-verlinvest/"
+        }
+      ]
+    },
+    {
+      "id": "hocco-sofina-talks",
+      "category": "brands",
+      "title": "Ice-cream brand Hocco reportedly in talks with Sofina",
+      "scene": "handshake",
+      "labels": [
+        "Hocco",
+        "Sofina",
+        "~₹4,500 cr value"
+      ],
+      "simple": "Reports say Sofina is the frontrunner to buy a minority stake in ice-cream brand Hocco at a valuation near ₹4,500 crore. Talks are still on and no deal has been signed. Hocco is reportedly looking to raise ₹400–500 crore.",
+      "remember": "Several investors are queuing for the last scoop, but nobody has paid the bill yet.",
+      "why": "If it closes, it shows investors still love Indian food and ice-cream brands.",
+      "details": [
+        "ChrysCapital and Investcorp were also reported as final bidders.",
+        "These are unconfirmed reports; neither Sofina nor Hocco has confirmed a deal."
+      ],
+      "sources": [
+        {
+          "name": "Lapaas Voice",
+          "url": "https://lapaasvoice.com/hocco-eyes-%E2%82%B94500-crore-valuation-as-sofina-leads-minority-stake-talks/"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2025/09/hocco-secures-rs-115-cr-in-funding-at-rs-2-000-cr-sauce-vc"
+        }
+      ]
+    },
+    {
+      "id": "aviation-slot-rules",
+      "category": "policy",
+      "title": "India weighs giving new airlines a share of airport slots",
+      "scene": "regulator",
+      "labels": [
+        "New airlines",
+        "5% of slots",
+        "IndiGo, Air India"
+      ],
+      "simple": "Reuters-sourced reports say India is considering easing rules to help new airlines compete. A proposal would let new carriers hold up to 5% of an airport's declared slots (permission to take off or land at a time), and may trim peak-hour slots of existing airlines.",
+      "remember": "Like a busy road where the traffic police want to keep a few lanes for newcomers.",
+      "why": "More airlines could mean more choice and lower fares, though it would pressure the two giants that control most flying.",
+      "details": [
+        "The two big groups handle nearly 90% of domestic air traffic, per the report.",
+        "This is a proposal, not a final rule."
+      ],
+      "sources": [
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/bt-tv/market-today/video/india-weighs-easing-aviation-rules-to-encourage-new-airlines-and-boost-competition-reuters-report-575555-2026-12-24"
+        },
+        {
+          "name": "Khaleej Times",
+          "url": "https://www.khaleejtimes.com/asia/india-easing-airport-slot-rules-airlines-adani-entry"
+        }
+      ]
+    },
+    {
+      "id": "nike-myntra-mnow",
+      "category": "brands",
+      "title": "Nike makes its debut on Myntra's 30-minute delivery",
+      "scene": "campaign",
+      "labels": [
+        "Nike",
+        "Myntra M-Now",
+        "30-minute delivery"
+      ],
+      "simple": "Nike and Myntra's M-Now (its fast delivery service) ran an outdoor campaign called 'A New Personal Best'. In Mumbai a bus carried a Nike Swoosh made of real shoeboxes, and in Delhi digital billboards used stopwatch themes.",
+      "remember": "A sneaker ad where the shoes arrive faster than your excuse for skipping the gym.",
+      "why": "Quick commerce is moving beyond groceries into fashion, and big brands want to be on those apps.",
+      "details": [
+        "It is Nike's first campaign on M-Now.",
+        "The bus line reads 'Find a higher spot to see the message'."
+      ],
+      "sources": [
+        {
+          "name": "afaqs",
+          "url": "https://afaqs.com/news/mktg/nike-marks-its-debut-on-myntras-m-now-with-an-outdoor-campaign-12937338"
+        }
+      ]
+    },
+    {
+      "id": "taco-bell-diljit",
+      "category": "brands",
+      "title": "Taco Bell swaps tacos between India and the US",
+      "scene": "campaign",
+      "labels": [
+        "Taco Bell",
+        "Diljit Dosanjh",
+        "Cheesy Double Decker"
+      ],
+      "simple": "Taco Bell ran a Global Taco Exchange with singer-actor Diljit Dosanjh as its face. India got the US Cheesy Double Decker Taco from 10 December, picked by fan votes, while the US gets India's Butter Chicken Chalupa.",
+      "remember": "Like exchanging lunchboxes with a pen-pal across the ocean.",
+      "why": "It shows global brands use Indian flavours, and Indian stars, to win fans abroad.",
+      "details": [
+        "One report gave ₹149 for the vegetarian version.",
+        "Most coverage comes from Taco Bell's own announcements."
+      ],
+      "sources": [
+        {
+          "name": "afaqs",
+          "url": "https://www.afaqs.com/news/mktg/diljit-dosanjh-joins-taco-bell-for-india-us-taco-exchange-12865500"
+        },
+        {
+          "name": "Outlook Business",
+          "url": "https://www.outlookbusiness.com/spotlight/pr-wire/diljit-dosanjh-joins-taco-bells-global-taco-exchange-as-the-cheesy-double-decker-taco-comes-to-india"
+        }
+      ]
+    },
+    {
+      "id": "png-sargam",
+      "category": "brands",
+      "title": "PNG Jewellers turns jewellery into music",
+      "scene": "tv",
+      "labels": [
+        "PNG Jewellers",
+        "Khushiyon Ki Sargam",
+        "Saptam"
+      ],
+      "simple": "PNG Jewellers' digital festive campaign 'Khushiyon Ki Sargam' pairs six women artists, five instrumentalists and a vocalist, with its Saptam and Eiina collections. The seven musical notes link to the seven-piece Saptam idea.",
+      "remember": "Jewellery that sings: every necklace has its own note.",
+      "why": "Brands are using music and culture, not just discounts, to sell gold and diamond jewellery.",
+      "details": [
+        "It was covered by exchange4media on 16 December.",
+        "An afaqs piece on the same campaign is sponsored content."
+      ],
+      "sources": [
+        {
+          "name": "Exchange4media",
+          "url": "https://www.exchange4media.com/industry-briefing-news/png-jewellers-brings-together-six-artists-for-its-diwali-campaign-khushiyon-ki-sargam-161382.html"
+        }
+      ]
+    },
+    {
+      "id": "startup-funding-2026",
+      "category": "startups",
+      "title": "Fewer startup deals in 2026, but bigger cheques",
+      "scene": "money-in",
+      "labels": [
+        "Jan–Sep 2026",
+        "$10.3 bn",
+        "Deals −38%"
+      ],
+      "simple": "Tracxn data says Indian tech startups raised $10.3 billion in January–September 2026, up 7% from last year. But the number of funding rounds fell 38% to 1,134. Investors are writing fewer, bigger cheques.",
+      "remember": "Fewer people at the party, but each one brings a bigger gift.",
+      "why": "Early-stage founders may find it harder to raise, while strong later-stage companies get money.",
+      "details": [
+        "Seed-stage funding fell 37% to $698 million; early-stage rose 27% to $4.2 billion.",
+        "Other trackers such as Inc42 use different methods, so numbers differ."
+      ],
+      "sources": [
+        {
+          "name": "Outlook Business",
+          "url": "https://www.outlookbusiness.com/news/india-tech-funding-rises-7-to-103-billion-in-jan-sep-2026"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/09/indias-tech-cos-raise-usd-103b-in-2026-tracxn-report"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "By how much did the Sensex fall on 24 December?",
+      "options": [
+        "About 134 points",
+        "About 786 points",
+        "About 61 points",
+        "About 1,400 points"
+      ],
+      "answer": 1,
+      "explain": "The Sensex fell about 786 points, or 0.95%, to 82,179."
+    },
+    {
+      "q": "What was retail inflation (CPI) in November, per the RBI bulletin?",
+      "options": [
+        "4.2%",
+        "5.0%",
+        "6.17%",
+        "9.04%"
+      ],
+      "answer": 2,
+      "explain": "CPI was 6.17%; 9.04% was food inflation."
+    },
+    {
+      "q": "Under the SEBI SME IPO change, what is the new minimum application?",
+      "options": [
+        "₹25,000",
+        "₹1 lakh",
+        "₹2 lakh",
+        "₹5 lakh"
+      ],
+      "answer": 1,
+      "explain": "It was halved from ₹2 lakh to ₹1 lakh, per reports."
+    },
+    {
+      "q": "Which car, once the symbol of Indian roads, is today's Brand Legend?",
+      "options": [
+        "Maruti 800",
+        "Tata Nano",
+        "Hindustan Ambassador",
+        "Premier Padmini"
+      ],
+      "answer": 2,
+      "explain": "The Hindustan Ambassador, built from 1958 to 2014, is today's legend."
+    },
+    {
+      "q": "In Acko's IPO plan, what does the 'fresh issue' mean?",
+      "options": [
+        "Old shares sold by investors",
+        "New shares that bring money to the company",
+        "A discount for staff",
+        "A bond sale"
+      ],
+      "answer": 1,
+      "explain": "A fresh issue creates new shares, so the company gets the money; an offer for sale does not."
+    }
+  ]
+}
