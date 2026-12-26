@@ -400,5 +400,18 @@
     "simple": "What a company is worth right after a new investment: its value before the money (pre-money) plus the new money added.",
     "example": "If your pizza stall is worth ₹10 and a friend adds ₹2, it is worth ₹12 afterwards. That ₹12 is the post-money value.",
     "whyNow": "Traya's ₹500 crore round was reported at about ₹3,000–3,200 crore post-money."
+  },
+  {
+    "id": "dark-store",
+    "word": "Dark store",
+    "scene": "delivery-race",
+    "labels": [
+      "Online-only shop",
+      "10-min delivery"
+    ],
+    "added": "2026-12-26",
+    "simple": "A small warehouse in a neighbourhood that fulfils online orders only. Shoppers cannot walk in.",
+    "example": "It is like a kitchen with no dining hall: all the food goes out in boxes.",
+    "whyNow": "Quick-commerce apps raised fees this week and are still adding dark stores to deliver faster."
   }
 ]

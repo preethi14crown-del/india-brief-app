@@ -1291,5 +1291,57 @@
         "url": "https://en.wikipedia.org/wiki/Hindustan_Ambassador"
       }
     ]
+  },
+  {
+    "id": "boat",
+    "name": "boAt",
+    "era": "2016 – today",
+    "tagline": "The earphone brand that made audio cool and cheap for young India.",
+    "added": "2026-12-26",
+    "acts": [
+      {
+        "title": "The situation",
+        "scene": "factory",
+        "labels": [
+          "2016",
+          "Pricey audio"
+        ],
+        "text": "In the mid-2010s, good headphones and earphones were either costly global brands or cheap, flimsy ones. Young Indians wanted both style and a fair price."
+      },
+      {
+        "title": "The big idea",
+        "scene": "idea",
+        "labels": [
+          "Aman Gupta",
+          "Sameer Mehta"
+        ],
+        "text": "Aman Gupta and Sameer Mehta started boAt in 2016 under Imagine Marketing. They sold stylish, affordable audio gadgets, designed for young buyers and sold mostly online."
+      },
+      {
+        "title": "What happened",
+        "scene": "market-up",
+        "labels": [
+          "Online first",
+          "Youth buzz"
+        ],
+        "text": "boAt became one of India's best-known audio brands, helped by online marketplaces, colourful products and celebrity and cricket-linked marketing. Aman Gupta also became widely known as a judge on Shark Tank India."
+      },
+      {
+        "title": "The lesson",
+        "scene": "campaign",
+        "labels": [
+          "Know your buyer"
+        ],
+        "text": "boAt treated earphones as a fashion accessory for young people, not just a gadget. That brand feeling mattered as much as the specs."
+      }
+    ],
+    "lesson": "When you know exactly who you are selling to and make the product feel like their identity, you can beat bigger brands on attitude and price.",
+    "steal": "Pick one narrow group, such as college students, and design the look, price and online channel just for them before widening.",
+    "sources": [
+      {
+        "name": "Wikipedia: Boat (company)",
+        "url": "https://en.wikipedia.org/wiki/Boat_(company)"
+      }
+    ]
   }
 ]

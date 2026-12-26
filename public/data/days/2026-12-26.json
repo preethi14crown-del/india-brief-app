@@ -1,0 +1,584 @@
+{
+  "date": "2026-12-26",
+  "summary": [
+    "No Dalal Street trading on Christmas; the last close (24 Dec) was Sensex 82,179 and Nifty 25,280, both lower.",
+    "RBI officials warn inflation is entrenched above 6%, so more rate hikes may follow, while Parliament eased GST rules.",
+    "Quick-commerce apps raised fees, EV sales crossed 3 lakh and Candere launched a Shah Rukh Khan campaign."
+  ],
+  "marketMood": {
+    "mood": "down",
+    "text": "No trading on 25 Dec (Christmas). Last close 24 Dec: Sensex 82,179, down 786 points; Nifty 50 at 25,280, down about 0.96%. Markets reopen 28 Dec."
+  },
+  "featuredLegend": "boat",
+  "featuredWord": "dark-store",
+  "stories": [
+    {
+      "id": "mkt-holiday-pause",
+      "category": "markets",
+      "title": "Dalal Street takes a Christmas break",
+      "scene": "market-down",
+      "labels": [
+        "No trading 25 Dec",
+        "Sensex 82,179",
+        "Back 28 Dec"
+      ],
+      "simple": "NSE and BSE were closed on Friday 25 December for Christmas, so there was no new Sensex or Nifty close. The last close was Thursday 24 December: Sensex 82,179 (down 786 points) and Nifty 50 at 25,280 (down about 0.96%). Trading restarts on Monday 28 December.",
+      "remember": "Like a shop shutting for the day right after a bad sales afternoon: customers must wait to see what the next morning brings.",
+      "why": "Investors carry Thursday's mood into Monday. Reports blamed the fall on higher global bond yields, a firm dollar and thin year-end trading.",
+      "details": [
+        "Reports said 42 of the 50 Nifty stocks fell on 24 December.",
+        "Nifty IT dropped about 2.4% that day, per one report.",
+        "Figures are from the 24 December close; sources differ slightly on the exact Nifty level."
+      ],
+      "sources": [
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/markets/stocks/story/stock-market-holiday-nse-bse-to-remain-closed-on-december-25-for-christmas-575580-2026-12-24"
+        },
+        {
+          "name": "Multibagg",
+          "url": "https://www.multibagg.ai/market-pulse/articles/nifty-sensex-christmas-market-fall"
+        }
+      ]
+    },
+    {
+      "id": "rbi-more-hikes-loom",
+      "category": "economy",
+      "title": "RBI officials warn: more rate hikes may come",
+      "scene": "bank",
+      "labels": [
+        "CPI 6.17%",
+        "Repo 6.00%",
+        "Food 9.04%"
+      ],
+      "simple": "The RBI's December bulletin says price rises are becoming \"entrenched and broad-based\", meaning they are spreading across many items, not just vegetables. Retail inflation was 6.17% in November, above the RBI's 6% upper limit for the second month. The repo rate (the rate at which banks borrow from the RBI) was raised by 0.50 percentage points to 6.00% in early December.",
+      "remember": "Inflation is like guests at a wedding: once they are everywhere, you cannot just ask one table to leave.",
+      "why": "If the RBI hikes more, home, car and business loans could get costlier, which slows spending and hiring.",
+      "details": [
+        "Food inflation was 9.04% in November, per reports.",
+        "The RBI expects inflation to stay above 6% in the December and March quarters before easing to about 5.8% in the June 2027 quarter.",
+        "Economists quoted in reports expect another 0.25 to 0.50 percentage points of hikes. That is a forecast, not a decision."
+      ],
+      "sources": [
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/india/story/more-rate-hikes-loom-as-rbi-officials-warn-inflation-is-becoming-entrenched-and-broad-based-575683-2026-12-25"
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/amp/economy/news/inflationary-pressures-becoming-entrenched-and-broad-based-rbi-bulletin-126122401264_1.html"
+        }
+      ]
+    },
+    {
+      "id": "rbi-minutes-no-cuts",
+      "category": "economy",
+      "title": "RBI minutes: no rate cuts anytime soon",
+      "scene": "bank",
+      "labels": [
+        "MPC minutes",
+        "5 vs 1 vote",
+        "Next: 3-5 Feb"
+      ],
+      "simple": "The minutes of the RBI's rate-setting committee (the MPC) came out on 18 December. They signal that rate cuts are off the table for now while inflation stays high. Five members backed the 0.50-point hike; one wanted 0.25.",
+      "remember": "Think of a parent saying \"no more ice cream until your fever drops\": the cut has to wait.",
+      "why": "Anyone hoping for cheaper EMIs should not expect relief before the next review.",
+      "details": [
+        "The next MPC meeting is on 3 to 5 February 2027, per reports.",
+        "The statement projected CPI inflation of 5.3% for 2026-27 and growth of 7.5%, per a search summary of the RBI release."
+      ],
+      "sources": [
+        {
+          "name": "All India Radio News",
+          "url": "https://newsonair.gov.in/rbi-minutes-signal-no-immediate-rate-cuts-amid-elevated-inflation/"
+        },
+        {
+          "name": "RBI press release",
+          "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64220"
+        }
+      ]
+    },
+    {
+      "id": "rupee-year-end-pressure",
+      "category": "global",
+      "title": "Rupee may stay weak at 92-94 per dollar",
+      "scene": "oil-global",
+      "labels": [
+        "₹92-94 / $",
+        "Brent ~$90",
+        "FPI mixed"
+      ],
+      "simple": "A Union Bank of India report says a strong dollar and year-end dollar demand from companies may keep the rupee in the 92 to 94 range. Oil is also costly, with Brent reported near $90 a barrel on 21 December. A weaker rupee makes imported oil more expensive.",
+      "remember": "A weak rupee is like a foreign-brand sneaker whose price tag quietly grows while you are not looking.",
+      "why": "Costlier oil and imports can push up petrol, travel and gadget prices, and hurt companies that borrow in dollars.",
+      "details": [
+        "Reports say RBI stepped in near ₹93 to slow the fall.",
+        "Foreign investor (FPI) flow reports conflict: one says ₹30,683 crore came in during December, another says exchange-traded shares saw heavy selling. Treat both as unverified."
+      ],
+      "sources": [
+        {
+          "name": "ANI",
+          "url": "https://www.aninews.in/news/business/strong-dollar-year-end-demand-may-keep-rupee-under-pressure-at-92-94-per-usd-ubi20261225074958/"
+        },
+        {
+          "name": "Univest",
+          "url": "https://univest.in/blogs/fpi-inflows-in-december-2026-reach-rs-30683-crore-sector-flows-primary-market-and-risks"
+        }
+      ]
+    },
+    {
+      "id": "gst-bills-lok-sabha",
+      "category": "policy",
+      "title": "Lok Sabha passes three GST bills to ease compliance",
+      "scene": "regulator",
+      "labels": [
+        "3 GST bills",
+        "Threshold ₹5 cr",
+        "Fewer penalties"
+      ],
+      "simple": "The Lok Sabha passed three GST amendment bills on 24 December. They aim to cut paperwork and fights with the tax department. Reports say they remove arrest powers, raise the threshold for criminal action to ₹5 crore, lower some penalties and speed up refunds.",
+      "remember": "It is like a school replacing detention for every small mistake with a polite reminder.",
+      "why": "Small traders and exporters could spend less time on notices and wait less for refunds.",
+      "details": [
+        "GST is the Goods and Services Tax, a single tax on most goods and services.",
+        "Details come from a news report of the debate; check the final Act for exact limits."
+      ],
+      "sources": [
+        {
+          "name": "Daily Prabhat",
+          "url": "https://www.dailyprabhat.com/lok-sabha-passes-three-gst-amendment-bills-to-ease-compliance-reduce-litigation-as-india-expands-global-market-access/"
+        }
+      ]
+    },
+    {
+      "id": "trade-deals-december",
+      "category": "policy",
+      "title": "India's December trade-deal spree",
+      "scene": "handshake",
+      "labels": [
+        "Canada CEPA",
+        "US interim deal",
+        "EU FTA"
+      ],
+      "simple": "Reports say India wrapped up talks for a trade pact with Canada on 12 December, announced an interim trade deal with the US on 15 December and signed a free trade agreement with the EU on 16 December. A free trade agreement lowers taxes on goods traded between countries. ICRA estimates the deals could add about $6.6 billion to exports.",
+      "remember": "Like opening three new shop doors on the same street in one week.",
+      "why": "Exporters of textiles, leather, food and gems could find it easier to sell abroad; importers and brands may get cheaper inputs.",
+      "details": [
+        "Sources disagree on some dates (one lists the EU deal as concluded in January 2026), so verify before quoting.",
+        "Each deal needs detailed schedules and phased rollout before the effect shows."
+      ],
+      "sources": [
+        {
+          "name": "Particle News",
+          "url": "https://particle.news/story/india-confirms-three-major-trade-deals-as-gst-reform-bills-and-corporate-legal-moves-reach"
+        },
+        {
+          "name": "Indian Trade Portal",
+          "url": "https://indiantradeportal.in/news.jsp?lang=0"
+        }
+      ]
+    },
+    {
+      "id": "quickcom-fee-hike",
+      "category": "startups",
+      "title": "Blinkit, Zepto, Instamart quietly raise fees",
+      "scene": "delivery-race",
+      "labels": [
+        "Handling fee up",
+        "Fewer discounts",
+        "3 apps, same move"
+      ],
+      "simple": "Reports from 23 December say Blinkit, Zepto and Swiggy Instamart raised handling charges and trimmed discounts at about the same time. Figures differ by outlet: Blinkit's fee reportedly went from ₹5 to ₹13-14 in some areas, while Instamart's rose to around ₹13.68.",
+      "remember": "The \"free\" popcorn at the cinema has started to have a price tag.",
+      "why": "After years of discount wars, apps are chasing profit. Brands selling on them may see fewer impulse buys.",
+      "details": [
+        "Blinkit reportedly had 2,751 dark stores and aims for 3,500 by March 2027, per a Rubix report cited by ETRetail.",
+        "A dark store is a small warehouse that only serves online orders.",
+        "Fee numbers vary between sources."
+      ],
+      "sources": [
+        {
+          "name": "PTC News",
+          "url": "https://www.ptcnews.tv/nation/blinkit-zepto-swiggy-handling-charges-hike-4433127"
+        },
+        {
+          "name": "CRP Online",
+          "url": "https://www.crponline.in/blogs/insights/quick-commerce-fees-bigger-dark-stores-what-brands-should-do-december-2026"
+        }
+      ]
+    },
+    {
+      "id": "trai-ai-rules-pushback",
+      "category": "tech",
+      "title": "Jio, Airtel and Vi push back on TRAI's AI rules",
+      "scene": "phone",
+      "labels": [
+        "TRAI draft",
+        "Rules vs advice",
+        "6 months asked"
+      ],
+      "simple": "TRAI, the telecom regulator, released draft guidelines on 30 October for using AI in telecom networks. Operators would have to rate their AI systems by risk, keep a list of them and report serious AI incidents. Jio, Airtel and Vi want the rules to be advice, not compulsory, and asked for at least six months to comply.",
+      "remember": "Imagine being told to file a report every time your calculator makes a mistake.",
+      "why": "The rules could shape how phone companies use AI for network fixes, customer care and fraud checks.",
+      "details": [
+        "Operators argued costs would rise and the rules overlap existing ones.",
+        "Jio and Airtel want sensitive AI training data stored in India.",
+        "No final TRAI decision had been reported."
+      ],
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/technology/tech-news/why-trai-s-proposed-telecom-ai-rules-face-resistance-from-airtel-jio-vi-126121100763_1.html"
+        },
+        {
+          "name": "MediaNama",
+          "url": "https://www.medianama.com/2026/12/223-vodafone-jio-airtel-trai-ai-guidelines/"
+        }
+      ]
+    },
+    {
+      "id": "indigo-azure-outage",
+      "category": "global",
+      "title": "A Microsoft outage grounded hundreds of IndiGo flights",
+      "scene": "oil-global",
+      "labels": [
+        "250+ flights",
+        "Azure outage",
+        "14 Dec"
+      ],
+      "simple": "On 14 December a global outage in Microsoft's Azure cloud hit IndiGo's systems and the airline cancelled more than 250 flights, per reports. IndiGo later said its systems were restored. The India angle: even India's largest airline depends on a foreign cloud provider.",
+      "remember": "When the one key to the whole building breaks, every door in it stops opening.",
+      "why": "Companies are rethinking dependence on one cloud provider. It also reminds travellers to check flight status before leaving.",
+      "details": [
+        "Bloomberg put cancellations at over 12% of scheduled flights.",
+        "India's civil aviation ministry said it was monitoring the situation."
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html"
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/industry/aviation/indigo-flight-cancellations-disruptions-airline-operations-microsoft-azure-outage-126121400295_1.html"
+        }
+      ]
+    },
+    {
+      "id": "navi-mumbai-airlines-shift",
+      "category": "policy",
+      "title": "Airlines start moving flights to Navi Mumbai airport",
+      "scene": "idea",
+      "labels": [
+        "Navi Mumbai",
+        "12 daily int'l flights",
+        "Feb-Jul 2027"
+      ],
+      "simple": "IndiGo and the Air India Group plan to shift some flights to Navi Mumbai airport. IndiGo plans to move 12 daily international departures between February and July 2027, per reports. Air India Express begins moving selected domestic and West Asia flights from December 2026.",
+      "remember": "It is like a crowded canteen opening a second counter to cut the queue.",
+      "why": "A second airport can reduce crowding in Mumbai and change fares, travel times and property demand nearby.",
+      "details": [
+        "Plans are as reported; schedules may change."
+      ],
+      "sources": [
+        {
+          "name": "Swarajya",
+          "url": "https://swarajyamag.com/news-brief/indigo-and-air-india-group-to-shift-12-international-flights-to-navi-mumbai-airport-from-december-2026"
+        }
+      ]
+    },
+    {
+      "id": "ev-sales-3-lakh",
+      "category": "brands",
+      "title": "India's electric car sales cross 3 lakh in 2026",
+      "scene": "factory",
+      "labels": [
+        "3 lakh+ EVs",
+        "Tata ~40%",
+        "Mahindra ~23%"
+      ],
+      "simple": "Autocar India reports that annual electric passenger car sales crossed 3 lakh units for the first time in 2026. Tata holds roughly 40% and Mahindra about 23%. Mahindra reportedly overtook MG Motor to become the second-largest EV carmaker.",
+      "remember": "India's EV race has two old rivals at the front and everyone else chasing the dust.",
+      "why": "Legacy Indian carmakers are beating newer EV brands, which matters for jobs in battery and charging businesses.",
+      "details": [
+        "Another source says Tata and Mahindra together made up about 69.7% of added EV registrations this year.",
+        "Totals differ between sources, so treat them as approximate."
+      ],
+      "sources": [
+        {
+          "name": "Autocar India",
+          "url": "https://www.autocarindia.com/car-news/annual-ev-sales-cross-3-lakh-mark-for-the-first-time-in-2026-441297"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/ev-market-sees-record-sales-in-2026-driven-by-legacy-brands-but-challenges-persist"
+        }
+      ]
+    },
+    {
+      "id": "car-market-50-lakh",
+      "category": "brands",
+      "title": "Car market nears 50 lakh sales a year",
+      "scene": "factory",
+      "labels": [
+        "49.27 lakh",
+        "Jan-Nov 2026",
+        "Tata +34%"
+      ],
+      "simple": "Industry dispatches reached 49.27 lakh domestic cars between January and November 2026, close to the 50 lakh mark. Maruti Suzuki remains the biggest seller, and Tata Motors grew fastest among the six largest carmakers at 34.3%, per the report.",
+      "remember": "Like a cricket team on 49 runs with overs left: the milestone is only a matter of days.",
+      "why": "A booming car market supports jobs in factories, dealerships and finance.",
+      "details": [
+        "Maruti and Tata together drove about 67% of incremental volumes, per the report.",
+        "Dispatches mean cars sent to dealers, not cars bought by customers."
+      ],
+      "sources": [
+        {
+          "name": "Autopunditz",
+          "url": "https://www.autopunditz.com/post/india-car-sales-2026-50-lakh-milestone-maruti-tata"
+        }
+      ]
+    },
+    {
+      "id": "candere-srk-campaign",
+      "category": "brands",
+      "title": "Candere's \"Say It With a Candere\" with Shah Rukh Khan",
+      "scene": "campaign",
+      "labels": [
+        "Candere",
+        "Shah Rukh Khan",
+        "KING release"
+      ],
+      "simple": "Candere, the jewellery label from Kalyan Jewellers, launched a campaign featuring Shah Rukh Khan timed with his film KING, released on 24 December. The idea is that jewellery can say what words cannot. The tagline reported is \"Dil jeetna ho toh, bas Candere kaafi hai!\"",
+      "remember": "A gift that does the talking while you stand there awkwardly.",
+      "why": "Brands ride film releases to borrow attention. Khan is a brand ambassador, not an owner, per a clarification reported earlier.",
+      "details": [
+        "Khan was named Candere ambassador in May 2025.",
+        "Coverage is mostly promotional; creative details are limited."
+      ],
+      "sources": [
+        {
+          "name": "afaqs",
+          "url": "https://afaqs.com/news/advertising/shah-rukh-khan-features-in-candere-campaign-ahead-of-king-release-12936501"
+        },
+        {
+          "name": "SME Street",
+          "url": "https://smestreet.in/technology/candere-shah-rukh-khan-say-it-with-a-candere-campaign-12939110"
+        }
+      ]
+    },
+    {
+      "id": "startup-layoffs-6400",
+      "category": "startups",
+      "title": "About 6,400 startup jobs cut in 2026, a report says",
+      "scene": "money-out",
+      "labels": [
+        "~6,400 cuts",
+        "49 companies",
+        "vs ~9,000 in 2025"
+      ],
+      "simple": "An Economic Times report dated 24 December, as summarised by a job-market roundup, counted nearly 6,400 job cuts across 49 companies in 2026, down from around 9,000 across more than 40 firms in 2025. Livspace had the largest single cut; GoKwik (about 120) and Acko (about 60) were smaller.",
+      "remember": "Fewer people were shown the exit than last year, but the exit is still busy.",
+      "why": "Startup jobs are still not as safe as they looked in boom years, so skills matter more than logos.",
+      "details": [
+        "This is a summary of the ET report, not the original article; verify with ET.",
+        "Flipkart and Swiggy Instamart also featured in the report."
+      ],
+      "sources": [
+        {
+          "name": "OffCampusJobs4U (summarising ET)",
+          "url": "https://offcampusjobs4u.com/india-job-market-today-25-dec-2026/"
+        }
+      ]
+    },
+    {
+      "id": "inc42-weekly-funding",
+      "category": "startups",
+      "title": "Startups raise $253 million in a week",
+      "scene": "money-in",
+      "labels": [
+        "$253.1 Mn",
+        "14-18 Dec",
+        "-38% vs prior week"
+      ],
+      "simple": "Inc42 reported Indian startups raised $253.1 million in the week of 14 to 18 December, a 38% fall from the $410.2 million of the previous week. Skillmatics' $65 million round was among the bigger deals.",
+      "remember": "Funding goes up and down like a Mumbai local at rush hour.",
+      "why": "Funding mood decides hiring, salaries and which ideas get built.",
+      "details": [
+        "Sugar.fit raised a $17 million Series B on 18 December, per a roundup.",
+        "Trackers differ on totals."
+      ],
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/"
+        },
+        {
+          "name": "Inc42 (previous week)",
+          "url": "https://inc42.com/buzz/from-navi-to-raphe-mphibr-indian-startups-raised-about-410-mn-this-week/"
+        }
+      ]
+    },
+    {
+      "id": "newage-ipos-2026",
+      "category": "markets",
+      "title": "22 new-age tech IPOs raised ₹32,860 crore in 2026",
+      "scene": "ipo",
+      "labels": [
+        "22 IPOs",
+        "₹32,860 cr",
+        "Uneven returns"
+      ],
+      "simple": "Inc42 counts 22 new-age tech IPOs worth ₹32,860 crore in 2026 and says rewards were uneven. For example, Amagi reportedly listed at ₹318 on NSE despite a 30x subscription, which was below its issue price.",
+      "remember": "A fancy restaurant opening: long queue outside does not promise a great meal.",
+      "why": "Students should know that a heavily subscribed IPO can still list weak.",
+      "details": [
+        "Subscription means how many times investors' bids exceeded the shares offered.",
+        "The Amagi detail comes from a search summary, not the Inc42 article."
+      ],
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/features/big-offers-uneven-rewards-inside-indias-22-new-age-tech-ipos-worth-%E2%82%B932860-cr-in-2026"
+        }
+      ]
+    },
+    {
+      "id": "straive-ipo-plan",
+      "category": "startups",
+      "title": "EQT-backed Straive plans a ₹3,500-4,000 crore IPO",
+      "scene": "ipo",
+      "labels": [
+        "Straive",
+        "EQT",
+        "₹3,500-4,000 cr"
+      ],
+      "simple": "Reports say Swedish firm EQT is preparing an IPO of its portfolio company Straive, a Singapore-based content and data services firm, to raise about ₹3,500 to ₹4,000 crore. I could not confirm a formal filing date; treat this as a reported plan.",
+      "remember": "A homeowner cleaning up before listing the house.",
+      "why": "More foreign private-equity-owned firms are choosing Indian stock markets to exit.",
+      "details": [
+        "EQT bought a majority stake in Straive in 2021 at about $1 billion valuation, per reports.",
+        "Sources differ on size and timing."
+      ],
+      "sources": [
+        {
+          "name": "IPO Central",
+          "url": "https://ipocentral.in/swedish-pe-major-eqt-eye-inr-4000-cr-ipo-for-straive/?rand=12352"
+        },
+        {
+          "name": "B2B Local",
+          "url": "https://news.b2blocal.com/swedish-pe-firm-eqt-plans-rs-4-000-crore-ipo-for-straive-54028.html"
+        }
+      ]
+    },
+    {
+      "id": "ipo-supreet-sagar",
+      "category": "markets",
+      "title": "IPO window: Sagar Defence, Supreet Chemicals",
+      "scene": "ipo",
+      "labels": [
+        "Sagar Defence",
+        "Supreet 5.7x?",
+        "Listing 30 Dec"
+      ],
+      "simple": "Bidding closed on 24 December for Sagar Defence Engineering (₹3,409.5 crore issue) and Supreet Chemicals. Trackers disagree: Sagar is shown at 1.84x to 2.32x subscribed, and Supreet at 5.71x or 45.24x. Supreet's allotment is on 29 December and listing on 30 December.",
+      "remember": "Different scoreboards for the same match, so wait for the final score.",
+      "why": "Subscription numbers change by tracker and time, so check the exchange for final figures.",
+      "details": [
+        "Apar Advertisers (SME) lists on 28 December and Eco Fuel Systems (SME) on 29 December, per reports.",
+        "Grey-market premiums are unofficial."
+      ],
+      "sources": [
+        {
+          "name": "IPO Guide",
+          "url": "https://ipoguide.in/supreet-chemicals-ipo-review-dec-2026"
+        },
+        {
+          "name": "5paisa",
+          "url": "https://www.5paisa.com/ipo/current-ipo"
+        }
+      ]
+    },
+    {
+      "id": "traya-series-c",
+      "category": "startups",
+      "title": "Traya raises ₹500 crore from Verlinvest",
+      "scene": "money-in",
+      "labels": [
+        "Traya",
+        "₹500 cr",
+        "Series C"
+      ],
+      "simple": "Haircare and health brand Traya raised ₹500 crore in a Series C round led by Verlinvest, per a 23 December roundup. About ₹150 crore is fresh money and ₹350 crore buys existing shares from earlier holders.",
+      "remember": "Part of the money builds the shop, part lets early backers cash out.",
+      "why": "D2C brands can still raise large rounds when they show a path to profit.",
+      "details": [
+        "The split is fresh capital versus a secondary sale.",
+        "Reported in a roundup; verify with the company."
+      ],
+      "sources": [
+        {
+          "name": "Inc42 funding roundup",
+          "url": "https://inc42.com/tag/funding-galore/"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What was the RBI repo rate after the December hike, per reports?",
+      "options": [
+        "5.50%",
+        "6.00%",
+        "6.50%",
+        "7.00%"
+      ],
+      "answer": 1,
+      "explain": "The MPC raised the repo rate by 0.50 points to 6.00%."
+    },
+    {
+      "q": "Why did India's stock markets not move on 25 December?",
+      "options": [
+        "Strike",
+        "Christmas holiday",
+        "System outage",
+        "Budget day"
+      ],
+      "answer": 1,
+      "explain": "NSE and BSE were closed for Christmas and reopen on 28 December."
+    },
+    {
+      "q": "What is a dark store?",
+      "options": [
+        "A closed shop",
+        "A small warehouse serving only online orders",
+        "A night-time mall",
+        "A store with no lights"
+      ],
+      "answer": 1,
+      "explain": "Quick-commerce apps use dark stores to deliver fast."
+    },
+    {
+      "q": "Who founded boAt along with Aman Gupta?",
+      "options": [
+        "Sameer Mehta",
+        "Ratan Tata",
+        "Kunal Shah",
+        "Nithin Kamath"
+      ],
+      "answer": 0,
+      "explain": "boAt (Imagine Marketing) was co-founded by Aman Gupta and Sameer Mehta in 2016."
+    },
+    {
+      "q": "What do the three new GST bills mainly aim to do?",
+      "options": [
+        "Raise GST rates",
+        "Ease compliance and reduce disputes",
+        "Ban small traders",
+        "Start a new tax"
+      ],
+      "answer": 1,
+      "explain": "They aim to cut paperwork, lower penalties and speed refunds."
+    }
+  ]
+}
