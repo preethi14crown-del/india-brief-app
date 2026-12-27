@@ -1343,5 +1343,58 @@
         "url": "https://en.wikipedia.org/wiki/Boat_(company)"
       }
     ]
+  },
+  {
+    "id": "bata",
+    "name": "Bata",
+    "era": "1931 – today",
+    "tagline": "A Czech shoe company that many Indians think is Indian.",
+    "added": "2026-12-27",
+    "acts": [
+      {
+        "title": "The situation",
+        "scene": "factory",
+        "labels": [
+          "1931",
+          "Konnagar"
+        ],
+        "text": "Bata, a shoe company that began in Czechoslovakia, started making shoes in India in 1931 at Konnagar in Bengal. India had millions of people who walked long distances and needed cheap, sturdy footwear."
+      },
+      {
+        "title": "The big idea",
+        "scene": "idea",
+        "labels": [
+          "Own factory",
+          "Own township"
+        ],
+        "text": "Instead of only importing shoes, Bata built a factory and a township for its workers near Kolkata. The township later became known as Batanagar. Making shoes locally kept costs and prices low."
+      },
+      {
+        "title": "What happened",
+        "scene": "shop",
+        "labels": [
+          "Bata India Ltd",
+          "1973"
+        ],
+        "text": "The company grew into a household name and became Bata India Limited in 1973. Its stores and its habit of prices ending in 99 became familiar everywhere."
+      },
+      {
+        "title": "The lesson",
+        "scene": "campaign",
+        "labels": [
+          "Local feel",
+          "Trust"
+        ],
+        "text": "Making and selling locally, at prices people can afford, made a foreign company feel like an Indian brand."
+      }
+    ],
+    "lesson": "Build locally, price for the common person and the brand starts to feel like 'ours', even if its roots are foreign.",
+    "steal": "When launching a product, ask what a local customer finds hard to get and make it cheaply and nearby, then name your prices so they feel easy to say.",
+    "sources": [
+      {
+        "name": "Wikipedia: Bata India",
+        "url": "https://en.wikipedia.org/wiki/Bata_India"
+      }
+    ]
   }
 ]

@@ -1,0 +1,398 @@
+{
+  "date": "2026-12-27",
+  "summary": [
+    "Weekend: markets are shut, and the last close (24 Dec) left Sensex 82,179 and Nifty 25,280, both down about 1.7% for the week.",
+    "Parliament passed GST changes that remove arrest powers for tax officers, SEBI wants tighter insider-trading freezes, and MP Raghav Chadha attacked Zomato and Swiggy fees.",
+    "Three IPOs open Monday, Battery Smart filed for a ₹1,650 crore IPO, and Policybazaar's owl is back after 18 years."
+  ],
+  "marketMood": {
+    "mood": "down",
+    "text": "Markets are closed on the weekend. Last close, Thu 24 Dec: Sensex 82,179.20 and Nifty 50 about 25,280, both down about 1.7% for the week. Trading restarts Mon 28 Dec."
+  },
+  "featuredLegend": "bata",
+  "featuredWord": "dark-patterns",
+  "stories": [
+    {
+      "id": "week-loss-sensex-nifty",
+      "category": "markets",
+      "title": "Dalal Street ends a shortened week in the red",
+      "scene": "market-down",
+      "labels": ["Sensex −1.76%", "Nifty −1.74%", "82,179"],
+      "simple": "In the holiday-shortened week, the Sensex lost 1,475 points (about 1.76%) to close at 82,179.20 on Thursday 24 December. The Nifty 50 fell 448 points (about 1.74%) to 25,280.40. The BSE and NSE were shut on Friday for Christmas and on the weekend.",
+      "remember": "Like a cricket team that lost wickets all week and now has two days of rain before the next innings.",
+      "why": "Falling IT, FMCG and realty shares hit the savings of mutual fund investors and the mood of companies planning IPOs.",
+      "details": [
+        "Reports named IT, FMCG and realty shares as the main laggards.",
+        "Markets reopen on Monday 28 December at 9:15 am.",
+        "Sources differ by a few points on the exact Nifty level."
+      ],
+      "sources": [
+        {"name": "BBN Times", "url": "https://www.bbntimes.com/financial/bse-sensex-closed-for-christmas-at-82-179-20-after-1-8-weekly-loss"},
+        {"name": "Marketcalls", "url": "https://www.marketcalls.in/futures-and-options/weekly-market-roundup-26-december-2026.html"}
+      ]
+    },
+    {
+      "id": "rupee-92-oil-hormuz",
+      "category": "global",
+      "title": "Rupee stays near 92 per dollar as oil jumps on Hormuz worries",
+      "scene": "oil-global",
+      "labels": ["₹92.28 / $", "Brent $87.57", "Hormuz"],
+      "simple": "On 17 December the rupee weakened 15 paise to a provisional 92.28 per US dollar after Brent crude (the global oil price) rose 1.61% to $87.57 a barrel. The rise followed reports of explosions on oil tankers in the Strait of Hormuz, a narrow sea route much of the world's oil passes through. Foreign money coming in and hopes of trade deals with the US and EU softened the fall.",
+      "remember": "India buys oil in dollars, so when oil gets costlier it is like your mess bill going up and your pocket money staying the same.",
+      "why": "A weaker rupee makes imports like oil, phones and gold costlier, which can push up petrol, flight fares and inflation.",
+      "details": [
+        "A week earlier (12 Dec) the rupee had gained 0.6% to 92.42 when Brent dropped about 5% to $85.86, per one report.",
+        "The RBI's December bulletin also called the rupee firm in December.",
+        "These are mid-December levels, not today's rate."
+      ],
+      "sources": [
+        {"name": "Free Press Journal", "url": "https://freepressjournal.in/business/rupee-buckles-under-global-pressure-to-hit-9228-can-foreign-inflows-trade-optimism-arrest-the-slide"},
+        {"name": "HDFC Sky", "url": "https://hdfcsky.com/news/rupee-gains-0-6percent-to-92-42-as-18-billion-fpi-inflows-and-5percent-crude-crash-offset-feds-hawkish-2027-rate-signal"}
+      ]
+    },
+    {
+      "id": "gst-bills-arrest-powers",
+      "category": "policy",
+      "title": "Lok Sabha votes to take away GST officers' arrest powers",
+      "scene": "regulator",
+      "labels": ["3 GST bills", "No arrests", "₹5 cr limit"],
+      "simple": "On 24 December the Lok Sabha passed three GST amendment bills (Central, Integrated and Union Territory GST). They would remove tax officers' power to arrest and raise the threshold for launching prosecution to ₹5 crore, five times higher than before. They are Money Bills, so the Rajya Sabha can only suggest changes within 14 days.",
+      "remember": "The tax officer keeps the notice pad but loses the handcuffs.",
+      "why": "Small shopkeepers and startups get less fear and fewer court cases; the government hopes this eases compliance.",
+      "details": [
+        "The bills also aim to reduce penalties and litigation, per the reports.",
+        "They were passed by voice vote after a discussion.",
+        "They still need the Rajya Sabha and the President's assent to become law."
+      ],
+      "sources": [
+        {"name": "Deccan Herald", "url": "https://deccanherald.com/india/lok-sabha-passes-three-gst-amendment-bills-to-scrap-arrest-powers-of-tax-officers-raise-prosecution-threshold-4266344"},
+        {"name": "Outlook India", "url": "https://www.outlookindia.com/national/gst-law-amendments-explained-lok-sabha-passes-three-bills-penalties-refunds-compliance"}
+      ]
+    },
+    {
+      "id": "sebi-upsi-trading-window",
+      "category": "policy",
+      "title": "SEBI wants an automatic trading freeze for insiders on every big event",
+      "scene": "regulator",
+      "labels": ["SEBI", "16 UPSI events", "Feedback to 14 Jan"],
+      "simple": "SEBI proposed on 24 December to extend its automatic freezing of insiders' PAN (tax ID) during a 'trading window closure' to all 16 kinds of unpublished price-sensitive information (UPSI). UPSI means secret news that could move a share price, such as a merger, fundraising or fraud. Until now this automatic freezing was used mainly around results.",
+      "remember": "It is like a teacher locking the answer sheet cupboard the moment the exam paper is set, not just on exam day.",
+      "why": "Fewer chances for insiders to profit from secrets, which builds trust for small investors. Companies will have more compliance work.",
+      "details": [
+        "Public feedback is open until 14 January 2027.",
+        "A new module on the depository portal would let companies enter closure dates without revealing the event.",
+        "This is a proposal, not yet a rule. Details are from press reports, not the SEBI paper itself."
+      ],
+      "sources": [
+        {"name": "The Week (PTI)", "url": "https://www.theweek.in/wire-updates/business/2026/12/24/sebi-proposes-extending-automated-trading-restrictions-to-all-upsi-events.html"},
+        {"name": "The Policy Edge", "url": "https://www.policyedge.in/p/sebi-proposes-automated-trading-restrictions-for-all-unpublished-price-sensitive-information-events"}
+      ]
+    },
+    {
+      "id": "december-rule-changes",
+      "category": "policy",
+      "title": "December rule changes: easier GST cancellation, new commodity margins",
+      "scene": "regulator",
+      "labels": ["GST REG-16", "Margins 6-10%", "From 1 Dec"],
+      "simple": "From 1 December, a taxpayer's request to cancel GST registration can be processed by the portal itself if all returns are filed and dues paid, using a revised GST REG-16 form. One report also says SEBI's new commodity derivatives margin framework started the same day, with margins of 6%, 8% and 10% depending on how jumpy the commodity is. Margin is the deposit a trader must keep to take a bet.",
+      "remember": "Closing a shop licence used to need a clerk; now the website stamps it if your homework is done.",
+      "why": "Small businesses that shut down get a smoother exit; commodity traders must keep more cash when prices swing wildly.",
+      "details": [
+        "The margin tiers come from a single secondary source, so treat them as unconfirmed.",
+        "Another report says digital KYC for eligible NRIs and OCI cardholders began on 3 December."
+      ],
+      "sources": [
+        {"name": "The Sunday Guardian", "url": "https://sundayguardianlive.com/india/december-2026-rule-changes-check-major-updates-in-lpg-price-pan-aadhaar-update-gst-cancellation-sebi-margins-atm-charges-railway-tickets-da-hike-nps-salary-tax-deadlines-more-330265/"}
+      ]
+    },
+    {
+      "id": "chadha-zomato-swiggy-fees",
+      "category": "policy",
+      "title": "MP Raghav Chadha says Zomato and Swiggy 'loot' customers and restaurants",
+      "scene": "regulator",
+      "labels": ["Fee up to ₹15", "~30% commission", "Rajya Sabha"],
+      "simple": "Around 22-23 December, Rajya Sabha MP Raghav Chadha raised the issue of hidden fees on food delivery apps. He said customers pay several extra charges at checkout (platform fee reported up to ₹15) while restaurants lose around 30% in commission and other deductions. He asked for transparency in prices, charges and the algorithms that decide which restaurants you see.",
+      "remember": "You see a ₹200 biryani, but the bill grows like a wedding guest list.",
+      "why": "If rules follow, food and grocery apps may have to show fees clearly, which changes how they earn money and how brands pay for visibility.",
+      "details": [
+        "A Mint report cited in coverage says restaurants' spending on Swiggy and Zomato rose to 25-35% of revenue from 20-25%.",
+        "These are the MP's allegations. No company response was found in the results."
+      ],
+      "sources": [
+        {"name": "Business Today", "url": "https://www.businesstoday.in/india/story/30-commission-hidden-deductions-after-quick-commerce-platforms-food-delivery-apps-on-raghav-chadhas-radar-575235-2026-12-23"},
+        {"name": "Social Samosa", "url": "https://www.socialsamosa.com/industry-updates/mp-raghav-chadha-advertising-costs-algorithmic-visibility-zomato-swiggy-12939361"}
+      ]
+    },
+    {
+      "id": "three-ipos-open-monday",
+      "category": "markets",
+      "title": "Three mainboard IPOs open on Monday 28 December",
+      "scene": "ipo",
+      "labels": ["3 IPOs", "₹1,015 crore", "Open 28-30 Dec"],
+      "simple": "Oswal Cables (₹435 crore, price band ₹100-106), Transline Technologies (about ₹429 crore, band ₹252-265) and Shriram Food Industry (about ₹150 crore, band ₹52-57) open for bidding on 28 December and close on 30 December. Listing is tentatively around 4 January. An IPO is when a company sells shares to the public for the first time.",
+      "remember": "Three shops hold opening-day sales on the same Monday and every investor must pick which queue to join.",
+      "why": "A busy IPO week shows whether investors still have appetite after a weak market week.",
+      "details": [
+        "Oswal Cables is Jaipur-based; Shriram Food is a rice exporter.",
+        "Lot sizes and issue sizes differ slightly by source. Check the offer documents before bidding.",
+        "Dates for allotment and listing are tentative."
+      ],
+      "sources": [
+        {"name": "Zee Business", "url": "https://zeebiz.com/markets/ipo/news-upcoming-ipos-next-week-dec-28-3-mainboard-issues-worth-rs-1015-crore-to-open-check-price-band-lot-size-407695"},
+        {"name": "Business Today", "url": "https://www.businesstoday.in/markets/ipo-corner/story/oswal-cables-ipo-to-open-on-december-28-check-price-band-issue-size-more-574907-2026-12-22"},
+        {"name": "News24", "url": "https://news24online.com/business/ipo/shriram-food-industry-ipo-opens-on-december-28-check-price-band-lot-size-and-key-risks/965668/"}
+      ]
+    },
+    {
+      "id": "incred-lists-below-issue",
+      "category": "markets",
+      "title": "InCred Holdings lists slightly below its issue price",
+      "scene": "market-down",
+      "labels": ["₹129 vs ₹130", "−0.77%", "4.41x bids"],
+      "simple": "InCred Holdings' IPO was subscribed about 4.41 times, but its shares listed on the BSE at ₹129, a 0.77% discount to the ₹130 issue price. Subscribed 4.41 times means investors asked for about four and a half times the shares on offer.",
+      "remember": "A hall full of guests applauded loudly at the invite stage, then the cake was 1 rupee cheaper than the price on the card.",
+      "why": "Even popular IPOs can list flat or lower, so new-age listings are not a sure win for small investors.",
+      "details": [
+        "The IPO ran from 9 to 11 December.",
+        "Another tracker puts subscription at 4.40x, with retail at 0.87x.",
+        "Listing results for PRISM (OYO), Atomberg and Fibe were not found in my search."
+      ],
+      "sources": [
+        {"name": "Inc42", "url": "https://inc42.com/buzz/incred-holdings-shares-list-at-0-77-discount-on-bse/"},
+        {"name": "Inc42", "url": "https://inc42.com/features/decembers-new-age-tech-ipo-rush-tests-investor-appetite/"}
+      ]
+    },
+    {
+      "id": "atomberg-ipo-founders-not-selling",
+      "category": "founders",
+      "title": "Atomberg's founders stayed out of the share sale in its IPO",
+      "scene": "ipo",
+      "labels": ["Atomberg", "₹120-127 band", "Founders hold"],
+      "simple": "Atomberg, the fan and home appliance brand, held an IPO from 11 to 15 December with a price band of ₹120-127. A report noted that its cofounders did not sell shares in the 'offer for sale' (OFS), the part of an IPO where existing owners cash out. Listing was tentatively set for 18 December; I did not find the listing result.",
+      "remember": "Like a baker selling more bread but keeping his own oven.",
+      "why": "When founders hold on, investors often read it as confidence in the business.",
+      "details": [
+        "PRISM (OYO's parent) and Fibe also had IPOs in the same December rush.",
+        "The listing outcome for Atomberg was not confirmed in my search."
+      ],
+      "sources": [
+        {"name": "Inc42", "url": "https://inc42.com/features/decembers-new-age-tech-ipo-rush-tests-investor-appetite/"},
+        {"name": "The Week", "url": "https://www.theweek.in/news/biz-tech/2026/12/07/india-ipo-season-prism-atomberg-fibe.amp.html"}
+      ]
+    },
+    {
+      "id": "battery-smart-drhp",
+      "category": "startups",
+      "title": "Battery Smart files for a ₹1,650 crore IPO",
+      "scene": "ipo",
+      "labels": ["₹1,650 cr IPO", "Tiger 16.38%", "₹315 cr revenue"],
+      "simple": "Battery Smart, which runs battery-swapping stations for electric two- and three-wheelers, filed draft IPO papers (a DRHP) with SEBI on 19 December. It plans a fresh issue of ₹1,500 crore and an offer for sale of ₹150 crore. In FY26 its revenue was ₹315 crore, up 33%, and Inc42 reports a loss of ₹280.1 crore.",
+      "remember": "Instead of waiting for your phone to charge, you swap in a full battery, like swapping a gas cylinder, and now the company wants public money to build more swap stations.",
+      "why": "It is another EV infrastructure company heading to the stock market, which tells us how much investors believe in electric mobility.",
+      "details": [
+        "Tiger Global is the largest shareholder with 16.38%.",
+        "ICICI Securities, UBS and JM Financial are lead managers.",
+        "Money will fund network expansion, debt repayment and general purposes. A price band comes after SEBI's review."
+      ],
+      "sources": [
+        {"name": "Entrackr", "url": "https://entrackr.com/news/battery-smart-files-drhp-to-raise-rs-1650-through-ipo-12927546"},
+        {"name": "Inc42", "url": "https://inc42.com/buzz/ipo-bound-battery-smart-posts-₹280.1-cr-loss-in-fy26-revenue-rises-33-yoy/"}
+      ]
+    },
+    {
+      "id": "prozo-series-c",
+      "category": "startups",
+      "title": "Logistics startup Prozo raises ₹330 crore led by L Catterton",
+      "scene": "money-in",
+      "labels": ["₹330 cr", "Series C", "70+ centres"],
+      "simple": "Gurugram-based Prozo, which stores and ships products for consumer brands, raised about ₹330 crore (roughly $36 million) in a Series C round led by L Catterton, with Oister Global also joining. A Series C is a later funding stage for a company already growing. It did not share its valuation.",
+      "remember": "It is the packing-and-delivery department that many D2C brands rent instead of building their own.",
+      "why": "Online brands need fast, cheap delivery, so behind-the-scenes logistics firms are getting big cheques.",
+      "details": [
+        "It runs more than 70 fulfilment centres, per one report.",
+        "One roundup mislabelled the round as Series E2. Most sources say Series C."
+      ],
+      "sources": [
+        {"name": "Inc42", "url": "https://inc42.com/buzz/supply-chain-startup-prozo-raises-₹330-cr-in-l-catterton-led-round/"},
+        {"name": "YourStory", "url": "https://yourstory.com/2026/12/l-catterton-to-lead-a-rs-330-crore-series-c-funding-round-prozo"}
+      ]
+    },
+    {
+      "id": "skillmatics-600-crore",
+      "category": "startups",
+      "title": "Toy brand Skillmatics raises ₹600 crore from Premji Invest",
+      "scene": "money-in",
+      "labels": ["₹600 cr", "$65 mn", "Premji Invest"],
+      "simple": "Mumbai-based Skillmatics, which sells learning toys and games, raised ₹600 crore (about $65 million) led by Premji Invest, with Asiana Fund and Sofina also taking part. The round mixes primary money (new shares, cash goes to the company) and secondary money (existing owners sell). The split was not given.",
+      "remember": "A flashcard-and-puzzle company that taught kids numbers is now learning how to count crores.",
+      "why": "It shows that Indian-made consumer brands, not just apps, can attract large investors.",
+      "details": [
+        "Earlier reports said it was in talks to raise ₹600-700 crore, so it landed at the low end.",
+        "Inc42 counted over $253 million raised by Indian startups in the week, including Skillmatics and Country Delight."
+      ],
+      "sources": [
+        {"name": "YourStory", "url": "https://yourstory.com/2026/12/toys-games-brand-skillmatics-raises-rs-600-cr-funding-premji-invest"},
+        {"name": "Inc42", "url": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-$253-mn-this-week/"}
+      ]
+    },
+    {
+      "id": "funding-trackers-differ",
+      "category": "startups",
+      "title": "Same week, different totals: startup funding trackers disagree",
+      "scene": "idea",
+      "labels": ["$253 mn Inc42", "$340 mn Entrackr", "Different counts"],
+      "simple": "For mid-December, Inc42 counted $253.1 million over 25 deals (14-18 Dec), while Entrackr counted $340 million across 28 startups (14-19 Dec), as cited by Launchbase. Another tracker, StartupFeed, counted $285 million across 16 rounds. Each outlet counts different days and types of deals.",
+      "remember": "Three people counting guests at the same wedding get three different numbers because one counts the kids.",
+      "why": "When reading 'funding is up/down' headlines, check who counted and which days, or you may compare apples and oranges.",
+      "details": [
+        "Launchbase's own tally was about $176.5 million over 16 deals, roughly half of the previous week's figure.",
+        "Notable rounds: Constl $60 million, Prozo ₹330 crore, Skillmatics ₹600 crore."
+      ],
+      "sources": [
+        {"name": "Launchbase", "url": "https://launchbase.in/articles/indian-startup-funding-weekly-14-20-december-2026"},
+        {"name": "StartupFeed", "url": "https://startupfeed.in/indian-startup-funding-14-19-december-2026/"}
+      ]
+    },
+    {
+      "id": "eternal-swiggy-profit-gap",
+      "category": "startups",
+      "title": "Eternal makes a profit while Swiggy's shares sink",
+      "scene": "delivery-race",
+      "labels": ["Eternal +₹125 cr", "Swiggy −₹922 cr", "Swiggy ₹169"],
+      "simple": "For July-September 2026 (Q2 FY27), Eternal (Zomato and Blinkit) reported a consolidated net profit of ₹125 crore, while Swiggy reported a loss of ₹922 crore. Swiggy's shares closed at ₹169 on 9 December, down over 56% since the start of the year, per Upstox.",
+      "remember": "Two delivery riders racing: one has reached the profit finish line, the other is still burning fuel.",
+      "why": "Quick commerce is a fight to see who can lose money longest. Profitable leaders can keep spending on discounts and fees.",
+      "details": [
+        "Blinkit has been EBITDA-positive for two quarters, per one report. EBITDA is profit before interest, tax and some non-cash costs.",
+        "Swiggy's Instamart is still investing heavily.",
+        "Figures come from brokerage and news commentary. Check company filings for exact numbers."
+      ],
+      "sources": [
+        {"name": "Upstox", "url": "https://upstox.com/news/market-news/stocks/eternal-vs-swiggy-know-how-eternal-outpaced-swiggy-in-growth-profitability-and-stock-return-in-2026/article-205617"},
+        {"name": "Upstox (Q2 FY27)", "url": "https://upstox.com/news/market-news/stocks/eternal-vs-swiggy-how-india-s-two-quick-commerce-and-food-delivery-giants-fared-in-q2-fy-27/article-202394/"}
+      ]
+    },
+    {
+      "id": "trai-ai-telecom-pushback",
+      "category": "tech",
+      "title": "Jio, Airtel and Vi push back on TRAI's draft AI rules",
+      "scene": "phone",
+      "labels": ["TRAI", "AI rules", "6 months to comply"],
+      "simple": "TRAI released draft AI guidelines for telecom on 30 October, with feedback due by 4 December. Jio, Airtel and Vodafone Idea asked for lighter, advisory rules instead of mandatory ones, and said they need at least six months if rules become mandatory. They also oppose being solely blamed when the fault lies in a third-party AI model or equipment maker.",
+      "remember": "The three big phone companies are telling the referee, 'don't make the rulebook longer than the match.'",
+      "why": "Rules on AI in telecom could change how your phone network handles calls, spam filters and customer service bots, and add costs that end up in tariffs.",
+      "details": [
+        "Jio and Airtel prefer one national AI framework; Airtel also questioned TRAI's jurisdiction.",
+        "They want sensitive telecom data and critical AI workloads kept in India.",
+        "No sign yet that TRAI has accepted the changes."
+      ],
+      "sources": [
+        {"name": "MediaNama", "url": "https://www.medianama.com/2026/12/223-vodafone-jio-airtel-trai-ai-guidelines/"},
+        {"name": "Telecom Network India", "url": "https://tele.net.in/national-news/jio-airtel-and-vi-oppose-trais-draft-guidelines-on-use-of-ai-in-telecom-12897808"}
+      ]
+    },
+    {
+      "id": "policybazaar-ullu-mat-bano",
+      "category": "brands",
+      "title": "Policybazaar's owl is back after 18 years",
+      "scene": "campaign",
+      "labels": ["Ullu Mat Bano", "18 years", "NH-8 hoarding"],
+      "simple": "Policybazaar has revived its 'Ullu Mat Bano' ('don't be a fool') campaign, 18 years after it first ran. The relaunch began with a teaser billboard on NH-8 outside Ambience Mall, Gurugram, and trade reports describe a new healthcare angle.",
+      "remember": "Like an old film hero returning for a sequel, still wearing the same owl costume.",
+      "why": "Reviving a well-known character saves a brand years of building recall, and signals a push beyond insurance comparison toward health.",
+      "details": [
+        "The original idea was to compare policies on Policybazaar.com before you buy.",
+        "Reports differ on whether this is a health insurance push or a bigger healthcare play.",
+        "Teaser-first outdoor launches build curiosity before the full campaign."
+      ],
+      "sources": [
+        {"name": "afaqs", "url": "https://afaqs.com/news/ooh/policybazaar-brings-back-ullu-mat-bano-campaign-after-18-years-12944314"},
+        {"name": "MediaNews4U", "url": "https://www.medianews4u.com/policybazaar-brings-back-ullu-mat-bano-campaign-with-a-new-healthcare-narrative/"}
+      ]
+    },
+    {
+      "id": "pepsi-zero-sugar-only-zero",
+      "category": "brands",
+      "title": "Pepsi Zero Sugar: 'The Only Zero You Need'",
+      "scene": "campaign",
+      "labels": ["Pepsi Zero", "Black canvas", "Outdoor to digital"],
+      "simple": "PepsiCo India launched a campaign for Pepsi Zero Sugar called 'The Only Zero You Need', aiming at the growing zero-sugar cola segment. The creative uses minimal messaging on a black visual canvas and moves from everyday outdoor spots to digital spaces.",
+      "remember": "In a season of zeros, from calories to 'zero balance', Pepsi says: pick only one zero.",
+      "why": "Health-minded buyers are choosing sugar-free drinks, so brands fight with taste and clean, bold messages.",
+      "details": [
+        "A separate PepsiCo India corporate campaign, 'Partnership of Progress', marks nearly four decades in India.",
+        "Both launches were reported around 23-24 December."
+      ],
+      "sources": [
+        {"name": "MediaNews4U", "url": "https://www.medianews4u.com/pepsi-positions-itself-as-the-only-zero-you-need-with-new-pepsi-zero-sugar-campaign/"},
+        {"name": "MediaNews4U", "url": "https://www.medianews4u.com/pepsico-india-unveils-partnership-of-progress-corporate-campaign-marks-nearly-four-decades-in-india/"}
+      ]
+    },
+    {
+      "id": "winter-sale-campaigns",
+      "category": "brands",
+      "title": "Winter sale ads: Lifestyle, Home Centre and Dabur Réal join the party",
+      "scene": "shop",
+      "labels": ["Lifestyle × Sharvari", "Home Centre sale", "Réal Trio"],
+      "simple": "Lifestyle unveiled 'The Lifestyle Sale' with actor Sharvari. Home Centre, with Saatchi & Saatchi India, launched 'Baddest Sale of the Year' with Gulshan Grover. Dabur Réal announced 'Réal Trio – The Réal Party Starter' for the winter party season.",
+      "remember": "December is when every brand dresses up as a party host and invites a celebrity to cut the cake.",
+      "why": "Year-end is a big spending time, so brands use celebrity faces and sale themes to win the shopper's attention.",
+      "details": [
+        "Using a villain-actor like Gulshan Grover for a 'baddest' sale plays on his screen image.",
+        "Dates in the roundup are mostly 18-24 December."
+      ],
+      "sources": [
+        {"name": "Local Samosa brand roundup", "url": "https://www.localsamosa.com/business/brand-announcements-2026-third-week-of-december-12920741"}
+      ]
+    },
+    {
+      "id": "thumpn-decembrring-it",
+      "category": "brands",
+      "title": "thumpN turns December into 'DecemBRRRING IT'",
+      "scene": "tv",
+      "labels": ["thumpN", "Live events", "Month-long"],
+      "simple": "Live entertainment and ticketing platform thumpN launched a month-long campaign, 'DecemBRRRING IT', to celebrate India's December concerts, shows and festivals. The 'BRRR' in the name is a wink at winter cold.",
+      "remember": "A pun that makes you shiver and book a ticket at the same time.",
+      "why": "December has the most live events in India, so event platforms fight to be your first booking app.",
+      "details": [
+        "Wordplay in campaign names helps people remember and share them.",
+        "The campaign covers live entertainment experiences across India."
+      ],
+      "sources": [
+        {"name": "MediaNews4U", "url": "https://www.medianews4u.com/thumpn-launches-decembrring-it-campaign-to-celebrate-indias-december-entertainment-ecosystem/"}
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What did the three GST amendment bills passed by the Lok Sabha on 24 December remove?",
+      "options": ["GST on food", "Arrest powers of tax officers", "The GST council", "GST registration"],
+      "answer": 1,
+      "explain": "The bills would remove tax officers' arrest powers and raise the prosecution threshold to ₹5 crore."
+    },
+    {
+      "q": "InCred Holdings listed on the BSE at ₹129. Compared with its ₹130 issue price, that was:",
+      "options": ["A 0.77% discount", "A 10% premium", "Exactly flat", "A 5% discount"],
+      "answer": 0,
+      "explain": "₹129 versus ₹130 is a discount of about 0.77%, even though the IPO was subscribed about 4.41 times."
+    },
+    {
+      "q": "Which company filed a DRHP for a ₹1,650 crore IPO on 19 December?",
+      "options": ["Prozo", "Skillmatics", "Battery Smart", "Atomberg"],
+      "answer": 2,
+      "explain": "Battery Smart, the battery-swapping company, filed with a ₹1,500 crore fresh issue plus a ₹150 crore offer for sale."
+    },
+    {
+      "q": "Bata set up its first Indian factory in which place?",
+      "options": ["Konnagar near Kolkata", "Mumbai", "Chennai", "Ludhiana"],
+      "answer": 0,
+      "explain": "Bata began in India in 1931 at Konnagar in Bengal, and the nearby township became Batanagar."
+    },
+    {
+      "q": "What are 'dark patterns' in an app?",
+      "options": ["Night mode themes", "Design tricks that nudge you into paying or choosing more than you meant to", "Encrypted chats", "Black-coloured logos"],
+      "answer": 1,
+      "explain": "Dark patterns are tricks like hidden fees or confusing buttons. MP Raghav Chadha accused food apps of hidden fees and unclear algorithms."
+    }
+  ]
+}

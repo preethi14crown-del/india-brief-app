@@ -413,5 +413,18 @@
     "simple": "A small warehouse in a neighbourhood that fulfils online orders only. Shoppers cannot walk in.",
     "example": "It is like a kitchen with no dining hall: all the food goes out in boxes.",
     "whyNow": "Quick-commerce apps raised fees this week and are still adding dark stores to deliver faster."
+  },
+  {
+    "id": "dark-patterns",
+    "word": "Dark patterns",
+    "scene": "phone",
+    "labels": [
+      "Hidden fees",
+      "Trick design"
+    ],
+    "added": "2026-12-27",
+    "simple": "Design tricks in apps or websites that push you to spend or agree to more than you meant to, such as hidden extra fees, pre-ticked boxes or confusing buttons.",
+    "example": "A 'Cancel' button hidden in grey while the 'Buy more' button glows green like a festival light.",
+    "whyNow": "MP Raghav Chadha accused food delivery apps of hidden checkout fees and opaque algorithms."
   }
 ]
