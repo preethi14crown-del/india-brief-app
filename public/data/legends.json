@@ -1396,5 +1396,60 @@
         "url": "https://en.wikipedia.org/wiki/Bata_India"
       }
     ]
+  },
+  {
+    "id": "maruti-800",
+    "name": "Maruti 800",
+    "era": "1983 – 2014",
+    "tagline": "The small car that put a middle-class India on four wheels.",
+    "added": "2026-12-28",
+    "acts": [
+      {
+        "title": "The situation",
+        "scene": "factory",
+        "labels": [
+          "Early 1980s"
+        ],
+        "text": "Before the 1980s, cars in India were few, old-design and hard to get. Families often waited years for a scooter or an Ambassador."
+      },
+      {
+        "title": "The big idea",
+        "scene": "handshake",
+        "labels": [
+          "Maruti + Suzuki"
+        ],
+        "text": "The government set up Maruti Udyog and partnered with Japan's Suzuki to build a small, fuel-efficient, affordable car for ordinary families."
+      },
+      {
+        "title": "What happened",
+        "scene": "launch",
+        "labels": [
+          "Dec 1983",
+          "Harpal Singh"
+        ],
+        "text": "The Maruti 800 launched in December 1983. The first car was delivered to Harpal Singh of Delhi. It became the car a whole generation of Indian families bought as their first."
+      },
+      {
+        "title": "The lesson",
+        "scene": "market-up",
+        "labels": [
+          "First car",
+          "Mass market"
+        ],
+        "text": "Maruti Suzuki still leads India's car market today; Autocar India's November 2026 retail table shows a 40.22% share."
+      }
+    ],
+    "lesson": "Build for the many, not the few: a small, affordable, reliable product can create a whole new market.",
+    "steal": "Pick one group of people who are poorly served today and design the simplest, cheapest product they can trust.",
+    "sources": [
+      {
+        "name": "Wikipedia: Maruti 800",
+        "url": "https://en.wikipedia.org/wiki/Maruti_800"
+      },
+      {
+        "name": "Autocar India (Nov 2026 retail sales)",
+        "url": "https://www.autocarindia.com/car-news-amp/november-2026-car-retail-sales-kia-overtakes-toyota-for-fifth-spot-441521"
+      }
+    ]
   }
 ]

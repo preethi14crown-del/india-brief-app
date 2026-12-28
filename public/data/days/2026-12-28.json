@@ -1,0 +1,550 @@
+{
+  "date": "2026-12-28",
+  "summary": [
+    "RBI says inflation is getting stubborn (CPI 6.17%) and its panel hiked rates 50 bps to 6.00%.",
+    "Sensex and Nifty slipped almost 1% on 24 December; Sagar Defence's ₹3,409 crore IPO closed at about 1.8x.",
+    "Brands play for attention: PepsiCo's corporate film, Candere with SRK, Lenskart's Harry Potter frames, Wonderla's 4DX ad."
+  ],
+  "marketMood": {
+    "mood": "down",
+    "text": "Sensex 82,179.20 (−786.13) and Nifty 25,280.40 (−245.60) at the 24 December close, the latest available. Markets hadn't closed on 28 December at the time of writing."
+  },
+  "featuredLegend": "maruti-800",
+  "featuredWord": "calibrated-tightening",
+  "stories": [
+    {
+      "id": "rbi-bulletin-sticky-inflation",
+      "category": "economy",
+      "title": "RBI's December bulletin: growth is strong, but inflation is getting stubborn",
+      "scene": "bank",
+      "labels": [
+        "CPI 6.17%",
+        "GDP 7.9%",
+        "RBI"
+      ],
+      "simple": "The RBI's monthly bulletin (released 24 December) says the economy is resilient, with real GDP growing 7.9% in the July–September quarter. But it warns that price rises are becoming 'entrenched and broad-based', meaning they are spreading across many items and not fading quickly. Retail inflation (CPI) rose to 6.17% in November from 6.09% in October, above the RBI's 2–6% comfort band.",
+      "remember": "Think of inflation as a guest who said he'd stay one night and has now unpacked his suitcase.",
+      "why": "Sticky inflation means loans stay expensive and everyday costs (food, fuel, packaged goods) keep creeping up, so brands have less room to raise prices without losing customers.",
+      "details": [
+        "The RBI expects inflation to stay above 6% in the October–December and January–March quarters, then ease to about 5.8% in April–June 2027.",
+        "The bulletin also flags tighter global liquidity and sudden shifts in foreign money flows.",
+        "The article carries the authors' views, not the RBI's official stand."
+      ],
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/economy/news/inflationary-pressures-becoming-entrenched-and-broad-based-rbi-bulletin-126122401264_1.html"
+        },
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/india/story/more-rate-hikes-loom-as-rbi-officials-warn-inflation-is-becoming-entrenched-and-broad-based-575683-2026-12-25"
+        },
+        {
+          "name": "The Week (PTI)",
+          "url": "https://www.theweek.in/wire-updates/business/2026/12/24/inflationary-pressures-becoming-more-entrenched-but-indian-economy-remains-resilient-rbi-bulletin.html"
+        }
+      ]
+    },
+    {
+      "id": "mpc-minutes-no-cuts",
+      "category": "economy",
+      "title": "RBI's rate-setting panel voted 5-1 for a big hike, and cuts are off the table for now",
+      "scene": "bank",
+      "labels": [
+        "+50 bps",
+        "Repo 6.00%",
+        "Next: 3–5 Feb"
+      ],
+      "simple": "The minutes of the RBI's Monetary Policy Committee (MPC, the six-member panel that sets interest rates) came out on 18 December. Five members voted to raise the repo rate, the rate at which banks borrow from the RBI, by 50 basis points (0.5 percentage points) to 6.00%. One member wanted a smaller 0.25-point hike. News coverage reads the minutes as saying no rate cuts are coming soon.",
+      "remember": "Five friends said 'turn the AC up a lot', one said 'just a little'. Nobody asked for the heater.",
+      "why": "Higher repo rates make home, car and business loans costlier, which can slow demand for cars, homes and other big purchases.",
+      "details": [
+        "The RBI kept its stance at 'calibrated tightening'.",
+        "It projects 2026-27 CPI inflation at 5.3%, with 6.3% in Q3 and 6.1% in Q4, and has raised its full-year GDP forecast to 7.5%.",
+        "The next MPC meeting is 3–5 February 2027.",
+        "The 'no cuts' reading comes from news coverage; I could not open the full minutes document."
+      ],
+      "sources": [
+        {
+          "name": "All India Radio",
+          "url": "https://newsonair.gov.in/rbi-minutes-signal-no-immediate-rate-cuts-amid-elevated-inflation/"
+        },
+        {
+          "name": "RBI press release",
+          "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64220"
+        }
+      ]
+    },
+    {
+      "id": "dalal-street-dec24-fall",
+      "category": "markets",
+      "title": "Sensex and Nifty fell almost 1% in the last full session before the weekend",
+      "scene": "market-down",
+      "labels": [
+        "Sensex −786",
+        "Nifty 25,280",
+        "−0.95%"
+      ],
+      "simple": "On Thursday 24 December, the Sensex fell 786.13 points (0.95%) to close at 82,179.20, and the Nifty dropped 245.60 points (0.96%) to 25,280.40. Reports said hopes of a 'Santa rally', the year-end rise investors often hope for, faded. Today (Monday) the market has not closed yet, so these are the latest closing numbers available.",
+      "remember": "The Santa rally sent a 'running late' text instead of showing up.",
+      "why": "When markets slip, IPO pricing, mutual fund returns and brand valuations all feel the pressure, and weak sentiment can delay new listings.",
+      "details": [
+        "One report links the fall to worries about interest rates.",
+        "Analysts quoted by one outlet see support near 25,200 and 25,000 on the Nifty, and resistance near 25,500.",
+        "Trading Economics gives a slightly different Sensex figure (about 82,140), probably from a different time of day."
+      ],
+      "sources": [
+        {
+          "name": "Business Today",
+          "url": "https://businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-tumble-nearly-1-as-santa-rally-hopes-fade-whats-weighing-on-d-street-575575-2026-12-24"
+        },
+        {
+          "name": "Deccan Herald",
+          "url": "https://deccanherald.com/business/markets-tank-on-selling-in-it-fmcg-stocks-sensex-crashes-786-pts-4266343"
+        }
+      ]
+    },
+    {
+      "id": "sagar-defence-ipo",
+      "category": "markets",
+      "title": "Sagar Defence's ₹3,409 crore IPO closed with about 1.8x subscription",
+      "scene": "ipo",
+      "labels": [
+        "₹3,409 cr",
+        "₹93–98 band",
+        "Lists 30 Dec"
+      ],
+      "simple": "Sagar Defence Engineering opened a ₹3,409.29 crore IPO (initial public offering, when a company first sells shares to the public) with a price band of ₹93–98 per share. It raised ₹1,508 crore from anchor investors, big institutions that buy a day before the public. When bidding closed on 24 December it was subscribed roughly 1.7–1.8 times, with retail investors at about 3x.",
+      "remember": "A 1.8x subscription means for every 100 shares on offer, about 180 were asked for. Not a stampede, but not an empty shop.",
+      "why": "Defence is a hot theme in India, but a modest subscription shows investors are choosy about price in a shaky market.",
+      "details": [
+        "Allotment is expected on 28 December and listing on BSE and NSE tentatively on 30 December.",
+        "Two sources give slightly different final subscription numbers (1.84x vs 1.74x), likely from different cut-off times; the exchange figure is the official one.",
+        "Per IPO Ji, SEBI told exchanges and brokers on 16 December not to publish grey market premium (unofficial pre-listing price) data."
+      ],
+      "sources": [
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/ipos/upcoming-ipos-next-week-sagar-defence-engineering-krishna-buildspace-and-supreet-chemicals-among-6-issues-to-open/"
+        },
+        {
+          "name": "HDFC SKY",
+          "url": "https://hdfcsky.com/news/sagar-defence-engineering-ipo-subscription-status-day-3"
+        },
+        {
+          "name": "News24",
+          "url": "https://news24online.com/business/ipo/sagar-defence-engineering-raises-1508-crore-anchor/965142/"
+        },
+        {
+          "name": "IPO Ji",
+          "url": "https://www.ipoji.com/ipo-gmp/sagar-defence-engineering-ipo"
+        }
+      ]
+    },
+    {
+      "id": "navi-drhp-3000cr",
+      "category": "startups",
+      "title": "Sachin Bansal's Navi files for a ₹3,000 crore IPO, again",
+      "scene": "ipo",
+      "labels": [
+        "₹3,000 cr",
+        "Fresh issue",
+        "92% lending"
+      ],
+      "simple": "Navi, the fintech started by Flipkart co-founder Sachin Bansal, filed its DRHP (draft red herring prospectus, the draft IPO papers sent to SEBI) on 10 December 2026. The issue is entirely fresh shares, meaning the money goes to the company and not to selling shareholders. Its earlier ₹3,350 crore plan was shelved in 2022 when markets turned shaky.",
+      "remember": "Navi's app is a UPI shop window, but the cash register is lending.",
+      "why": "It shows how Indian fintechs now have to prove profits from loans, not just millions of app users.",
+      "details": [
+        "About 92.2% of operating revenue in the first half of FY27 came from lending.",
+        "Navi says it ranked fourth in UPI transactions with a 4.82% share in September 2026 (Redseer data), yet UPI adds little direct revenue.",
+        "It may raise up to ₹600 crore in a pre-IPO placement. Price band and dates are not announced."
+      ],
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/sachin-bansals-navi-files-drhp-for-rs-3000-cr-ipo"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/can-navis-upi-flywheel-keep-its-lending-engine-growing/"
+        }
+      ]
+    },
+    {
+      "id": "startup-ipo-proceeds-down",
+      "category": "startups",
+      "title": "Startup IPOs raised about 42% less in 2026 than in 2025, says one analysis",
+      "scene": "ipo",
+      "labels": [
+        "₹23,000 cr",
+        "17 IPOs",
+        "−42%"
+      ],
+      "simple": "One analysis says Indian startup IPOs in 2026 raised about ₹23,000 crore across 17 offerings, around 42% below 2025. Inc42's tracker counts 18 startup debuts, so counts differ a little depending on who is counted as a 'startup'. More names are still lining up, such as Fibe and Navi.",
+      "remember": "A packed waiting room, but fewer people actually walked in for the exam.",
+      "why": "Fewer IPOs means startups depend more on private funding, and employees waiting to cash out their shares may wait longer.",
+      "details": [
+        "Fibe filed a prospectus with a fresh issue of up to ₹750 crore plus an offer-for-sale, according to Inc42's tracker.",
+        "These are figures from a third-party analysis and a media tracker, not official data."
+      ],
+      "sources": [
+        {
+          "name": "The Terminal",
+          "url": "https://theterminal.space/startups/india-startup-ipos-2026-proceeds-fell-42-percent"
+        },
+        {
+          "name": "Inc42 IPO tracker",
+          "url": "https://inc42.com/features/indian-startup-ipo-tracker-2026/"
+        }
+      ]
+    },
+    {
+      "id": "navi-slice-100m",
+      "category": "startups",
+      "title": "Navi and slice each raised $100 million in the week of 5–11 December",
+      "scene": "money-in",
+      "labels": [
+        "$100M",
+        "Navi",
+        "slice"
+      ],
+      "simple": "YourStory's weekly roundup says Indian startups raised about $403 million across 27 deals in 5–11 December, led by two $100 million deals by Navi and slice. Other trackers count weeks differently: Inc42 put 7–13 December at about $410 million.",
+      "remember": "Two $100 million cheques landing in one week is like two lottery winners in one lane.",
+      "why": "Big cheques are going to lending and fintech, which tells you where investors still feel confident.",
+      "details": [
+        "Weekly totals differ between YourStory, Inc42 and Entrackr because of different date ranges and counting methods.",
+        "Entrackr counted $340 million across 28 startups for 14–19 December."
+      ],
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/weekly-funding-roundup-dec-5-11-vc-inflows-surge-100m-deals"
+        },
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-14-dec-19-12927593"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/from-navi-to-raphe-mphibr-indian-startups-raised-about-410-mn-this-week/"
+        }
+      ]
+    },
+    {
+      "id": "country-delight-temasek",
+      "category": "startups",
+      "title": "Country Delight listed with a $25 million Temasek investment in Inc42's weekly roundup",
+      "scene": "money-in",
+      "labels": [
+        "Country Delight",
+        "$25M",
+        "Temasek"
+      ],
+      "simple": "Inc42's roundup for the week to 15 December lists a $25 million investment by Temasek in Country Delight, the doorstep milk and groceries brand. I could not find a separate article confirming the deal, so treat the detail as 'reported in a roundup'.",
+      "remember": "Milk at your door, and now a big investor at the company's door.",
+      "why": "Subscription-style daily essentials are still attracting money, even as many other D2C brands struggle.",
+      "details": [
+        "The same roundup put the week's total funding at over $253 million.",
+        "Older Country Delight rounds (a Series C and venture debt) also appear in search results; they are not today's news."
+      ],
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/"
+        }
+      ]
+    },
+    {
+      "id": "pepsico-partnership-of-progress",
+      "category": "brands",
+      "title": "PepsiCo India launches 'Partnership of Progress' to mark nearly four decades in India",
+      "scene": "campaign",
+      "labels": [
+        "PepsiCo",
+        "40 years",
+        "₹5,700 cr"
+      ],
+      "simple": "On 24 December PepsiCo India unveiled a corporate campaign called 'Partnership of Progress', marking close to four decades in India. The film brings together farmers, harvesters, Gen Z, grocery shop owners and PepsiCo employees. Reports say the company plans to invest ₹5,700 crore by 2030.",
+      "remember": "The ad says 'we grew together', like the guest who thanks everyone at the wedding, including the potato farmer.",
+      "why": "Corporate campaigns like this build trust and goodwill, which matters when a company wants farmers' crops and shopkeepers' shelf space.",
+      "details": [
+        "A corporate campaign sells the company's reputation, not a single product such as a cola or chips.",
+        "The ₹5,700 crore figure is as reported by MediaNews4U."
+      ],
+      "sources": [
+        {
+          "name": "MediaNews4U",
+          "url": "https://www.medianews4u.com/pepsico-india-unveils-partnership-of-progress-corporate-campaign-marks-nearly-four-decades-in-india/"
+        },
+        {
+          "name": "MediaInfoline",
+          "url": "https://www.mediainfoline.com/advertising/pepsico-launches-partnership-of-progress-campaign"
+        }
+      ]
+    },
+    {
+      "id": "candere-srk-say-it",
+      "category": "brands",
+      "title": "Candere puts Shah Rukh Khan front and centre in 'Say It With a Candere'",
+      "scene": "campaign",
+      "labels": [
+        "Candere",
+        "SRK",
+        "Kalyan"
+      ],
+      "simple": "Candere, the lifestyle jewellery brand from the House of Kalyan, has launched a campaign called 'Say It With a Candere' featuring Shah Rukh Khan, reported on 24 December. Khan became the brand's ambassador in May 2025, and he is meant to appear across digital, TV, print and in-store.",
+      "remember": "A diamond says what words can't; a superstar says it louder.",
+      "why": "Gifting season campaigns show how jewellery is moving from 'wedding gold' to lighter, everyday and gifting pieces.",
+      "details": [
+        "The article snippet was cut off, so I do not have the film's story or budget.",
+        "A brand ambassador is a famous face a brand pays to represent it."
+      ],
+      "sources": [
+        {
+          "name": "MediaNews4U (campaign listing)",
+          "url": "https://www.medianews4u.com/"
+        },
+        {
+          "name": "Marca Money",
+          "url": "https://www.marcamoney.com/candere-onboards-shah-rukh-khan-as-brand-ambassador"
+        }
+      ]
+    },
+    {
+      "id": "lenskart-harry-potter",
+      "category": "brands",
+      "title": "Lenskart's Harry Potter eyewear taps the fandom crowd",
+      "scene": "launch",
+      "labels": [
+        "Lenskart",
+        "Harry Potter",
+        "Hogwarts"
+      ],
+      "simple": "Lenskart teamed up with Warner Bros. Discovery to launch Harry Potter-inspired eyewear, with frames inspired by the Hogwarts houses. One report says early access on its website and app began on 25 December 2026. The sources do not clearly date the original launch, so the timing is unconfirmed.",
+      "remember": "Specs you can wear to a meeting without anyone asking where your wand is.",
+      "why": "Licensing a famous story lets a brand charge for emotion, not just lenses, and it reaches fans who may not otherwise think of eyewear as fashion.",
+      "details": [
+        "Lenskart did a similar tie-up with POP MART's Labubu earlier.",
+        "A licensing deal means paying a rights-holder for the use of its characters on your product."
+      ],
+      "sources": [
+        {
+          "name": "afaqs",
+          "url": "https://www.afaqs.com/news/advertising/lenskart-teams-up-with-warner-bros-discovery-to-launch-harry-potter-inspired-eyewear-collection"
+        },
+        {
+          "name": "Indian Television",
+          "url": "https://admin.indiantelevision.com/node/2534259"
+        },
+        {
+          "name": "Tripura Star News",
+          "url": "https://www.tripurastarnews.com/lenskart-brings-global-pop-culture-to-everyday-eyewear-with-its-new-harry-potter-collection/"
+        }
+      ]
+    },
+    {
+      "id": "wonderla-4dx-ad",
+      "category": "brands",
+      "title": "Wonderla turns a cinema ad into a ride with 4DX seats",
+      "scene": "campaign",
+      "labels": [
+        "Wonderla",
+        "4DX",
+        "PVR INOX"
+      ],
+      "simple": "Wonderla Holidays ran a 4DX cinema ad in South Indian PVR INOX theatres from 17 December. 4DX seats move and shake with the film, so the audience feels a mini Wonderla ride before the main movie. It ran with screenings of Avengers: Doomsday, and agencies Rapport and Initiative handled the planning.",
+      "remember": "An ad you feel in your spine: it's the only commercial break people might ask to repeat.",
+      "why": "Experiential ads work when the product is itself an experience, a lesson for any brand selling fun.",
+      "details": [
+        "4DX adds motion seats and effects such as wind or water mist to a film.",
+        "Rapport and Initiative India handled site selection, media planning and adapting the film for 4DX."
+      ],
+      "sources": [
+        {
+          "name": "afaqs",
+          "url": "https://afaqs.com/news/advertising/wonderla-brings-4dx-experience-to-pvr-inox-theatres-with-new-campaign-12944963"
+        }
+      ]
+    },
+    {
+      "id": "car-sales-nov-price-hikes",
+      "category": "brands",
+      "title": "Maruti and Tata gain share in November while car prices creep up",
+      "scene": "factory",
+      "labels": [
+        "Maruti 40.22%",
+        "Tata 14.20%",
+        "Prices up"
+      ],
+      "simple": "Autocar India's November retail numbers show Maruti selling 1,90,518 cars for a 40.22% market share and Tata Motors selling 67,252 for 14.20%. Even as sales grow, carmakers are raising prices: Maruti's fourth hike of 2026 (about 0.31% on average) took effect on 22 November, and Tata's rise of up to 0.5% took effect on 1 December.",
+      "remember": "Cars are like samosas: sales are great, so the price quietly nudges up.",
+      "why": "Small repeated price hikes add up for buyers, and reflect rising costs for steel, parts and other inputs.",
+      "details": [
+        "Maruti's total November sales (including exports) were 2,35,478 units; exports fell about 23%.",
+        "Reports say Mahindra will raise SUV prices by up to 3.5% from 1 January 2027.",
+        "Tata's figures differ slightly between sources (67,252 vs 66,116)."
+      ],
+      "sources": [
+        {
+          "name": "Autocar India",
+          "url": "https://www.autocarindia.com/car-news-amp/november-2026-car-retail-sales-kia-overtakes-toyota-for-fifth-spot-441521"
+        },
+        {
+          "name": "CarToQ",
+          "url": "https://www.cartoq.com/car-news/car-retail-sales-november-2026-maruti-tata/"
+        },
+        {
+          "name": "The Week (PTI)",
+          "url": "https://www.theweek.in/wire-updates/business/2026/12/01/maruti-suzuki-sales-rise-3-pc-to-2-35-lakh-units-in-november.html"
+        }
+      ]
+    },
+    {
+      "id": "ai-rules-no-ai-law",
+      "category": "tech",
+      "title": "India has no AI law in 2026, but the rules for AI builders still changed",
+      "scene": "phone",
+      "labels": [
+        "No AI law",
+        "IT Rules",
+        "Labels"
+      ],
+      "simple": "A year-end analysis says India did not pass a dedicated AI law in 2026, yet the rules for anyone building AI still changed. The government uses existing laws instead: the IT Rules (amended in February 2026 to require labels on AI-generated content), sector rules and the data protection law (DPDP Act).",
+      "remember": "No new rulebook, just new stickers on the old one.",
+      "why": "Startups and ad agencies using AI images or voices must follow labelling rules, which affects campaigns and content jobs.",
+      "details": [
+        "The IT Rules amendment was notified on 10 February 2026 and came into force on 20 February.",
+        "Press bodies objected to parts of the draft, citing press freedom concerns.",
+        "RBI also asked banks to assess cyber risks linked to advanced AI by 30 June 2026."
+      ],
+      "sources": [
+        {
+          "name": "Analytics India Magazine",
+          "url": "https://analyticsindiamag.com/ai-features/india-ai-policy-2026-what-changed-for-builders"
+        },
+        {
+          "name": "IAPP",
+          "url": "https://iapp.org/news/a/notes-from-the-asia-pacific-region-india-signals-shift-on-ai-regulation"
+        }
+      ]
+    },
+    {
+      "id": "ai-year-ender-soar",
+      "category": "tech",
+      "title": "IANS year-ender: AI became part of daily life in 2026",
+      "scene": "phone",
+      "labels": [
+        "IndiaAI Mission",
+        "SOAR",
+        "7.67 lakh"
+      ],
+      "simple": "An IANS year-end report says AI moved into classrooms, workplaces, farms and health institutes in 2026, helped by government-backed IndiaAI Mission projects. Separate coverage says the SOAR skilling programme had recorded 7,66,975 enrolments as of 17 December.",
+      "remember": "AI went from 'future of work' to 'someone in your WhatsApp family group is using it'.",
+      "why": "AI skills are turning into basic job skills, which affects what employers will expect from MBA graduates.",
+      "details": [
+        "Five of 12 approved projects under the India Semiconductor Mission have begun commercial production, per the same coverage.",
+        "These are government-linked figures reported by media and not independently checked."
+      ],
+      "sources": [
+        {
+          "name": "IANS via ap7am",
+          "url": "https://www.ap7am.com/en/141952/ians-year-ender-ai-became-part-of-everyday-life-in-2026-as-govt-backed-initiatives-accelerated-adoption"
+        },
+        {
+          "name": "Daily Pioneer",
+          "url": "https://dailypioneer.com/news/indias-ai-push-gathers-pace-data-protection-test-in-2027"
+        }
+      ]
+    },
+    {
+      "id": "rupee-oil-fpi-tugofwar",
+      "category": "global",
+      "title": "Why oil and foreign money keep pulling the rupee in opposite directions",
+      "scene": "oil-global",
+      "labels": [
+        "Rupee ~93",
+        "Oil",
+        "FPI flows"
+      ],
+      "simple": "India buys most of its oil abroad, paying in dollars, so costly crude pushes the rupee down. Foreign portfolio investors (FPIs, overseas funds buying Indian shares) can push it up when they buy and down when they sell. On 28 November the rupee was around 92.98 per dollar as record FPI inflows offset oil-driven dollar demand. I couldn't find a reliable late-December rate.",
+      "remember": "Oil is the heavy bag pulling the rupee down; FPIs are the friend either helping carry it or running off.",
+      "why": "A weaker rupee makes imports, petrol and foreign holidays costlier, but helps exporters.",
+      "details": [
+        "A September report said every $10 a barrel rise in crude can add about $13–14 billion to India's import bill.",
+        "One undated report cited FPI outflows of ₹2.62 lakh crore for 2026; I could not confirm the date.",
+        "A weekly review in late December described the rupee around 92.6–92.75, but its date was unclear."
+      ],
+      "sources": [
+        {
+          "name": "HDFC SKY",
+          "url": "https://hdfcsky.com/news/rupee-down-0-14percent-to-92-98-as-oil-surge-offsets-fpi"
+        },
+        {
+          "name": "The Hawk",
+          "url": "https://www.thehawk.in/news/economy-and-business/market/weekly-currency-review-rupee-faces-sustained-pressure-from-rising-crude-oil-prices-and-foreign-fund-outflows"
+        },
+        {
+          "name": "Outlook Business",
+          "url": "https://www.outlookbusiness.com/markets/the-96-question-how-a-weak-rupee-is-creating-winners-and-losers-on-d-street"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "By how many basis points did the RBI's MPC raise the repo rate, per the minutes released on 18 December?",
+      "options": [
+        "25",
+        "50",
+        "75",
+        "100"
+      ],
+      "answer": 1,
+      "explain": "Five of six members voted for +50 bps, taking the repo rate to 6.00%."
+    },
+    {
+      "q": "What was India's retail inflation (CPI) in November, per the RBI bulletin coverage?",
+      "options": [
+        "4.10%",
+        "5.25%",
+        "6.17%",
+        "7.90%"
+      ],
+      "answer": 2,
+      "explain": "CPI rose to 6.17% from 6.09%, above the RBI's 2–6% band. (7.9% is the GDP growth rate.)"
+    },
+    {
+      "q": "What type of share issue is Navi's ₹3,000 crore IPO?",
+      "options": [
+        "Entirely fresh issue",
+        "Entirely offer for sale",
+        "Half and half",
+        "A buyback"
+      ],
+      "answer": 0,
+      "explain": "The DRHP proposes an entirely fresh issue, so money goes to the company."
+    },
+    {
+      "q": "Which company launched the 'Partnership of Progress' corporate campaign on 24 December?",
+      "options": [
+        "PepsiCo India",
+        "Candere",
+        "Wonderla",
+        "Lenskart"
+      ],
+      "answer": 0,
+      "explain": "PepsiCo India launched it to mark nearly four decades in India."
+    },
+    {
+      "q": "Which car became India's first mass-market people's car from Maruti, first delivered in December 1983?",
+      "options": [
+        "Maruti 800",
+        "Ambassador",
+        "Tata Nano",
+        "Zen"
+      ],
+      "answer": 0,
+      "explain": "The Maruti 800 launched in December 1983; the first car went to Harpal Singh of Delhi."
+    }
+  ]
+}

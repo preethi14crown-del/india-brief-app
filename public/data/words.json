@@ -426,5 +426,18 @@
     "simple": "Design tricks in apps or websites that push you to spend or agree to more than you meant to, such as hidden extra fees, pre-ticked boxes or confusing buttons.",
     "example": "A 'Cancel' button hidden in grey while the 'Buy more' button glows green like a festival light.",
     "whyNow": "MP Raghav Chadha accused food delivery apps of hidden checkout fees and opaque algorithms."
+  },
+  {
+    "id": "calibrated-tightening",
+    "word": "Calibrated tightening",
+    "scene": "bank",
+    "labels": [
+      "RBI stance",
+      "Rates ↑"
+    ],
+    "added": "2026-12-28",
+    "simple": "A central bank's way of saying: 'we will raise rates or reduce spare money step by step, as needed, and watch the data after every step'.",
+    "example": "Like turning up the heat on a dosa tawa in small turns, not boiling the pan in one go.",
+    "whyNow": "The RBI kept this stance after its 50 bps hike to 6.00%, and its bulletin says inflation is turning stubborn."
   }
 ]
