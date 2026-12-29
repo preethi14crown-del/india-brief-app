@@ -1451,5 +1451,57 @@
         "url": "https://www.autocarindia.com/car-news-amp/november-2026-car-retail-sales-kia-overtakes-toyota-for-fifth-spot-441521"
       }
     ]
+  },
+  {
+    "id": "lakme",
+    "name": "Lakmé",
+    "era": "1952 – today",
+    "tagline": "The Indian beauty brand born from a plan to save foreign exchange.",
+    "added": "2026-12-29",
+    "acts": [
+      {
+        "title": "The situation",
+        "scene": "factory",
+        "labels": [
+          "1952",
+          "Imported cosmetics"
+        ],
+        "text": "In the early 1950s newly independent India was short of foreign money, and stylish cosmetics were mostly imported. Reports say Prime Minister Jawaharlal Nehru urged JRD Tata to find a home-grown option."
+      },
+      {
+        "title": "The big idea",
+        "scene": "idea",
+        "labels": [
+          "Tata Oil Mills",
+          "Made in India"
+        ],
+        "text": "Tata Oil Mills started Lakmé in 1952. The name comes from the French form of 'Lakshmi', the goddess of beauty and wealth, and from a French opera called Lakmé."
+      },
+      {
+        "title": "What happened",
+        "scene": "market-up",
+        "labels": [
+          "1996",
+          "HUL"
+        ],
+        "text": "Lakmé became one of India's best-known beauty names, famous for lipsticks and for Lakmé Fashion Week. In 1996 the brand moved to Hindustan Lever, now Hindustan Unilever (HUL)."
+      },
+      {
+        "title": "The lesson",
+        "scene": "campaign",
+        "labels": [
+          "Local + aspirational"
+        ],
+        "text": "A product can be local and still feel glamorous. Lakmé sold beauty without making Indian women feel they had to buy foreign."
+      }
+    ],
+    "lesson": "Solve a national problem and an aspirational desire at once, and the brand gets both purpose and pull.",
+    "steal": "Pick one thing people in your city buy from far away and ask how a local, stylish version could feel just as special.",
+    "sources": [
+      {
+        "name": "Wikipedia: Lakmé",
+        "url": "https://en.wikipedia.org/wiki/Lakm%C3%A9"
+      }
+    ]
   }
 ]

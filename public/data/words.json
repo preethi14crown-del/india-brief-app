@@ -439,5 +439,18 @@
     "simple": "A central bank's way of saying: 'we will raise rates or reduce spare money step by step, as needed, and watch the data after every step'.",
     "example": "Like turning up the heat on a dosa tawa in small turns, not boiling the pan in one go.",
     "whyNow": "The RBI kept this stance after its 50 bps hike to 6.00%, and its bulletin says inflation is turning stubborn."
+  },
+  {
+    "id": "qip",
+    "word": "QIP (Qualified Institutions Placement)",
+    "scene": "money-in",
+    "labels": [
+      "QIP",
+      "SpiceJet ₹5,500 cr"
+    ],
+    "added": "2026-12-29",
+    "simple": "A way for a listed company to raise money quickly by selling new shares to big institutions like mutual funds and insurers, instead of to the general public.",
+    "example": "Like a shop owner asking three rich regular customers to pre-pay for next year, instead of running a public sale.",
+    "whyNow": "SpiceJet's board approved raising up to ₹5,500 crore through options such as QIPs, rights issues and private placements."
   }
 ]

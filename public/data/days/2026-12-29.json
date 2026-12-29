@@ -1,0 +1,524 @@
+{
+  "date": "2026-12-29",
+  "summary": [
+    "Sensex and Nifty rose on 28 December, led by banks and realty; Carlsberg India's strong listing shows IPO appetite.",
+    "Parliament moved to end arrest powers of GST officers, and SEBI told brokers to stop publishing IPO grey-market prices.",
+    "Aviation is in focus: SpiceJet's cash crunch, IndiGo's cloud outage, Air India's A350 debut and easier rules for new airlines."
+  ],
+  "marketMood": {
+    "mood": "up",
+    "text": "Sensex 82,519.08 (+0.41%), Nifty 25,390.65 (+0.44%) at the close on 28 December"
+  },
+  "featuredLegend": "lakme",
+  "featuredWord": "qip",
+  "stories": [
+    {
+      "id": "sensex-dec28-gains",
+      "category": "markets",
+      "title": "Dalal Street ends Monday on a high note",
+      "scene": "market-up",
+      "labels": [
+        "Sensex +340",
+        "Nifty 25,390"
+      ],
+      "simple": "On Monday 28 December the Sensex (the index of 30 big BSE companies) closed at 82,519.08, up 339.88 points or 0.41%. The Nifty 50 closed at 25,390.65, up 110.25 points. Banks and realty stocks led the climb.",
+      "remember": "Think of the Sensex as the class topper's report card: when banks and realty score well, the whole average rises.",
+      "why": "A rising market makes companies feel confident about IPOs and fundraising, which affects hiring and ad budgets.",
+      "details": [
+        "Analysts quoted said the Nifty has support near 25,200 and resistance around 25,500-25,600.",
+        "These are the closing numbers for 28 December, not today's."
+      ],
+      "sources": [
+        {
+          "name": "Zee Business",
+          "url": "https://www.zeebiz.com/market-news/news-closing-bell-sensex-jumps-340-points-nifty-reclaims-25390-bank-nifty-it-stocks-lead-rally-what-next-407753"
+        },
+        {
+          "name": "DD News",
+          "url": "https://ddnews.gov.in/en/sensex-jumps-340-points-nifty-closes-above-25390-as-banking-realty-stocks-rally/"
+        }
+      ]
+    },
+    {
+      "id": "gst-bills-lok-sabha",
+      "category": "policy",
+      "title": "Parliament moves to take arrest powers away from GST officers",
+      "scene": "regulator",
+      "labels": [
+        "3 GST bills",
+        "Prosecution ₹5 cr"
+      ],
+      "simple": "On 24 December the Lok Sabha passed three GST amendment bills by voice vote. They aim to remove the power of GST officers to arrest taxpayers and raise the threshold for criminal prosecution (reports say from ₹1 crore to ₹5 crore). The bills still need to clear the Rajya Sabha.",
+      "remember": "It is like telling the tax inspector: you can send a notice, but you can't send the police for small mistakes.",
+      "why": "Less fear of arrest can make doing business easier for small traders and brands, while the tax department still chases large evaders.",
+      "details": [
+        "Reports say the Integrated GST changes start 1 January 2027, and Central and Union Territory GST changes from 1 April 2027, once Parliament passes them.",
+        "Different outlets describe a few details differently, so the final law text matters."
+      ],
+      "sources": [
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/latest/economy/story/lok-sabha-passes-three-gst-amendment-bills-arrest-powers-prosecution-threshold-and-tax-notices-in-focus-575574-2026-12-24"
+        },
+        {
+          "name": "Deccan Herald",
+          "url": "https://deccanherald.com/india/lok-sabha-passes-three-gst-amendment-bills-to-scrap-arrest-powers-of-tax-officers-raise-prosecution-threshold-4266344"
+        }
+      ]
+    },
+    {
+      "id": "gst-collections-doubled",
+      "category": "economy",
+      "title": "GST collections have roughly doubled since 2017-18",
+      "scene": "money-in",
+      "labels": [
+        "₹1.85 lakh cr/month",
+        "₹89,000 cr then"
+      ],
+      "simple": "Finance Minister Nirmala Sitharaman told the Rajya Sabha on 28 December that average monthly GST (Goods and Services Tax) collection reached about ₹1.85 lakh crore in 2025-26. In 2017-18, the first year of GST, it was about ₹89,000 crore a month.",
+      "remember": "Imagine your monthly pocket money doubling in eight years, though prices also rose along the way.",
+      "why": "Higher GST means more tax money for roads, welfare and spending, and a bigger formal economy that brands sell into.",
+      "details": [
+        "Part of the rise comes from inflation and more businesses joining the tax net, not only from real growth.",
+        "This is the government's own figure given to Parliament."
+      ],
+      "sources": [
+        {
+          "name": "The Tribune (ANI)",
+          "url": "https://www.tribuneindia.com/news/business/average-monthly-gst-collections-double-to-rs-1-85-lakh-crore-since-2017-18-fm-sitharaman"
+        }
+      ]
+    },
+    {
+      "id": "sebi-gmp-advisory",
+      "category": "policy",
+      "title": "SEBI tells brokers to stop publishing IPO 'grey market' prices",
+      "scene": "regulator",
+      "labels": [
+        "SEBI",
+        "GMP curbed"
+      ],
+      "simple": "SEBI, India's market regulator, issued an advisory on 16 December asking regulated entities not to publish or link to Grey Market Premium (GMP) figures for IPOs. GMP is an unofficial, unregulated number showing what people informally pay above an IPO's issue price. SEBI says it should not be treated as a guide to listing price.",
+      "remember": "GMP is like the street rumour about how well a movie will do before release. Fun, but not the box office.",
+      "why": "Many first-time investors chase IPOs because of GMP. Removing it may push them to read the actual company numbers.",
+      "details": [
+        "A November 2026 SEBI note had already warned against GMP.",
+        "One report says GMP is still quoted on some platforms, so the effect is still unfolding."
+      ],
+      "sources": [
+        {
+          "name": "Moneylife",
+          "url": "https://www.moneylife.in/article/sebi-cracks-down-on-ipo-grey-market-premium-publicity-tells-intermediaries-not-to-publish-gmp-figures/82482.html"
+        },
+        {
+          "name": "CalcGuru",
+          "url": "https://calcguru.in/tax-updates/sebi-advisory-16-december-2026-gmp-links-widgets-regulated-entities/"
+        }
+      ]
+    },
+    {
+      "id": "carlsberg-india-listing",
+      "category": "markets",
+      "title": "Carlsberg India lists at a 20% premium after a 64x-subscribed IPO",
+      "scene": "ipo",
+      "labels": [
+        "+20% listing",
+        "64.76x demand"
+      ],
+      "simple": "Shares of Carlsberg India (the Indian arm of the Danish brewer) began trading on 24 December at ₹510 on the BSE, about 20% above the IPO price of ₹425. The public portion of the IPO was subscribed about 64.76 times, meaning investors bid for 64 times the shares on offer.",
+      "remember": "Like a concert with 64 people fighting for every one ticket: opening-day prices usually jump.",
+      "why": "A strong beer-maker debut shows investors like premium consumer brands, which could encourage more FMCG and alcohol-sector listings.",
+      "details": [
+        "On the NSE the stock listed at ₹509, about 19.76% above the issue price.",
+        "A listing gain only shows day-one demand, not how the stock will do later."
+      ],
+      "sources": [
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/markets/trending-stocks/story/carlsberg-india-make-strong-stock-market-debut-shares-list-at-20-premium-check-fresh-targets-575435-2026-12-24"
+        },
+        {
+          "name": "Angel One",
+          "url": "https://www.angelone.in/news/ipos/carlsberg-india-share-price-stock-lists-at-510-00-with-a-20-00-premium-on-bse"
+        }
+      ]
+    },
+    {
+      "id": "new-airlines-easier-rules",
+      "category": "policy",
+      "title": "India weighs easier rules for new airlines as Adani's name comes up",
+      "scene": "regulator",
+      "labels": [
+        "IndiGo+Air India ~90%",
+        "New airlines?"
+      ],
+      "simple": "Reuters reported on 24 December that the government is considering easing rules on pilot hiring, international flying and regional route duties to attract new airlines. A trade body has said IndiGo and Air India Group control about 90.7% of domestic flying. Reports link the talks to a possible Adani Group entry, but these are proposals and Adani has denied airline plans in some reports.",
+      "remember": "Two giant restaurants own almost every table in town, so the municipality is thinking of making it cheaper to open a third.",
+      "why": "More competition can mean lower fares, new jobs and bigger ad budgets, but only if the rules really change.",
+      "details": [
+        "Reports say the Adani Group wants a rule changed that limits airport operators to a 10% stake in an airline.",
+        "Nothing is final yet. Spokespersons did not respond to Reuters."
+      ],
+      "sources": [
+        {
+          "name": "Khaleej Times (Reuters)",
+          "url": "https://www.khaleejtimes.com/business/india-weighs-easing-pilot-fleet-rules-for-new-airlines-sources-say"
+        },
+        {
+          "name": "Business Upturn",
+          "url": "https://businessupturn.com/finance/stock-market/india-weighs-easing-pilot-and-fleet-rules-for-new-airlines-as-adani-eyes-aviation-indigo-shares-off-day-high/"
+        }
+      ]
+    },
+    {
+      "id": "spicejet-pause-fundraise",
+      "category": "startups",
+      "title": "SpiceJet pauses scheduled flying while hunting ₹5,500 crore",
+      "scene": "money-out",
+      "labels": [
+        "₹5,500 cr plan",
+        "FY26 loss ₹1,843 cr"
+      ],
+      "simple": "SpiceJet told the government it would pause scheduled flights in early December, running charters only, and reports say the pause was extended; the exact end date is unclear in reports. Its board approved raising up to ₹5,500 crore through routes like QIPs and rights issues. The airline reported a standalone FY26 loss of ₹1,843 crore.",
+      "remember": "A car with an empty fuel tank can't go anywhere, no matter how good the engine is.",
+      "why": "If a weak airline stops flying, travellers have fewer choices and fares can rise, which is exactly the worry behind the new-airline rules.",
+      "details": [
+        "The ₹5,500 crore is a plan with no named investors yet, not cash already received.",
+        "Reports disagree on whether the pause ended on 10, 17 or 31 December."
+      ],
+      "sources": [
+        {
+          "name": "Goodreturns",
+          "url": "https://www.goodreturns.in/news/spicejet-extends-flight-suspension-till-december-17-amid-financial-crisis-rs-5-500-crore-fundraisin-1553035.html"
+        },
+        {
+          "name": "Aviation A2Z",
+          "url": "https://aviationa2z.com/index.php/2026/12/05/spicejet-suspends-scheduled-flights-amid-cash-crunch/"
+        }
+      ]
+    },
+    {
+      "id": "indigo-azure-outage",
+      "category": "tech",
+      "title": "One cloud glitch grounded nearly 300 IndiGo flights",
+      "scene": "phone",
+      "labels": [
+        "Azure outage",
+        "287 cancelled"
+      ],
+      "simple": "On 14 December a Microsoft Azure (cloud computing) storage problem hit IndiGo's booking and check-in systems. India's civil aviation ministry said 287 of IndiGo's 2,253 scheduled flights were cancelled by early afternoon. IndiGo offered a full refund or a free change to another flight.",
+      "remember": "It is like every cashier at a mall losing the billing computer at once. The shop is fine, the system isn't.",
+      "why": "Big brands depend on a few cloud companies. One outage far away can strand your customers and dent your reputation.",
+      "details": [
+        "Reports say systems were restored around 6 am local time on 14 December.",
+        "Counts varied by outlet from about 250 to nearly 300 cancellations."
+      ],
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/microsoft-azure-outage-disrupts-270-indigo-flights"
+        },
+        {
+          "name": "Khaleej Times",
+          "url": "https://www.khaleejtimes.com/aviation/indigo-systems-back-up-microsoft-outage-disrupt-flights"
+        }
+      ]
+    },
+    {
+      "id": "air-india-a350-1000",
+      "category": "brands",
+      "title": "Air India's new A350-1000 makes its international debut on Delhi-London",
+      "scene": "launch",
+      "labels": [
+        "A350-1000",
+        "358 seats"
+      ],
+      "simple": "Air India put its first Airbus A350-1000 on the Delhi-London Heathrow route from 20 December. Its published layout has 44 business, 32 premium economy and 282 economy seats. Its first commercial flights were domestic, Delhi-Mumbai and Delhi-Bengaluru, on 17 and 18 December.",
+      "remember": "It is like a restaurant testing its fancy new menu on the busiest festive weekend.",
+      "why": "Premium cabins and the London route are about brand image. Air India is trying to win back the 'premium' tag.",
+      "details": [
+        "Air India says the jet will fly the route from 20 to 31 December; later plans are not yet confirmed.",
+        "The first jet reached Delhi on 9 December and the second on 14 December."
+      ],
+      "sources": [
+        {
+          "name": "Air India press release",
+          "url": "https://www.airindia.com/in/en/newsroom/press-release/air-india-first-a350-1000-delhi-london-heathrow-flights.html"
+        },
+        {
+          "name": "Air Journal",
+          "url": "https://www.air-journal.fr/en/2026-12-21-air-india-is-sending-its-new-airbus-a350-1000-to-london-heathrow-for-the-festive-season-5285030.html"
+        }
+      ]
+    },
+    {
+      "id": "dove-sinkfluencing",
+      "category": "brands",
+      "title": "Dove enters face wash with a 'Sinkfluencing' campaign",
+      "scene": "campaign",
+      "labels": [
+        "Dove Derma Face+",
+        "Sinkfluencing"
+      ],
+      "simple": "Dove, a Hindustan Unilever brand, launched the Derma Face+ cleansers, its entry into the face-cleansing category, with a digital-first campaign called 'Sinkfluencing'. The campaign asks a cheeky question: do the active ingredients in a face wash help your skin or just go down the sink? The range uses 2% Bio Ceramide plus ingredients like niacinamide and salicylic acid.",
+      "remember": "Fun trick: turn the problem every face wash has, that you rinse it off, into the joke.",
+      "why": "Skincare is a crowded, ingredient-obsessed market. A smart hook can matter more than a bigger ad budget.",
+      "details": [
+        "Campaign reach and agency details were not found in coverage.",
+        "'Sinkfluencing' is a pun on influencers, made for social media."
+      ],
+      "sources": [
+        {
+          "name": "afaqs",
+          "url": "https://www.afaqs.com/news/advertising/dove-puts-the-spotlight-on-rinse-off-skincare-with-sinkfluencing-12907203"
+        },
+        {
+          "name": "MediaNews4U",
+          "url": "https://www.medianews4u.com/dove-enters-face-cleansing-category-with-derma-face-range-launches-sinkfluencing-campaign/"
+        }
+      ]
+    },
+    {
+      "id": "skillmatics-600cr",
+      "category": "startups",
+      "title": "Skillmatics raises ₹600 crore led by Premji Invest",
+      "scene": "money-in",
+      "labels": [
+        "₹600 cr",
+        "Premji Invest"
+      ],
+      "simple": "Skillmatics, a Mumbai-based maker of educational games and toys, raised about ₹600 crore (roughly $65 million) in a round led by Premji Invest, announced on 14 December. Existing investors Asiana Fund and Sofina also took part. The round mixes fresh money with a secondary part, where old investors sell some shares.",
+      "remember": "A toy company that teaches kids while they play now has a big wallet to go global.",
+      "why": "Indian D2C and consumer brands that sell abroad (US, UK) are getting serious investor attention.",
+      "details": [
+        "The money is for growth in the US, India and UK.",
+        "The final valuation has not been disclosed."
+      ],
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/toys-games-brand-skillmatics-raises-rs-600-cr-funding-premji-invest"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/toy-maker-skillmatics-raises-₹600-cr-from-premji-invest-sofina/"
+        }
+      ]
+    },
+    {
+      "id": "traya-series-c",
+      "category": "startups",
+      "title": "Hair-care startup Traya raises ₹500 crore from Verlinvest",
+      "scene": "money-in",
+      "labels": [
+        "Traya",
+        "₹500 cr Series C"
+      ],
+      "simple": "Hair-health brand Traya raised about ₹500 crore ($54 million) in a Series C round (a later-stage funding round) from Belgian investor Verlinvest. Reports say about ₹150 crore is fresh capital and ₹350 crore is secondary, where existing holders sell shares. Reported valuation is around ₹3,000-3,200 crore.",
+      "remember": "Not every dollar goes to the business. Some goes to early backers cashing out.",
+      "why": "Health and wellness D2C brands are still attracting big cheques even when overall startup funding is cooling.",
+      "details": [
+        "Different outlets differ slightly on the valuation.",
+        "Inc42 had earlier reported talks for about ₹300 crore."
+      ],
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/hair-health-startup-traya-raises-rs-500-cr-from-verlinvest"
+        },
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/news/traya-raises-54-mn-from-verlinvest-in-series-c-round-12936072"
+        }
+      ]
+    },
+    {
+      "id": "startup-funding-week-dec25",
+      "category": "startups",
+      "title": "Indian startup funding slips 27% in the Christmas week",
+      "scene": "money-out",
+      "labels": [
+        "$184.7 mn",
+        "-27% week-on-week"
+      ],
+      "simple": "Inc42 says Indian startups raised about $184.7 million in the week of 21-25 December, down 27% from $253.1 million the week before. E-commerce led, drawing about $130.1 million across seven deals. Different trackers use different cut-offs, so totals vary.",
+      "remember": "Funding in holiday week is like restaurant bookings on Christmas Eve: quieter.",
+      "why": "Funding is lumpy and often dips around holidays. A one-week drop is not a trend by itself.",
+      "details": [
+        "Compare totals only within the same tracker.",
+        "Inc42 counted $253.1 million for the previous week."
+      ],
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/"
+        },
+        {
+          "name": "Inc42 (previous week)",
+          "url": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/"
+        }
+      ]
+    },
+    {
+      "id": "instamart-eternal-city-exits",
+      "category": "startups",
+      "title": "Quick commerce shake-up: Instamart pulls back from small cities",
+      "scene": "delivery-race",
+      "labels": [
+        "Instamart exits ~10 cities",
+        "Eternal record high"
+      ],
+      "simple": "Reports say Swiggy's Instamart decided to exit about 10 smaller cities to cut losses, and that Eternal (owner of Zomato and Blinkit) may do something similar, per people cited by Moneycontrol. Swiggy shares rose about 10% from 8 to 10 December, and Eternal touched an all-time high of ₹410 on 10 December.",
+      "remember": "In a food-delivery race, sometimes the smart move is to run fewer laps, not more.",
+      "why": "Investors want quick commerce to make money, not just chase orders. Fewer cities means smaller losses.",
+      "details": [
+        "Eternal's reported city shutdown is from unnamed sources, not an official announcement.",
+        "Reports say Zepto's IPO valuation target was cut to about $3 billion."
+      ],
+      "sources": [
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/markets/stocks/story/swiggy-shares-jump-10-eternal-hits-52-week-high-heres-why-572078-2026-12-09"
+        },
+        {
+          "name": "Lapaas Voice",
+          "url": "https://lapaasvoice.com/quick-commerce-shake-up-eternal-gains-7-swiggy-jumps-10-on-profitability-hopes/"
+        }
+      ]
+    },
+    {
+      "id": "eternal-profit-swiggy-loss",
+      "category": "markets",
+      "title": "Eternal made a profit, Swiggy a loss in the same quarter",
+      "scene": "market-up",
+      "labels": [
+        "Eternal +₹125 cr",
+        "Swiggy -₹922 cr"
+      ],
+      "simple": "According to Upstox, Eternal earned a net profit of ₹125 crore in Q2 FY27 (July-September 2026), while Swiggy lost ₹922 crore in the same quarter. Eternal runs Zomato and Blinkit; Swiggy runs food delivery and Instamart.",
+      "remember": "Same race, two runners: one is ahead on the scoreboard, the other is still paying for the shoes.",
+      "why": "Profit is the real test. It shows who can keep investing without burning cash.",
+      "details": [
+        "Reported figures come from Upstox's comparison article.",
+        "Different companies report on different schedules, so compare carefully."
+      ],
+      "sources": [
+        {
+          "name": "Upstox",
+          "url": "https://upstox.com/news/market-news/stocks/eternal-vs-swiggy-know-how-eternal-outpaced-swiggy-in-growth-profitability-and-stock-return-in-2026/article-205617/"
+        }
+      ]
+    },
+    {
+      "id": "startup-layoffs-2026",
+      "category": "startups",
+      "title": "Startup layoffs in 2026: counts differ, trend is clear",
+      "scene": "money-out",
+      "labels": [
+        "4,300-6,400 jobs",
+        "Krutrim cuts again"
+      ],
+      "simple": "Inc42 counted over 4,300 startup job cuts in 2026, while another report citing the Economic Times and Longhouse data said up to 6,400 across 49 companies. Reasons include AI adoption, a funding squeeze and a government ban on real-money gaming. AI company Krutrim also cut roughly 20-25 more jobs in a recent round.",
+      "remember": "Two people counting a crowd will rarely get the same number, but both can tell you it's shrinking.",
+      "why": "Careers in startups are riskier than they look. Skills that work with AI, not against it, are safer bets.",
+      "details": [
+        "Gaming startup Zupee reportedly cut nearly all staff in October 2026 after leaving real-money gaming.",
+        "Exact Krutrim numbers vary by outlet."
+      ],
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/startup-workforce-reset-4000-jobs-gone-in-ai-adoption-business-resets-in-2026/"
+        },
+        {
+          "name": "Inc42 (Krutrim)",
+          "url": "https://inc42.com/buzz/krutrim-cuts-nearly-half-of-remaining-workforce-in-fresh-layoffs/"
+        }
+      ]
+    },
+    {
+      "id": "jiostar-toughest-rivalry",
+      "category": "brands",
+      "title": "JioStar bets on 'The Toughest Rivalry' again for India vs Australia",
+      "scene": "tv",
+      "labels": [
+        "JioStar",
+        "BGT Jan 21"
+      ],
+      "simple": "JioStar's promotion for the next Border-Gavaskar Trophy leans on 'The Toughest Rivalry'. The 2024-25 series drew about 192.5 million TV viewers, reported as a 74% rise over the previous edition. Reports say the 2026-27 series starts 21 January 2027.",
+      "remember": "Give a sports contest a catchy nickname and the audience starts treating it like a blockbuster.",
+      "why": "Cricket is India's biggest ad magnet. A strong tagline helps the broadcaster sell ad slots.",
+      "details": [
+        "Pat Cummins called it 'statistically the hardest series to win' for Australia in coverage.",
+        "Viewership numbers come from the broadcaster's own figures."
+      ],
+      "sources": [
+        {
+          "name": "Sports Mint Media",
+          "url": "https://sportsmintmedia.com/bgt-2024-25-sets-record-with-192-5-million-tv-viewers-surpassing-previous-series-by-74/"
+        },
+        {
+          "name": "Mykhel",
+          "url": "https://www.mykhel.com/cricket/travis-head-calls-india-one-of-australias-toughest-tests-ahead-of-border-gavaskar-trophy-2027-462299.html"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What did Carlsberg India's shares list at on the BSE on 24 December?",
+      "options": [
+        "₹425",
+        "₹510",
+        "₹268",
+        "₹539"
+      ],
+      "answer": 1,
+      "explain": "They listed at ₹510, about 20% above the ₹425 IPO price."
+    },
+    {
+      "q": "What do the three GST amendment bills passed by the Lok Sabha aim to remove?",
+      "options": [
+        "GST on food",
+        "Arrest powers of GST officers",
+        "The GST Council",
+        "Input tax credit"
+      ],
+      "answer": 1,
+      "explain": "They aim to remove arrest powers and raise the prosecution threshold."
+    },
+    {
+      "q": "What is SpiceJet planning to raise, according to its board approval?",
+      "options": [
+        "₹550 crore",
+        "₹1,843 crore",
+        "₹5,500 crore",
+        "₹600 crore"
+      ],
+      "answer": 2,
+      "explain": "The board approved raising up to ₹5,500 crore. It is a plan, not money received."
+    },
+    {
+      "q": "Lakmé was started by which business group?",
+      "options": [
+        "Godrej",
+        "Tata",
+        "Birla",
+        "Reliance"
+      ],
+      "answer": 1,
+      "explain": "Lakmé began in 1952 under Tata Oil Mills."
+    },
+    {
+      "q": "What does QIP stand for?",
+      "options": [
+        "Quick Income Plan",
+        "Qualified Institutions Placement",
+        "Quarterly Investment Plan",
+        "Quality Index Price"
+      ],
+      "answer": 1,
+      "explain": "A QIP lets a listed company raise money by selling shares to big institutions."
+    }
+  ]
+}
