@@ -1503,5 +1503,56 @@
         "url": "https://en.wikipedia.org/wiki/Lakm%C3%A9"
       }
     ]
+  },
+  {
+    "id": "tata-salt",
+    "name": "Tata Salt",
+    "era": "1983 – today",
+    "tagline": "How a pinch of salt became a promise of trust.",
+    "added": "2026-12-30",
+    "acts": [
+      {
+        "title": "The situation",
+        "scene": "shop",
+        "labels": [
+          "1983",
+          "Loose salt"
+        ],
+        "text": "In the early 1980s, many Indian homes bought loose salt that was not packaged. Iodine, a nutrient the body needs, was missing in many diets."
+      },
+      {
+        "title": "The big idea",
+        "scene": "idea",
+        "labels": [
+          "Packaged",
+          "Iodised"
+        ],
+        "text": "Tata Salt launched in 1983 as packaged, iodised salt, with the line “Desh ka namak”, the nation’s salt, promising purity and trust in a basic kitchen item."
+      },
+      {
+        "title": "What happened",
+        "scene": "market-up",
+        "labels": [
+          "Kitchen staple"
+        ],
+        "text": "Packaged salt became normal in Indian kitchens, and Tata Salt grew into one of India’s best-known household brands."
+      },
+      {
+        "title": "The lesson",
+        "scene": "campaign",
+        "labels": [
+          "Trust sells"
+        ],
+        "text": "Even a cheap everyday product can become a premium brand if you add trust, packaging and a clear promise."
+      }
+    ],
+    "lesson": "Turn a commodity into a brand by selling trust and consistency, not just the product.",
+    "steal": "Pick something people buy without thinking, such as tea or notebooks, and ask how packaging and a trust promise could make it special.",
+    "sources": [
+      {
+        "name": "Wikipedia: Tata Salt",
+        "url": "https://en.wikipedia.org/wiki/Tata_Salt"
+      }
+    ]
   }
 ]

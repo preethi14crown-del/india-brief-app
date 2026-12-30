@@ -452,5 +452,17 @@
     "simple": "A way for a listed company to raise money quickly by selling new shares to big institutions like mutual funds and insurers, instead of to the general public.",
     "example": "Like a shop owner asking three rich regular customers to pre-pay for next year, instead of running a public sale.",
     "whyNow": "SpiceJet's board approved raising up to ₹5,500 crore through options such as QIPs, rights issues and private placements."
+  },
+  {
+    "id": "ebitda",
+    "word": "EBITDA",
+    "scene": "money-in",
+    "labels": [
+      "Operating profit"
+    ],
+    "added": "2026-12-30",
+    "simple": "EBITDA means earnings before interest, tax, depreciation and amortisation. It shows how much a business makes from its core operations before some big costs.",
+    "example": "If your chai stall earns ₹100 from tea after paying for milk and staff, that ₹100 is like EBITDA before you pay loan interest, tax or the cost of the stove wearing out.",
+    "whyNow": "Blinkit was reported to be adjusted EBITDA-positive at about ₹184 crore in July–September 2026."
   }
 ]

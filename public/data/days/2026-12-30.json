@@ -1,0 +1,617 @@
+{
+  "date": "2026-12-30",
+  "summary": [
+    "Sensex fell about 337 points on oil and US yields; the RBI has raised repo to 6%.",
+    "Instamart is leaving small cities while Blinkit turns EBITDA-positive.",
+    "Battery Smart, Acko and FarEye head to the IPO market; Atomberg listed strongly."
+  ],
+  "marketMood": {
+    "mood": "down",
+    "text": "Sensex 82,181.98 (−337), Nifty 25,274.85 (−116) at the close on 29 Dec."
+  },
+  "featuredLegend": "tata-salt",
+  "featuredWord": "ebitda",
+  "stories": [
+    {
+      "id": "sensex-falls-dec29",
+      "category": "markets",
+      "title": "Sensex slips 337 points as oil and US yields rise",
+      "scene": "market-down",
+      "labels": [
+        "Sensex −337",
+        "Nifty 25,275"
+      ],
+      "simple": "On 29 December the Sensex closed at 82,181.98, down about 337 points (0.4%). The Nifty ended at 25,274.85, down about 116 points. Traders blamed rising crude oil prices and higher US bond yields.",
+      "remember": "Think of the market as a nervous cricket crowd: when oil gets pricey and US bonds pay more, everyone starts eyeing the exit.",
+      "why": "Costlier oil raises fuel and transport costs for brands, and higher US yields can pull foreign money out of Indian shares.",
+      "details": [
+        "PSU bank stocks were the biggest losers; pharma and healthcare held up better.",
+        "One report puts Brent crude near $91 a barrel and the rupee near ₹93.5 per dollar; treat these as reported, not official, figures.",
+        "These are closing numbers for 29 December."
+      ],
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
+        },
+        {
+          "name": "Equitymaster",
+          "url": "https://www.equitymaster.com/indian-share-markets/12/29/2026/Sensex-Today-Ends-337-Points-Lower--Nifty-Below-25300--Nifty-Defence-Index-Down-19"
+        }
+      ]
+    },
+    {
+      "id": "rbi-repo-hike-6",
+      "category": "economy",
+      "title": "RBI raised its repo rate to 6% this month",
+      "scene": "bank",
+      "labels": [
+        "Repo 6%",
+        "+50 bps",
+        "Inflation 6.09%"
+      ],
+      "simple": "Reports say the RBI raised the repo rate (the interest rate at which banks borrow from the RBI) by 50 basis points to 6% at its December meeting. Retail inflation was about 6.09% in October, just above the RBI’s 6% upper comfort limit.",
+      "remember": "Raising the repo rate is like the RBI turning down the heat on a pot that is boiling over.",
+      "why": "Higher rates make home, car and business loans costlier, which can slow buying of cars, homes and big-ticket brands.",
+      "details": [
+        "One report says the RBI raised its FY27 growth forecast to 7.5% from 7.1%.",
+        "The FY27 inflation forecast was reported as 5.3%.",
+        "Sources differ slightly on the exact decision date and the earlier rate, so check the RBI statement."
+      ],
+      "sources": [
+        {
+          "name": "Angel One",
+          "url": "https://www.angelone.in/news/research/rbi-monetary-policy-review-report-december-2026-repo-rate-hiked-by-50-bps-to-6-growth-and-inflation-projections"
+        },
+        {
+          "name": "Infomerics",
+          "url": "https://infomericstorage.blob.core.windows.net/uploads/rbi_mpc_dec26_ac60d485eb.pdf"
+        }
+      ]
+    },
+    {
+      "id": "gst-einvoice-jan-2027",
+      "category": "policy",
+      "title": "GST e-invoicing widens from 1 January 2027",
+      "scene": "regulator",
+      "labels": [
+        "GST",
+        "1 Jan 2027",
+        "E-invoice"
+      ],
+      "simple": "From 1 January 2027, mandatory GST e-invoicing is reported to cover reverse-charge self-invoices and imports of services. An e-invoice is a bill registered on the government GST portal so it gets a unique number.",
+      "remember": "It is like every bill getting an official passport stamp before it can travel.",
+      "why": "Small and mid-sized firms that buy services from abroad will need tidier billing systems and accountants who keep up.",
+      "details": [
+        "Reports say firms could generate invoice numbers voluntarily between 15 and 31 December to prepare.",
+        "Reports also mention e-way bill numbers growing from 12 to 14 digits; sources differ, so confirm on the GSTN portal.",
+        "Other GST amendments are said to phase in around 1 April 2027."
+      ],
+      "sources": [
+        {
+          "name": "TaxGuru",
+          "url": "https://taxguru.in/goods-and-service-tax/gst-january-2027-rcm-invoicing-bills-compliance-calendar.html"
+        },
+        {
+          "name": "CAclubindia",
+          "url": "https://www.caclubindia.com/news/cgst-rules-2026-amended-e-invoicing-scope-expanded-from-1st-january-2027-26904.asp"
+        }
+      ]
+    },
+    {
+      "id": "battery-smart-drhp",
+      "category": "startups",
+      "title": "Battery Smart files for a ₹1,650 crore IPO",
+      "scene": "ipo",
+      "labels": [
+        "₹1,650 cr IPO",
+        "Loss ₹280 cr"
+      ],
+      "simple": "Battery-swapping startup Battery Smart filed draft papers (a DRHP, the first IPO document filed with SEBI) on 19 December. It plans a fresh issue of up to ₹1,500 crore and an offer for sale of up to ₹150 crore.",
+      "remember": "Instead of waiting to charge your phone, you swap the battery; Battery Smart does that for electric vehicles.",
+      "why": "It shows investors are ready to back electric mobility firms even when they lose money, which affects EV and delivery brands.",
+      "details": [
+        "In FY26 it reported revenue of ₹314.7 crore and a net loss of ₹280.1 crore.",
+        "About ₹772 crore of the fresh money would repay borrowings and ₹500 crore would buy lithium iron phosphate batteries.",
+        "ICICI Securities, UBS and JM Financial are the merchant bankers."
+      ],
+      "sources": [
+        {
+          "name": "MediaNama",
+          "url": "https://www.medianama.com/2026/12/223-battery-smart-sebi-1650-cr-ipo/"
+        },
+        {
+          "name": "Upstox",
+          "url": "https://upstox.com/news/market-news/ipo/new-ipo-alert-battery-smart-files-drhp-with-sebi-for-1-650-crore-public-offer/article-205326/"
+        }
+      ]
+    },
+    {
+      "id": "acko-fareye-ipo-papers",
+      "category": "startups",
+      "title": "Acko and FarEye also file IPO papers",
+      "scene": "ipo",
+      "labels": [
+        "Acko ₹1,250 cr",
+        "FarEye DRHP"
+      ],
+      "simple": "Insurer Acko is reported to have filed for an IPO with up to ₹1,250 crore of fresh shares plus an offer for sale. Software firm FarEye filed its DRHP with SEBI too, and its IPO will be only an offer for sale.",
+      "remember": "An offer for sale is early investors selling their seats, not the company getting new money.",
+      "why": "A busy IPO pipeline means more startup jobs, more public scrutiny, and more brands competing for investor attention.",
+      "details": [
+        "Acko details come from a tracker and are not fully confirmed.",
+        "FarEye’s filing was in YourStory’s 29 December roundup.",
+        "All of these are still at the draft stage."
+      ],
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-29-2026"
+        },
+        {
+          "name": "Inc42 IPO tracker",
+          "url": "https://inc42.com/features/indian-startup-ipo-tracker-2026/"
+        }
+      ]
+    },
+    {
+      "id": "atomberg-lists",
+      "category": "markets",
+      "title": "Atomberg lists 31% above IPO price",
+      "scene": "ipo",
+      "labels": [
+        "Atomberg",
+        "IPO ₹127",
+        "Listed ₹166"
+      ],
+      "simple": "Fan maker Atomberg listed on 18 December at ₹166 on the NSE, about 31% above its ₹127 IPO price. Its IPO was subscribed about 132 times. It closed the day at ₹177.95 on the BSE, up about 40%.",
+      "remember": "Subscribed 132 times means for every one seat on offer, 132 people raised their hands.",
+      "why": "A strong debut makes it easier for other consumer brands to raise money, but the company has reported losses.",
+      "details": [
+        "One report said the debut briefly valued it near $1.08 billion.",
+        "The IPO ran from 11 to 15 December.",
+        "Strong listings do not guarantee future profits."
+      ],
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/atomberg-lists-at-31-premium-over-ipo-price-on-nse/"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/atomberg-technologies-shares-close-40-higher-after-strong-market-debut"
+        }
+      ]
+    },
+    {
+      "id": "instamart-exits-10-cities",
+      "category": "startups",
+      "title": "Instamart to exit about 10 smaller cities",
+      "scene": "money-out",
+      "labels": [
+        "Instamart",
+        "−340 jobs",
+        "Loss ₹895 cr"
+      ],
+      "simple": "Swiggy confirmed that Instamart is recalibrating by leaving select Tier-II and Tier-III cities, and called the impact \"not material\". Reports say it follows about 340 layoffs. Swiggy shares jumped nearly 10% on the news.",
+      "remember": "Instamart is closing branches where it sells little and losing money, like a chai stall shutting early shifts.",
+      "why": "Quick commerce is moving from “grow at any cost” to “make money first”, which affects delivery jobs and small-town shoppers.",
+      "details": [
+        "The city names were not made public.",
+        "One report mentions a quarterly loss of ₹895 crore.",
+        "Share-price figures differ across outlets."
+      ],
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/swiggys-instamart-to-exit-10-cities-amid-restructuring-profitability-push"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/swiggy-jumps-nearly-10-amid-instamarts-plans-to-exit-10-cities/"
+        },
+        {
+          "name": "The Week",
+          "url": "https://www.theweek.in/news/biz-tech/2026/12/09/swiggy-instamart-closures-immaterial-regulatory-filing.html"
+        }
+      ]
+    },
+    {
+      "id": "blinkit-ebitda-positive",
+      "category": "startups",
+      "title": "Blinkit turns profitable at the operating level",
+      "scene": "money-in",
+      "labels": [
+        "Blinkit",
+        "EBITDA +₹184 cr"
+      ],
+      "simple": "Blinkit reported adjusted EBITDA (profit before interest, tax and some other costs) of about ₹184 crore in July–September 2026. It had 2,751 dark stores (small warehouses used for fast delivery) and targets 3,500 by March 2027.",
+      "remember": "Blinkit has stopped just running fast and started to also collect the prize money.",
+      "why": "The leader proving profits puts pressure on rivals and tells brands that paid ads on quick commerce apps can grow.",
+      "details": [
+        "Figures come from a secondary report citing Eternal’s shareholder letter.",
+        "It added 308 dark stores in the September quarter.",
+        "Adjusted EBITDA is not the same as final net profit."
+      ],
+      "sources": [
+        {
+          "name": "CRP Online",
+          "url": "https://www.crponline.in/blogs/insights/blinkit-ebitda-positive-instamart-zepto-economics-quick-commerce-ads-2027"
+        }
+      ]
+    },
+    {
+      "id": "quick-commerce-fees-up",
+      "category": "brands",
+      "title": "Quick commerce handling fees go up again",
+      "scene": "delivery-race",
+      "labels": [
+        "Fees up",
+        "Blinkit ₹13–14"
+      ],
+      "simple": "Blinkit, Zepto and Swiggy Instamart have raised handling charges, according to reports. Instamart’s charge reportedly rose from ₹10.99 to ₹13.68, and Blinkit’s from ₹5 to ₹13–14 in some areas.",
+      "remember": "The “free sample” era of ten-minute delivery is ending; now the bill has a small tip jar built in.",
+      "why": "Higher fees may cut small orders and push shoppers to bigger baskets, affecting FMCG brands.",
+      "details": [
+        "Zepto reportedly reinstated a handling charge on 2 December.",
+        "Amounts vary by city.",
+        "Figures come from secondary reports."
+      ],
+      "sources": [
+        {
+          "name": "PTC News",
+          "url": "https://www.ptcnews.tv/nation/blinkit-zepto-swiggy-handling-charges-hike-4433127"
+        },
+        {
+          "name": "CRP Online",
+          "url": "https://www.crponline.in/blogs/insights/quick-commerce-fees-bigger-dark-stores-what-brands-should-do-december-2026"
+        }
+      ]
+    },
+    {
+      "id": "flipkart-minutes-1300",
+      "category": "brands",
+      "title": "Flipkart Minutes crosses 1,300 dark stores",
+      "scene": "delivery-race",
+      "labels": [
+        "1,300 stores",
+        "Orders 4X"
+      ],
+      "simple": "Flipkart’s quick commerce arm, Flipkart Minutes, has crossed 1,300 dark stores, and orders have grown about four times in 2026, according to Indian Retailer.",
+      "remember": "The ten-minute delivery race now has one more sprinter.",
+      "why": "More players mean more competition for shoppers and for brand shelf space online.",
+      "details": [
+        "Dark stores are small local warehouses.",
+        "Competitors count their stores in thousands.",
+        "The growth figure is from the trade report."
+      ],
+      "sources": [
+        {
+          "name": "Indian Retailer",
+          "url": "https://indianretailer.com/news/flipkart-minutes-crosses-1300-dark-stores-orders-grow-4x-2026"
+        }
+      ]
+    },
+    {
+      "id": "dove-sinkfluencing",
+      "category": "brands",
+      "title": "Dove enters face cleansers with “Sinkfluencing”",
+      "scene": "campaign",
+      "labels": [
+        "Dove",
+        "Derma Face+"
+      ],
+      "simple": "Hindustan Unilever’s Dove launched Derma Face+ cleansers and a digital campaign called “Sinkfluencing”, with the line “For Your Skin, Not Your Sink”. It asks whether the good ingredients in a face wash just go down the drain.",
+      "remember": "It is a joke about the sink: your face wash should work on your face, not on the plumbing.",
+      "why": "It shows brands are using a playful idea plus a science claim to win in the crowded skincare category.",
+      "details": [
+        "The range has 2% Bio Ceramide plus ingredients like niacinamide and salicylic acid.",
+        "Dove claims 80% barrier strengthening from the first wash; this is a brand claim.",
+        "Dove calls its tech “Skin-Binding Actives”."
+      ],
+      "sources": [
+        {
+          "name": "afaqs",
+          "url": "https://www.afaqs.com/news/advertising/dove-puts-the-spotlight-on-rinse-off-skincare-with-sinkfluencing-12907203"
+        },
+        {
+          "name": "MediaNews4U",
+          "url": "https://www.medianews4u.com/dove-enters-face-cleansing-category-with-derma-face-range-launches-sinkfluencing-campaign/"
+        }
+      ]
+    },
+    {
+      "id": "godrej-hair-colours",
+      "category": "brands",
+      "title": "Godrej Expert becomes Godrej Hair Colours",
+      "scene": "launch",
+      "labels": [
+        "Godrej",
+        "New identity"
+      ],
+      "simple": "Godrej Consumer Products is dropping the “Expert” name and refreshing its range as Godrej Hair Colours, with new packaging. Products are renamed too: Expert Rich Crème becomes Rich Crème, and Selfie becomes Xpress.",
+      "remember": "Same hair dye, new name tag, so you can find your shade faster on the shelf.",
+      "why": "It is a lesson in rebranding a trusted product without changing its price or its fans.",
+      "details": [
+        "Prices stay the same, according to reports.",
+        "The company says 40 crore Indians use the brand each month.",
+        "The Expert name dates back to 2008."
+      ],
+      "sources": [
+        {
+          "name": "exchange4media",
+          "url": "https://www.exchange4media.com/industry-briefing-news/godrej-consumer-products-rebrands-godrej-expert-to-godrej-hair-colours-161680.html"
+        }
+      ]
+    },
+    {
+      "id": "ndtv-world-new-logo",
+      "category": "brands",
+      "title": "NDTV World unveils a new logo in Toronto",
+      "scene": "tv",
+      "labels": [
+        "NDTV World",
+        "Global Voice"
+      ],
+      "simple": "NDTV World revealed a new logo and identity on 10 December in Toronto, at a summit on India-Canada ties. Its new line is “India’s Global Voice”.",
+      "remember": "A news channel showing its new face abroad is like a cricketer unveiling a new jersey at an away match.",
+      "why": "It shows Indian media brands trying to speak to Indians abroad and to world audiences.",
+      "details": [
+        "The channel launched in October 2024.",
+        "The identity uses “India to the world” and “The world to India”.",
+        "NDTV is owned by the Adani Group."
+      ],
+      "sources": [
+        {
+          "name": "afaqs",
+          "url": "https://www.afaqs.com/news/media/ndtv-world-unveils-new-logo-brand-identity-12898852"
+        },
+        {
+          "name": "exchange4media",
+          "url": "https://www.exchange4media.com/industry-briefing-news/ndtv-world-unveils-new-logo-brand-identity-161215.html"
+        }
+      ]
+    },
+    {
+      "id": "electronics-exports-60bn",
+      "category": "economy",
+      "title": "India’s electronics exports may top $60 billion",
+      "scene": "factory",
+      "labels": [
+        "Exports $60 bn+",
+        "Phones ~$20 bn"
+      ],
+      "simple": "A senior government official said electronics exports should cross $60 billion in this financial year (FY27). Exports were reported at $38.4 billion in the first seven months.",
+      "remember": "India is learning to make the phone, not just buy it.",
+      "why": "More factories mean more manufacturing jobs and a stronger case for “Made in India” brands.",
+      "details": [
+        "Mobile phones were about $20 billion and other electronics about $18 billion in the official’s breakdown.",
+        "Another trade report guesses $65–68 billion; treat this as unconfirmed.",
+        "FY26 exports were about $48 billion."
+      ],
+      "sources": [
+        {
+          "name": "KNN India",
+          "url": "https://knnindia.co.in/news/newsdetails/sectors/indias-electronics-exports-expected-to-cross-usd-60-billion-in-fy27-meity-official"
+        }
+      ]
+    },
+    {
+      "id": "carrum-mobility-fleet",
+      "category": "founders",
+      "title": "Carrum Mobility reaches about 6,000 vehicles",
+      "scene": "money-in",
+      "labels": [
+        "Carrum",
+        "₹234 cr revenue"
+      ],
+      "simple": "Founder Karan Jain’s fleet-management business Carrum Mobility has grown to about 6,000 vehicles, with ₹234 crore revenue and ₹57.6 crore EBITDA in FY26, YourStory reports.",
+      "remember": "Carrum manages the cabs; the passengers never see it, but the engine runs on it.",
+      "why": "It shows that “boring” business-to-business startups can be profitable.",
+      "details": [
+        "Figures are from the YourStory roundup of 29 December.",
+        "EBITDA is operating profit before some costs.",
+        "Fleet firms often serve corporate travel."
+      ],
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-29-2026"
+        }
+      ]
+    },
+    {
+      "id": "zelio-fifth-factory",
+      "category": "startups",
+      "title": "Zelio plans its first factory in western India",
+      "scene": "factory",
+      "labels": [
+        "Zelio",
+        "5th factory"
+      ],
+      "simple": "Electric two- and three-wheeler maker Zelio E-Mobility plans its fifth factory in Maharashtra, its first in western India.",
+      "remember": "More factories closer to buyers means fewer long truck rides.",
+      "why": "It signals that EV makers expect demand to keep growing and want to cut transport costs.",
+      "details": [
+        "Reported in YourStory’s 29 December roundup.",
+        "No investment amount was in the snippet.",
+        "Maharashtra is a big auto market."
+      ],
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-29-2026"
+        }
+      ]
+    },
+    {
+      "id": "auto-sales-record-nov",
+      "category": "economy",
+      "title": "Auto sales hit a record in November; December may be muted",
+      "scene": "factory",
+      "labels": [
+        "41.72 lakh units",
+        "EVs >10%"
+      ],
+      "simple": "India’s auto sector sold a record 41.72 lakh retail units in November 2026, up 21.23%, and EVs crossed 10% of annual retail sales for the first time. Dealers expect a quieter December.",
+      "remember": "After a festive feast, December is the light dinner.",
+      "why": "Rate hikes and full showrooms can slow car buying, while EV share keeps growing.",
+      "details": [
+        "Passenger vehicle inventory was 41–43 days, per a Business Standard report.",
+        "January–November passenger vehicle sales rose 19.9% to 49.1 lakh units, per PTI/SIAM.",
+        "GST rationalisation helped demand."
+      ],
+      "sources": [
+        {
+          "name": "The Hawk",
+          "url": "https://www.thehawk.in/news/economy-and-business/automobile/indias-auto-sector-clocks-historic-sales-at-over-41-lakh-units-in-nov-evs-at-record-high"
+        },
+        {
+          "name": "Daily Jagran",
+          "url": "https://www.thedailyjagran.com/business/news/year-ender-2026-record-retail-sales-ev-surge-and-policy-shifts-define-auto-sector-10341313"
+        }
+      ]
+    },
+    {
+      "id": "india-ai-roundup-dec",
+      "category": "tech",
+      "title": "India’s AI push: new models and money",
+      "scene": "phone",
+      "labels": [
+        "BharatGen",
+        "Soket $27 mn"
+      ],
+      "simple": "Reports say Soket AI raised a $27 million seed round led by the IndiaAI Mission, and IIT Bombay-led BharatGen launched a multilingual AI search model on 18 December.",
+      "remember": "India wants AI that speaks many Indian languages, not just English.",
+      "why": "Local-language AI could change customer support, ads and apps for the next billion users.",
+      "details": [
+        "Details come from a December roundup and should be verified.",
+        "The same roundup says HSBC warned AI could weigh on Indian IT through FY29.",
+        "No AI law was passed in 2026."
+      ],
+      "sources": [
+        {
+          "name": "The State of AI in India",
+          "url": "https://theguywithideas.com/blog/the-state-of-ai-in-india-december-2026"
+        },
+        {
+          "name": "Analytics India Magazine",
+          "url": "https://analyticsindiamag.com/ai-features/26-indian-ai-stories-that-defined-2026"
+        }
+      ]
+    },
+    {
+      "id": "zepto-ipo-paused",
+      "category": "startups",
+      "title": "Zepto’s IPO plans are reportedly on hold",
+      "scene": "ipo",
+      "labels": [
+        "Zepto",
+        "IPO paused"
+      ],
+      "simple": "Zepto reportedly received SEBI’s go-ahead in May 2026, updated its papers in June, then paused its IPO in late July. A separate report says it was seeking about ₹1,000 crore in a pre-IPO placement.",
+      "remember": "Zepto is waiting at the starting line for the right time to sprint.",
+      "why": "IPO timing shows how much markets care about profits in quick commerce.",
+      "details": [
+        "The pre-IPO figure is reported, not confirmed.",
+        "Blinkit is already profitable at the operating level.",
+        "Check Zepto filings for updates."
+      ],
+      "sources": [
+        {
+          "name": "Wikipedia: Zepto",
+          "url": "https://en.wikipedia.org/wiki/Zepto_(company)"
+        },
+        {
+          "name": "Velcro Ventures",
+          "url": "https://velcroventures.in/research/quick-commerce-india-2026"
+        }
+      ]
+    },
+    {
+      "id": "startup-funding-dips",
+      "category": "startups",
+      "title": "Startup funding dips 27% in the late-December week",
+      "scene": "money-in",
+      "labels": [
+        "$184.7 mn",
+        "−27%"
+      ],
+      "simple": "A report citing Inc42 says Indian startups raised $184.7 million between 21 and 25 December, down 27% from the previous week, while IPO filings rose.",
+      "remember": "Fewer big funding cheques, more companies lining up at the stock-market gate.",
+      "why": "It suggests startups may turn from private investors to public markets.",
+      "details": [
+        "Different trackers give different weekly totals.",
+        "Named deals in the prior week included Prozo’s ₹330 crore Series C.",
+        "Sugar.fit raised $17 million in a Series B."
+      ],
+      "sources": [
+        {
+          "name": "Startup1000",
+          "url": "https://www.startup1000.com/news/indian-startup-funding-drops-27-to-184-7m-in-late-december-as-ipo-filings-rise"
+        },
+        {
+          "name": "LaunchBase",
+          "url": "https://launchbase.in/articles/indian-startup-funding-weekly-14-20-december-2026"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What did the Nifty close at on 29 December?",
+      "options": [
+        "25,274.85",
+        "25,922",
+        "25,670",
+        "26,000"
+      ],
+      "answer": 0,
+      "explain": "Business Standard and Equitymaster put the Nifty close at 25,274.85."
+    },
+    {
+      "q": "What is EBITDA, which Blinkit turned positive?",
+      "options": [
+        "Total sales",
+        "Profit before interest, tax and some costs",
+        "A type of tax",
+        "Share price"
+      ],
+      "answer": 1,
+      "explain": "EBITDA is operating profit before interest, tax, depreciation and amortisation."
+    },
+    {
+      "q": "Where did NDTV World reveal its new logo?",
+      "options": [
+        "Mumbai",
+        "Dubai",
+        "Toronto",
+        "London"
+      ],
+      "answer": 2,
+      "explain": "It was revealed in Toronto at a summit on India-Canada ties."
+    },
+    {
+      "q": "Tata Salt’s idea was to move Indians from loose salt to what?",
+      "options": [
+        "Packaged iodised salt",
+        "Flavoured salt",
+        "Rock salt",
+        "Imported salt"
+      ],
+      "answer": 0,
+      "explain": "Tata Salt made packaged, iodised salt a mainstream household product."
+    },
+    {
+      "q": "Which brand launched the “Sinkfluencing” campaign?",
+      "options": [
+        "Dettol",
+        "Dove",
+        "Lakme",
+        "Pond’s"
+      ],
+      "answer": 1,
+      "explain": "Dove, with its Derma Face+ cleansers."
+    }
+  ]
+}
