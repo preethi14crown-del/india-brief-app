@@ -1554,5 +1554,54 @@
         "url": "https://en.wikipedia.org/wiki/Tata_Salt"
       }
     ]
+  },
+  {
+    "id": "lifebuoy",
+    "name": "Lifebuoy",
+    "era": "1890s – today",
+    "tagline": "The red soap that sold \"health\", not just cleanliness.",
+    "added": "2026-12-31",
+    "acts": [
+      {
+        "title": "The situation",
+        "scene": "factory",
+        "labels": [
+          "1890s"
+        ],
+        "text": "Lifebuoy is a carbolic soap made by Lever Brothers, and it reached India in the 1890s. Soap was a luxury for many, and germs were poorly understood by ordinary families."
+      },
+      {
+        "title": "The big idea",
+        "scene": "idea",
+        "labels": [
+          "Health, not beauty"
+        ],
+        "text": "Instead of selling perfume or glamour like other soaps, Lifebuoy sold protection from germs. Its strong carbolic smell became a sign that it was working."
+      },
+      {
+        "title": "What happened",
+        "scene": "campaign",
+        "labels": [
+          "Slogan"
+        ],
+        "text": "Its Hindi slogan \"Lifebuoy hai jahan, tandurusti hai wahan\" (where there is Lifebuoy, there is good health) became famous, and the brand became a household name across India."
+      },
+      {
+        "title": "The lesson",
+        "scene": "market-up",
+        "labels": [
+          "Own one promise"
+        ],
+        "text": "By owning a single clear promise, health and hygiene, Lifebuoy stood apart in a crowded soap aisle and stayed relevant for generations."
+      }
+    ],
+    "lesson": "Own one simple promise that matters to people (here, health) and repeat it everywhere.",
+    "steal": "Pick the one problem your product solves best and make it your slogan, packaging and story, instead of trying to say everything.",
+    "sources": [
+      {
+        "name": "Wikipedia: Lifebuoy (soap)",
+        "url": "https://en.wikipedia.org/wiki/Lifebuoy_(soap)"
+      }
+    ]
   }
 ]

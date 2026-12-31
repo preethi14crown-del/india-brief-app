@@ -1,0 +1,655 @@
+{
+  "date": "2026-12-31",
+  "summary": [
+    "Sensex fell about 636 points to 81,546 on 30 December and is heading for its first yearly fall in 11 years.",
+    "The RBI warns inflation is broad-based after its 6% repo hike; the rupee is near ₹93.6 per dollar with oil above $90.",
+    "Startup funding stayed flat at ~$12.9 bn in 2026 while IPOs hit a record; quick-commerce apps raise fees."
+  ],
+  "marketMood": {
+    "mood": "down",
+    "text": "Sensex 81,546.42 (−636), Nifty 25,078.65 (−196) at the close on 30 Dec."
+  },
+  "featuredLegend": "lifebuoy",
+  "featuredWord": "fpi",
+  "stories": [
+    {
+      "id": "sensex-falls-dec30",
+      "category": "markets",
+      "title": "Sensex falls again: down 636 points after a morning rally fades",
+      "scene": "market-down",
+      "labels": [
+        "Sensex −636",
+        "Nifty 25,079"
+      ],
+      "simple": "On 30 December the Sensex closed at about 81,546, down roughly 0.77%, and the Nifty at about 25,079. Markets rose in the morning but gave it all back, and 14 of 16 sectors ended lower, led by metals and FMCG (everyday goods makers).",
+      "remember": "Like a cricket team that scores big in the first overs and then collapses in the middle: a good start means nothing at the close.",
+      "why": "Falling share prices dent the wealth of investors and can make companies think twice about raising money.",
+      "details": [
+        "Realty was the best performing sector index.",
+        "One site shows a slightly different Sensex close (81,559), so treat small differences as reporting variations.",
+        "These are closing numbers for 30 December."
+      ],
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-30-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-share-price-ipo-today-126123000078_1.html"
+        },
+        {
+          "name": "MarketCalls",
+          "url": "https://www.marketcalls.in/futures-and-options/post-market-report-30-december-2026.html"
+        }
+      ]
+    },
+    {
+      "id": "first-annual-fall-11-years",
+      "category": "markets",
+      "title": "Sensex and Nifty head for their first yearly fall in 11 years",
+      "scene": "market-down",
+      "labels": [
+        "Sensex −4.3% in 2026",
+        "Nifty −4%"
+      ],
+      "simple": "With one trading day left in 2026, one report says the Sensex is down about 4.3% and the Nifty about 4% for the year. That would be the first annual decline in 11 years.",
+      "remember": "Eleven years of \"up\" and then a year of \"oops\", like a streak of straight A grades broken by one tough exam.",
+      "why": "A weak year for shares can slow IPO plans and make new investors more cautious.",
+      "details": [
+        "These are reported year-to-date figures, not final year-end numbers.",
+        "The final 2026 result depends on the last session, 31 December."
+      ],
+      "sources": [
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/market-news/closing-bell-30-december-2026-bse-sensex-and-nifty-50-end-in-the-red-after-witnessing-volatile-trade/"
+        },
+        {
+          "name": "MarketCalls",
+          "url": "https://www.marketcalls.in/futures-and-options/post-market-report-30-december-2026.html"
+        }
+      ]
+    },
+    {
+      "id": "rbi-bulletin-inflation-entrenched",
+      "category": "economy",
+      "title": "RBI warns inflation is becoming \"entrenched and broad-based\"",
+      "scene": "bank",
+      "labels": [
+        "Inflation 6%+",
+        "GDP 7.9%"
+      ],
+      "simple": "The RBI's December Bulletin (24 December) said price rises are spreading across many items, not just a few. More than half of the CPI basket (the shopping list used to measure retail inflation) is rising faster than 4%. Growth, meanwhile, held up at about 7.9% in the July–September quarter, according to one report.",
+      "remember": "It is like a leak in many pipes at once: fixing one tap does not stop the dripping.",
+      "why": "Sticky inflation means costlier loans, pricier groceries and tighter margins for brands that cannot raise prices easily.",
+      "details": [
+        "One report puts November retail inflation at 6.17%, up from 6.09% in October.",
+        "About one-third of the basket is rising above 6%.",
+        "Figures differ between sources; check the RBI itself for exact numbers."
+      ],
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/economy/news/inflationary-pressures-becoming-entrenched-and-broad-based-rbi-bulletin-126122401264_1.html"
+        },
+        {
+          "name": "The Indian Wire",
+          "url": "https://www.theindianwire.com/business/rbi-bulletin-december-2026-inflation-entrenched-gdp-growth-357177/"
+        }
+      ]
+    },
+    {
+      "id": "repo-hike-6-explained",
+      "category": "economy",
+      "title": "What the RBI's 6% repo rate means for your EMI",
+      "scene": "bank",
+      "labels": [
+        "Repo 6%",
+        "+50 bps"
+      ],
+      "simple": "At its 4 December meeting the RBI raised the repo rate (the rate at which banks borrow from the RBI) by 50 basis points to 6%, reportedly its first hike in nearly four years. Loans linked to the repo rate, like many home and car loans, are likely to get costlier.",
+      "remember": "The RBI turned the \"interest tap\" up a notch, and your EMI feels the extra pressure.",
+      "why": "Higher rates make borrowing for homes, cars and business expansion more expensive, which can slow some sales.",
+      "details": [
+        "The MPC (the RBI committee that sets rates) reportedly voted unanimously.",
+        "It raised its FY27 growth forecast to 7.5% and CPI inflation forecast to 5.3%, as per a report.",
+        "Inflation is expected to stay near 6% for the next two quarters before easing."
+      ],
+      "sources": [
+        {
+          "name": "MarketBrief",
+          "url": "https://marketbrief.co.in/rbi-repo-rate-hike-december-2026/"
+        },
+        {
+          "name": "Infomerics (MPC note)",
+          "url": "https://infomericstorage.blob.core.windows.net/uploads/rbi_mpc_dec26_ac60d485eb.pdf"
+        }
+      ]
+    },
+    {
+      "id": "growth-resilient-2027",
+      "category": "economy",
+      "title": "Economists expect India's growth to stay strong in 2027",
+      "scene": "market-up",
+      "labels": [
+        "FY27: 7.1–7.6%",
+        "FY28: ~7%"
+      ],
+      "simple": "Economists quoted by ANI expect India's real GDP (growth after removing inflation) to grow about 7.1–7.6% in FY27, then ease to about 7% in FY28. They point to company capex (spending on factories and equipment) and exports as the drivers.",
+      "remember": "India is a marathon runner doing a steady jog: maybe slightly slower soon, but still ahead of most of the pack.",
+      "why": "Strong growth usually means more hiring and more spending on brands, but high energy costs and rate hikes could dampen it.",
+      "details": [
+        "FY26 growth was revised up to 7.8%.",
+        "Q2 FY27 growth of 7.9% beat the RBI's 7.2% estimate, per the report.",
+        "Forecasts are opinions, not guarantees."
+      ],
+      "sources": [
+        {
+          "name": "ANI",
+          "url": "https://www.aninews.in/news/business/indias-growth-to-remain-resilient-in-2027-capex-and-exports-to-drive-momentum-say-economists20261229205522/"
+        }
+      ]
+    },
+    {
+      "id": "rupee-oil-93",
+      "category": "global",
+      "title": "Rupee slips near 93.6 per dollar as oil rises near Hormuz",
+      "scene": "oil-global",
+      "labels": [
+        "₹93.63/$",
+        "Brent >$90"
+      ],
+      "simple": "The rupee weakened to about 93.63 per US dollar on 29 December, according to one report, as oil rose after tanker attacks near the Strait of Hormuz (a narrow sea route much of the world's oil passes through). Brent crude (the global oil benchmark) was reported above $90 a barrel.",
+      "remember": "India pays for oil in dollars, so when oil jumps, it is like your phone bill suddenly arriving in a stronger currency.",
+      "why": "A weaker rupee makes imported goods, fuel and foreign travel costlier, and squeezes brands that import parts.",
+      "details": [
+        "The rupee hit a record low near 97 earlier this year, per one report.",
+        "Analysts expect pressure to continue into January 2027.",
+        "Sources differ; these are reported market figures."
+      ],
+      "sources": [
+        {
+          "name": "FinScans",
+          "url": "https://finscans.com/news/2026/12/29/usdinr-rallies-to-9363-as-oil-prices-rise-and-fii-outflows"
+        },
+        {
+          "name": "ANI",
+          "url": "https://www.aninews.in/news/business/rupees-bear-run-may-continue-in-january-foreign-inflows-budget-hopes-hold-key-to-recovery-experts20261229183442/"
+        }
+      ]
+    },
+    {
+      "id": "fpi-pull-out-1-trillion",
+      "category": "markets",
+      "title": "Foreign investors pulled about ₹1 trillion from Indian shares in 2026",
+      "scene": "money-out",
+      "labels": [
+        "FPI −₹1 trillion",
+        "Debt +₹65,450 cr"
+      ],
+      "simple": "Foreign portfolio investors (FPIs, overseas funds that buy Indian shares and bonds) sold about ₹1 lakh crore more shares than they bought in 2026. They did buy about ₹65,450 crore of Indian bonds. Record buying in November cut the gap.",
+      "remember": "Foreign investors were like guests who left the party early, then some wandered back in November.",
+      "why": "FPI selling can pull the rupee and the Sensex down; their return can lift both.",
+      "details": [
+        "Net outflow was about ₹1.06 lakh crore as of 24 December, per depository data in one report.",
+        "Reasons given: oil, a weak rupee, high valuations and weaker earnings.",
+        "Analysts expect inflows may return in 2027."
+      ],
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/markets/news/fpis-pull-out-1-trillion-from-indian-equities-inflows-may-return-in-2027-126122700199_1.html"
+        },
+        {
+          "name": "Daily Pioneer",
+          "url": "https://dailypioneer.com/business/fpis-pull-out-over-rs-1-lakh-crore-from-indian-equities-in-2026-earnings-recovery-may-revive-inflows-next-year"
+        }
+      ]
+    },
+    {
+      "id": "startup-funding-flat-129",
+      "category": "startups",
+      "title": "Indian startup funding stays flat at about $12.9 billion in 2026",
+      "scene": "money-in",
+      "labels": [
+        "$12.9 bn",
+        "AI beats fintech"
+      ],
+      "simple": "Entrackr reports Indian startups raised about $12.9 billion in 2026, roughly the same as 2025, while the number of deals fell. AI overtook fintech as the top funded sector.",
+      "remember": "The money jar stayed the same size, but it was shared among fewer startups, and AI got the biggest spoon.",
+      "why": "Money is going to fewer, bigger bets, so startups without a clear path to profit may find fundraising harder.",
+      "details": [
+        "Entrackr counted 26 startup shutdowns in 2026.",
+        "EY's figure is about $12 billion and 13 new unicorns (startups valued over $1 billion).",
+        "Different trackers count differently."
+      ],
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/report/annual-funding-report/indian-startup-funding-remains-flat-at-129-bn-in-2026-as-ai-overtakes-fintech-ipos-hit-record-21-12962701"
+        },
+        {
+          "name": "The Tribune",
+          "url": "https://www.tribuneindia.com/news/business/indian-startups-see-steady-funding-of-usd-12-billion-add-13-unicorns-in-2026-experts"
+        }
+      ]
+    },
+    {
+      "id": "record-ipo-year-2026",
+      "category": "startups",
+      "title": "2026 is a record IPO year: ₹1.97 lakh crore raised",
+      "scene": "ipo",
+      "labels": [
+        "₹1.97 lakh cr",
+        "21 startup IPOs"
+      ],
+      "simple": "India's IPO market raised a record ₹1.97 lakh crore in 2026, reports ANI. Entrackr says a record 21 startups listed, including Shadowfax, Shiprocket, OYO's parent PRISM and FabHotels' parent Travelstack.",
+      "remember": "Even when the Sensex stumbles, the IPO queue looked like a Diwali sale line.",
+      "why": "More listings give startup employees and early investors a way to cash out, and give ordinary investors new brands to own.",
+      "details": [
+        "Jio Platforms' issue of about ₹30,188 crore was reported as the largest.",
+        "SEBI also cut the minimum application for SME IPOs from ₹2 lakh to ₹1 lakh, per one report."
+      ],
+      "sources": [
+        {
+          "name": "The Tribune",
+          "url": "https://tribuneindia.com/news/business/indias-ipo-market-raises-record-rs-1-97-lakh-crore-in-2026-as-investor-participation-broadens"
+        },
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/report/annual-funding-report/indian-startup-funding-remains-flat-at-129-bn-in-2026-as-ai-overtakes-fintech-ipos-hit-record-21-12962701"
+        }
+      ]
+    },
+    {
+      "id": "jio-platforms-listing",
+      "category": "startups",
+      "title": "Jio Platforms: the year's biggest listing",
+      "scene": "ipo",
+      "labels": [
+        "Issue ₹1,119",
+        "Listed ₹1,358"
+      ],
+      "simple": "Reports say Jio Platforms listed on 28 October 2026 at ₹1,358, about 21% above its ₹1,119 issue price, after a roughly ₹30,000 crore IPO that was subscribed about 22 times.",
+      "remember": "A huge crowd rushed in and the shares opened with a bonus, like a blockbuster that opens to full houses.",
+      "why": "Jio is India's biggest telecom and digital player, so its listing sets a benchmark for how big tech companies are valued here.",
+      "details": [
+        "Sources differ on some filing dates, so only the listing details are reported here.",
+        "Shiprocket listed at ₹131 against a ₹97 issue price; Shadowfax opened about 9% below issue, per reports."
+      ],
+      "sources": [
+        {
+          "name": "IPO Platform",
+          "url": "https://www.ipoplatform.com/ipo/jio-platforms-ipo/4699"
+        },
+        {
+          "name": "BW Disrupt",
+          "url": "https://www.bwdisrupt.com/article/indian-startup-ipos-2026-oyo-parent-prism-rentomojo-shiprocket-and-atomberg-list-640392"
+        }
+      ]
+    },
+    {
+      "id": "acko-drhp",
+      "category": "startups",
+      "title": "Acko files draft IPO papers with SEBI",
+      "scene": "ipo",
+      "labels": [
+        "Acko DRHP",
+        "Fresh ≤₹1,250 cr"
+      ],
+      "simple": "Insurtech company Acko has filed its DRHP (draft red herring prospectus, the early IPO document filed with SEBI), says one tracker. It includes a fresh issue of up to ₹1,250 crore plus an offer for sale by existing shareholders.",
+      "remember": "The DRHP is the rough draft of the IPO homework, before the teacher (SEBI) marks it.",
+      "why": "More insurance-tech listings can speed up digital insurance, but filing is not listing: SEBI must approve first.",
+      "details": [
+        "Another report puts the planned size at ₹3,000 crore, so the final size may change.",
+        "Scripbox, Quest Global and Straive also reportedly filed in late December."
+      ],
+      "sources": [
+        {
+          "name": "Inc42 IPO tracker",
+          "url": "https://inc42.com/features/indian-startup-ipo-tracker-2026/"
+        },
+        {
+          "name": "Tice News",
+          "url": "https://www.tice.news/tice-dispatch/startup-news-today-india-funding-ipo-ai-deeptech-12939365"
+        }
+      ]
+    },
+    {
+      "id": "layoffs-shutdowns-2026",
+      "category": "startups",
+      "title": "Startup layoffs and shutdowns in 2026: the year-end tally",
+      "scene": "money-out",
+      "labels": [
+        "3,285 laid off",
+        "12 companies"
+      ],
+      "simple": "Entrackr's tracking, reported by one outlet, found about 3,285 employees affected by layoffs across 12 startups in 2026, lower than about 3,800 in 2025. Ola Electric had the largest cut, with more than 600 people affected.",
+      "remember": "Fewer pink slips than last year, but it is still a reminder that runway (cash left) matters more than hype.",
+      "why": "Job-seekers should check a startup's funding and cash position, not just its brand name.",
+      "details": [
+        "BusinessToday published a list of startups that shut down in 2026.",
+        "Different trackers use different counting rules."
+      ],
+      "sources": [
+        {
+          "name": "Local Samosa roundup",
+          "url": "https://www.localsamosa.com/news/startup-roundup-first-week-of-december-2026-12865126"
+        },
+        {
+          "name": "BusinessToday",
+          "url": "https://www.businesstoday.in/technology/startups/story/millions-of-users-mounting-losses-indian-startups-that-shut-down-in-2026-576212-2026-12-30"
+        }
+      ]
+    },
+    {
+      "id": "ceo-exits-2026",
+      "category": "founders",
+      "title": "23 CEOs and 13 founders stepped down in 2026",
+      "scene": "people-map",
+      "labels": [
+        "23 CEOs out",
+        "13 founders"
+      ],
+      "simple": "One report says 47 senior executives left Indian startups in 2026, including 23 CEOs and 13 founders. It also says Unacademy co-founder Gaurav Munjal became Executive Chairman after upGrad acquired Unacademy's operations.",
+      "remember": "Startups are like cricket teams: the captain changes when the match turns.",
+      "why": "Leadership changes can change a company's direction, hiring and brand voice.",
+      "details": [
+        "The Unacademy detail comes from the same roundup.",
+        "Check each company's own announcements before drawing conclusions."
+      ],
+      "sources": [
+        {
+          "name": "The Hawk",
+          "url": "https://www.thehawk.in/news/economy-and-business/indian-startup-ecosystem-sees-major-leadership-shake-up-in-2026-with-23-ceos-and-13-founders-stepping-down"
+        },
+        {
+          "name": "Local Samosa roundup",
+          "url": "https://www.localsamosa.com/news/startup-roundup-first-week-of-december-2026-12865126"
+        }
+      ]
+    },
+    {
+      "id": "blinkit-loses-3-per-order",
+      "category": "brands",
+      "title": "Blinkit loses just ₹3 per order; Instamart and Zepto lose about ₹80",
+      "scene": "delivery-race",
+      "labels": [
+        "Blinkit −₹3/order",
+        "Instamart −₹85"
+      ],
+      "simple": "Storyboard18 reports that in FY26 Blinkit lost about ₹3.02 on each order, while Swiggy Instamart lost ₹85.18 and Zepto ₹78.75. Instamart's adjusted EBITDA loss (a measure of operating profit/loss) widened from ₹2,094 crore to ₹3,511 crore.",
+      "remember": "Three players race to deliver your chips: one is almost breaking even, the other two are still paying for your snack.",
+      "why": "The company closest to profit can fight price wars for longer, which shapes which quick-commerce brands survive.",
+      "details": [
+        "Per-order loss is called unit economics.",
+        "A separate newsletter snapshot (undated) put Blinkit's market share near 52%, but treat that as less certain."
+      ],
+      "sources": [
+        {
+          "name": "Storyboard18",
+          "url": "https://www.storyboard18.com/how-it-works/blinkit-nears-profit-as-instamart-and-zepto-losses-persist-ws-l-116784.htm"
+        }
+      ]
+    },
+    {
+      "id": "qcomm-fees-up",
+      "category": "brands",
+      "title": "Quick-commerce apps raise handling fees and trim discounts",
+      "scene": "shop",
+      "labels": [
+        "Fee ₹5→₹13–14",
+        "Discount 16%"
+      ],
+      "simple": "EDairy News reports handling charges rose at Blinkit (from ₹5 to roughly ₹13–14 in some areas), Zepto brought back a fee near ₹13, and Instamart's went from ₹10.99 to about ₹13.68. Average discounts fell to about 16% in November from 22% a year earlier.",
+      "remember": "The \"free delivery\" party is ending, and the bill is arriving at the table.",
+      "why": "Apps are moving from buying customers with discounts to earning from each order, which affects prices at your doorstep.",
+      "details": [
+        "The figures are from one report and vary by city.",
+        "Rules for dairy and milk retail are also changing in 2027, per the same article."
+      ],
+      "sources": [
+        {
+          "name": "EDairy News",
+          "url": "https://in.edairynews.com/quick-commerce-dairy-fee-hikes-and-2027-rules-reshape-milk-retail/"
+        }
+      ]
+    },
+    {
+      "id": "dark-store-violations",
+      "category": "policy",
+      "title": "Dark stores keep getting shut for the same food-safety violations",
+      "scene": "regulator",
+      "labels": [
+        "105 licences suspended",
+        "70+ stores checked"
+      ],
+      "simple": "A report says Maharashtra's food regulator inspected more than 70 quick-commerce dark stores (small warehouses that serve app orders) in early November and suspended 105 licences. It also says FSSAI took action in September over misleading claims and prohibited products on several platforms.",
+      "remember": "A dark store is a kitchen you never see; inspectors are the ones who finally switch the lights on.",
+      "why": "Stricter checks can slow expansion and raise compliance costs for delivery apps.",
+      "details": [
+        "This is from one analysis article; check the regulator's notices for specifics.",
+        "The inspections were in the first week of November."
+      ],
+      "sources": [
+        {
+          "name": "DeepDive Central",
+          "url": "https://deepdivecentral.com/article/food-quick-commerce-dark-store-repeat-violations"
+        }
+      ]
+    },
+    {
+      "id": "labour-codes-before-2027",
+      "category": "policy",
+      "title": "Government says it will implement the four labour codes before 2027",
+      "scene": "people-map",
+      "labels": [
+        "4 labour codes",
+        "8 states ready"
+      ],
+      "simple": "The government told Parliament on 30 December that it aims to implement the four labour codes (new combined labour laws) before 2027, according to a compliance guide. One tracker says only 8 states and Union Territories had final rules for all four codes as of 20 December.",
+      "remember": "Four new rulebooks are printed, but every state must still teach its own referees.",
+      "why": "The codes affect wages, contracts, social security and hiring rules for workers and small businesses.",
+      "details": [
+        "The codes have applied since 21 November 2025; central rules were notified on 8 May 2026.",
+        "Unions worry about weaker protections; small businesses want transition help.",
+        "Sources are compliance guides, so confirm with official notices."
+      ],
+      "sources": [
+        {
+          "name": "Leap Business",
+          "url": "https://www.leapbusiness.in/labour-codes"
+        },
+        {
+          "name": "Lawrbit",
+          "url": "https://www.lawrbit.com/article/indias-new-labour-codes/"
+        }
+      ]
+    },
+    {
+      "id": "gst-amendment-bills",
+      "category": "policy",
+      "title": "Parliament passes GST amendment bills; arrests curbed",
+      "scene": "regulator",
+      "labels": [
+        "3 GST bills",
+        "Fewer arrests"
+      ],
+      "simple": "Business Standard's year-end review says three Central GST amendment bills passed Parliament in December and await Presidential assent. It adds that CBIC asked field offices to stop making arrests under GST.",
+      "remember": "GST is moving from \"catch the culprit\" to \"keep things simple\", at least for honest traders.",
+      "why": "Simpler GST rules can ease life for small sellers, though critics worry about automatic registration cancellations.",
+      "details": [
+        "An opposition speaker warned about automatic suspension of registrations during the 24 December debate.",
+        "Presidential assent is still pending per the review."
+      ],
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/economy/news/india-s-tax-regime-shifts-towards-simplification-and-certainty-in-2026-126123001353_1.html"
+        },
+        {
+          "name": "Parliament Watch",
+          "url": "https://parliamentwatch.substack.com/p/parliamentary-proceedings-24th-december"
+        }
+      ]
+    },
+    {
+      "id": "trai-ai-rules-pushback",
+      "category": "tech",
+      "title": "Jio, Airtel and Vi push back on TRAI's draft AI rules",
+      "scene": "phone",
+      "labels": [
+        "TRAI draft",
+        "Jio·Airtel·Vi"
+      ],
+      "simple": "Reliance Jio, Bharti Airtel and Vodafone Idea have opposed telecom regulator TRAI's draft guidance on AI in telecom networks. They want it to remain advisory, citing compliance costs and overlap with existing rules. Airtel also questioned TRAI's jurisdiction over AI.",
+      "remember": "The three big phone companies told the referee: \"advice is fine, but please don't add more rules.\"",
+      "why": "Whatever rules emerge will shape how AI is used for customer service, fraud checks and networks.",
+      "details": [
+        "Jio and Airtel also want sensitive AI data kept in India.",
+        "TRAI has not said whether it will accept the changes."
+      ],
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/technology/tech-news/why-trai-s-proposed-telecom-ai-rules-face-resistance-from-airtel-jio-vi-126121100763_1.html"
+        },
+        {
+          "name": "Tele.net",
+          "url": "https://tele.net.in/national-news/jio-airtel-and-vi-oppose-trais-draft-guidelines-on-use-of-ai-in-telecom-12897808"
+        }
+      ]
+    },
+    {
+      "id": "nike-mnow-jahn-launches",
+      "category": "brands",
+      "title": "Nike's 30-minute M-Now debut and Janhvi Kapoor's beauty brand Jahn.",
+      "scene": "launch",
+      "labels": [
+        "Nike M-Now",
+        "Jahn. 9 products"
+      ],
+      "simple": "Campaign India lists new brand moves: Nike used outdoor installations in Mumbai and Delhi to introduce its M-Now 30-minute delivery service, and Janhvi Kapoor's beauty brand Jahn. debuted with nine face and lip products across D2C, e-commerce, quick commerce and retail.",
+      "remember": "Nike is racing your shoes to your door; a celebrity is racing her lipstick to every shelf.",
+      "why": "Both show brands going where shoppers are: fast delivery and app-based shopping.",
+      "details": [
+        "Hyundai also ran a humour-led #RahoSeasonReady digital campaign.",
+        "SNITCH planned a Harry Potter-inspired collection on 25 December."
+      ],
+      "sources": [
+        {
+          "name": "Campaign India",
+          "url": "https://www.campaignindia.in/latest/new-campaigns"
+        },
+        {
+          "name": "Local Samosa",
+          "url": "https://www.localsamosa.com/business/brand-announcements-2026-third-week-of-december-12920741"
+        }
+      ]
+    },
+    {
+      "id": "fmcg-buying-d2c",
+      "category": "brands",
+      "title": "Big FMCG firms keep buying small D2C brands",
+      "scene": "handshake",
+      "labels": [
+        "Marico + D2C",
+        "2/3 deals D2C"
+      ],
+      "simple": "An Open Magazine column says Marico has added Beardo, Just Herbs, True Elements, Plix, Cosmix and 4700BC. It adds that Vahdam India is reportedly in talks with ITC (not confirmed). It cites Crisil data that about two-thirds of FMCG acquisitions between FY21 and FY25 were D2C (direct-to-consumer) brands.",
+      "remember": "Big FMCG companies are shopping in the startup aisle instead of building every brand from scratch.",
+      "why": "For founders, selling to an FMCG giant is a common exit; for shoppers, it means familiar distribution for newer brands.",
+      "details": [
+        "A separate low-confidence post claims these brands earn over ₹2,000 crore combined.",
+        "Treat the Vahdam–ITC talk as a report, not a deal."
+      ],
+      "sources": [
+        {
+          "name": "Open Magazine",
+          "url": "https://openthemagazine.com/columns/the-d2c-ceiling-why-indias-most-ambitious-startups-eventually-need-the-fmcg-giants"
+        }
+      ]
+    },
+    {
+      "id": "airtel-nxtra-data-centres",
+      "category": "tech",
+      "title": "Airtel's Nxtra eyes $1 billion to grow data centres to 1 GW",
+      "scene": "phone",
+      "labels": [
+        "Nxtra $1 bn",
+        "300MW→1GW"
+      ],
+      "simple": "Tele.net and a Light Reading review report that Airtel's data-centre arm Nxtra announced a $1 billion funding round to grow capacity from 300 MW to 1 GW. Jio is also reported to have a $480 million joint venture with Accenture to sell AI solutions globally.",
+      "remember": "AI runs on giant warehouses of computers; Airtel and Jio are building the warehouses.",
+      "why": "More data centres in India mean cheaper cloud and AI services and new jobs, but they use a lot of power.",
+      "details": [
+        "MW (megawatt) measures how much power a data centre can use.",
+        "These details come from summary coverage; check company releases."
+      ],
+      "sources": [
+        {
+          "name": "Tele.net editorial",
+          "url": "https://tele.net.in/editorial/december-2026-12963448"
+        },
+        {
+          "name": "Light Reading",
+          "url": "https://www.lightreading.com/wireless/india-telecom-2026-winners-and-losers"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "By how many basis points did the RBI raise the repo rate on 4 December to reach 6%?",
+      "options": [
+        "25",
+        "50",
+        "75",
+        "100"
+      ],
+      "answer": 1,
+      "explain": "The RBI raised the repo rate by 50 basis points (0.5 percentage point) to 6%."
+    },
+    {
+      "q": "Which sector index outperformed on 30 December while most sectors fell?",
+      "options": [
+        "Metal",
+        "FMCG",
+        "Realty",
+        "Financials"
+      ],
+      "answer": 2,
+      "explain": "Reports said Nifty Realty outperformed while 14 of 16 sectors fell."
+    },
+    {
+      "q": "How much did Blinkit reportedly lose per order in FY26?",
+      "options": [
+        "About ₹3",
+        "About ₹30",
+        "About ₹79",
+        "About ₹85"
+      ],
+      "answer": 0,
+      "explain": "Storyboard18 reported about ₹3.02 per order for Blinkit, against ₹85 for Instamart and ₹79 for Zepto."
+    },
+    {
+      "q": "What are FPIs?",
+      "options": [
+        "Farm product importers",
+        "Foreign portfolio investors",
+        "Fixed price items",
+        "Federal payment institutions"
+      ],
+      "answer": 1,
+      "explain": "FPIs are overseas funds that buy Indian shares and bonds; they sold about ₹1 lakh crore of shares in 2026."
+    },
+    {
+      "q": "Which famous soap used the slogan \"Lifebuoy hai jahan, tandurusti hai wahan\"?",
+      "options": [
+        "Lux",
+        "Lifebuoy",
+        "Pears",
+        "Cinthol"
+      ],
+      "answer": 1,
+      "explain": "That slogan is Lifebuoy's, tied to its health and hygiene promise."
+    }
+  ]
+}
