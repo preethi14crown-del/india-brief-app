@@ -1,0 +1,571 @@
+{
+  "date": "2027-01-01",
+  "summary": [
+    "Sensex jumped 703 points to 82,249 on the last day of 2026, but the year still ended down.",
+    "December flash PMI hit a 10-month high while the RBI starts 2027 with inflation above 6%.",
+    "New year rules begin: fewer bank SMS alerts, SIM binding for messaging apps and higher quick-commerce fees."
+  ],
+  "marketMood": {
+    "mood": "up",
+    "text": "Sensex 82,249 (+0.86%), Nifty 25,310 (+0.92%) at the close on 31 December 2026."
+  },
+  "featuredLegend": "frooti",
+  "featuredWord": "pmi",
+  "stories": [
+    {
+      "id": "sensex-last-day-2026",
+      "category": "markets",
+      "title": "Sensex jumps 703 points on the last trading day of 2026",
+      "scene": "market-up",
+      "labels": [
+        "Sensex 82,249",
+        "Nifty 25,310"
+      ],
+      "simple": "On 31 December the Sensex closed at about 82,249, up 702.77 points (0.86%), and the Nifty 50 at about 25,310, up 231 points (0.92%). Metal, auto and realty shares led the gains, while pharma and cement shares fell the most.",
+      "remember": "Like a batsman hitting a six off the last ball of the match: it feels great, but the scoreboard for the whole year is what counts.",
+      "why": "A strong last day lifts mood, but 2026 as a whole was still a down year for Indian shares.",
+      "details": [
+        "These are closing numbers for 31 December.",
+        "One report says both indices ended 2026 about 3% lower, their first yearly fall in 11 years; another says they snapped a 10-year winning run. Both describe the same fact.",
+        "Gainers: Nifty Metal, Auto, Realty, FMCG, Financial Services."
+      ],
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-31-nse-bse-sensex-today-nifty50-gift-nifty-cupid-share-price-ipo-today-126123100071_1.html"
+        },
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/market-news/closing-bell-31-december-2026-sensex-jumps-703-points-and-nifty-50-crosses-25300-as-market-ends-2026-on-a-strong-note/"
+        }
+      ]
+    },
+    {
+      "id": "fpi-record-selling-2026",
+      "category": "markets",
+      "title": "Foreign investors sold a record amount of Indian shares in 2026",
+      "scene": "money-out",
+      "labels": [
+        "FPI outflow",
+        "~$30 bn (est.)"
+      ],
+      "simple": "FPIs (foreign portfolio investors, big overseas funds that buy Indian shares) pulled out money all year. Reports from October estimated outflows of about ₹3 lakh crore, or nearly $30 billion, which would be a record. They blamed costly oil, a weak rupee and global tension.",
+      "remember": "Like guests leaving a party early because the taxi (rupee) got expensive and the neighbourhood felt unsafe.",
+      "why": "When foreigners sell, share prices and the rupee both come under pressure. Local SIP investors filled part of the gap.",
+      "details": [
+        "These are October-dated estimates; the year-end total may differ.",
+        "A late-year recovery was helped by regular SIP money from Indian households and a trade deal, one recap says."
+      ],
+      "sources": [
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/market-news/fpi-outflow-2026-nears-30-billion-record-foreign-selling/"
+        },
+        {
+          "name": "BW Businessworld",
+          "url": "https://www.businessworld.in/article/rupee-crude-bond-yields-shape-fiis-retreat-from-india-2026-outflows-hit-rs-3-trillion-630339"
+        }
+      ]
+    },
+    {
+      "id": "rbi-2027-watchlist",
+      "category": "economy",
+      "title": "RBI enters 2027 with inflation above its comfort zone",
+      "scene": "bank",
+      "labels": [
+        "Repo rate 6%",
+        "CPI 6.17%"
+      ],
+      "simple": "The RBI raised its repo rate (the rate at which banks borrow from it) by 50 basis points to 6% on 4 December, more than the 25 economists expected. November retail inflation was 6.17%, above the RBI’s 6% upper limit for a second month. The RBI expects inflation to stay above 6% for three quarters before easing from the June quarter.",
+      "remember": "Like a doctor who raises your medicine dose because the fever will not drop.",
+      "why": "Higher rates mean costlier home and car loans, but they are meant to cool prices.",
+      "details": [
+        "Governor Sanjay Malhotra has said a rate cut is not likely.",
+        "Some analysts see up to 0.50 percentage points more of hikes.",
+        "Currency, inflation and cyber security are flagged as RBI focus areas for 2027."
+      ],
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/policy/articles/india-rbi-doubles-down-50bp-193634943.html"
+        },
+        {
+          "name": "Daily Excelsior",
+          "url": "https://www.dailyexcelsior.com/after-inflation-re-defence-in-2026-currency-cpi-cyber-to-be-key-focus-areas-for-rbi-in-2027/"
+        }
+      ]
+    },
+    {
+      "id": "rupee-2026-rollercoaster",
+      "category": "global",
+      "title": "The rupee’s 2026 rollercoaster: a record low near 97, then a recovery",
+      "scene": "oil-global",
+      "labels": [
+        "₹96.96 record low",
+        "~₹93 now"
+      ],
+      "simple": "The rupee hit a record low of 96.96 per US dollar in May, when the US-Iran conflict pushed oil prices up sharply. It later recovered as pressure eased; one report puts it near 93. Most analysts expect it to stay steady in 2027, though Axis Bank thinks it could test 100.",
+      "remember": "India buys oil in dollars, so costly oil is like a shopping bill that keeps growing while your wallet (the rupee) shrinks.",
+      "why": "A weak rupee makes imports, fuel and foreign travel costlier, and raises costs for brands that import parts.",
+      "details": [
+        "Exact rupee levels differ between sources, so check a live feed.",
+        "Brent crude crossed $100 a barrel earlier in the year, one recap says."
+      ],
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/policy/articles/rbi-delivers-bigger-expected-rate-051353323.html"
+        },
+        {
+          "name": "Daily Excelsior",
+          "url": "https://www.dailyexcelsior.com/after-inflation-re-defence-in-2026-currency-cpi-cyber-to-be-key-focus-areas-for-rbi-in-2027/"
+        }
+      ]
+    },
+    {
+      "id": "flash-pmi-dec-2026",
+      "category": "economy",
+      "title": "Factories and services end 2026 on a strong note, flash PMI shows",
+      "scene": "market-up",
+      "labels": [
+        "Mfg PMI 56.5",
+        "Composite 58.2"
+      ],
+      "simple": "The HSBC flash PMI (a quick survey of company managers; above 50 means growth) shows manufacturing at 56.5 in December, a 10-month high. The composite index, which covers factories and services, rose to 58.2, a seven-month high. Export orders grew fastest since April.",
+      "remember": "Like a class report card where the teacher says “everyone is improving”, even if the final exam (full-year GDP) is not out yet.",
+      "why": "Rising orders mean factories may hire and invest more, good news for jobs and auto, FMCG and industrial brands.",
+      "details": [
+        "Services PMI was 57.6.",
+        "These are flash (early) estimates; final numbers can differ."
+      ],
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/economy/news/india-s-flash-composite-pmi-rises-to-58-2-in-december-as-orders-pick-up-126121600274_1.html"
+        },
+        {
+          "name": "IANS",
+          "url": "https://ianslive.in/manufacturing-services-activity-gather-pace-in-dec-as-pmi-rises-to-7-month-high--20261216111803"
+        }
+      ]
+    },
+    {
+      "id": "bank-sms-alerts-500",
+      "category": "policy",
+      "title": "From 1 January, banks may skip SMS alerts for payments of ₹500 or less",
+      "scene": "regulator",
+      "labels": [
+        "≤₹500 no SMS",
+        "RBI rule"
+      ],
+      "simple": "Under RBI’s revised directions, banks no longer have to send an SMS for electronic transactions of ₹500 or below; email alerts continue. One report says HDFC Bank starts on 1 January, ICICI Bank on 7 January and Axis Bank on 15 January.",
+      "remember": "Like a shopkeeper who stops giving a receipt for a ₹10 samosa but still hands you one for a laptop.",
+      "why": "Fewer alerts save banks money, but users must check apps and emails more carefully for small fraud.",
+      "details": [
+        "Banks may owe up to ₹25,000 to victims of online scams, per one report.",
+        "Details come from news explainers; check your bank’s notice."
+      ],
+      "sources": [
+        {
+          "name": "Digit",
+          "url": "https://www.digit.in/news/general/9-new-rules-coming-into-effect-from-january-1-2027-sim-binding-sms-alerts-itr-fees-and-more.html"
+        },
+        {
+          "name": "Dainik Jagran English",
+          "url": "https://english.dainikjagranmpcg.com/special-news/-new-rules-from-january-1-2027-india-and-global/article-55666"
+        }
+      ]
+    },
+    {
+      "id": "sim-binding-messaging-apps",
+      "category": "tech",
+      "title": "SIM binding: WhatsApp, Telegram and Signal need your SIM from 1 January",
+      "scene": "phone",
+      "labels": [
+        "SIM binding",
+        "DoT rule"
+      ],
+      "simple": "The Department of Telecommunications’ SIM binding rule says new accounts on WhatsApp, Telegram and Signal created from 1 January need the linked SIM to be present in the user’s main phone. Existing accounts will be checked in stages.",
+      "remember": "Like a gym that now checks your membership card at the door every time, not just on the day you joined.",
+      "why": "It is meant to curb fraud from fake numbers, but it may be awkward for people who use apps on several devices.",
+      "details": [
+        "Reports come from explainers, not official notifications, and details vary."
+      ],
+      "sources": [
+        {
+          "name": "Digit",
+          "url": "https://www.digit.in/news/general/9-new-rules-coming-into-effect-from-january-1-2027-sim-binding-sms-alerts-itr-fees-and-more.html"
+        },
+        {
+          "name": "Times Indian",
+          "url": "https://www.timesindian.com/india/new-rules-from-1-january-2027-used-cars-whatsapp-sim-tax-deadlines"
+        }
+      ]
+    },
+    {
+      "id": "itr-revised-fee-kcc",
+      "category": "policy",
+      "title": "New year, new rules: a fee on revised tax returns and a single Kisan Credit Card facility",
+      "scene": "regulator",
+      "labels": [
+        "Sec 234-I fee",
+        "KCC 6 years"
+      ],
+      "simple": "A revised income tax return filed from 1 January carries a fee under section 234-I: ₹1,000 if total income is up to ₹5 lakh, otherwise ₹5,000. For loans sanctioned from 1 January, RBI’s revised Kisan Credit Card framework gives farmers one facility with a six-year tenure.",
+      "remember": "Fixing your exam answer after submission now costs a small fine, while farmers get one long-term credit card instead of many short ones.",
+      "why": "Taxpayers should file correctly the first time; farmers get simpler credit.",
+      "details": [
+        "Recovery agents also face stricter conduct rules, one source says (calls between 8 am and 7 pm).",
+        "Check official RBI and Income Tax notices before relying on details."
+      ],
+      "sources": [
+        {
+          "name": "Digit",
+          "url": "https://www.digit.in/news/general/9-new-rules-coming-into-effect-from-january-1-2027-sim-binding-sms-alerts-itr-fees-and-more.html"
+        },
+        {
+          "name": "Bharat Samachar",
+          "url": "https://bharatsamachar.com/explainers/new-rules-from-1-january-2027/"
+        }
+      ]
+    },
+    {
+      "id": "qcommerce-handling-fees",
+      "category": "startups",
+      "title": "Quick-commerce apps raise handling fees again",
+      "scene": "delivery-race",
+      "labels": [
+        "Fee ₹5→₹13-14",
+        "Blinkit Zepto Instamart"
+      ],
+      "simple": "A 31 December report says handling charges rose on all three big quick-commerce apps. Blinkit’s went from ₹5 to about ₹13–14 in some areas, Zepto brought back a fee near ₹13, and Instamart raised its fee from ₹10.99 to about ₹13.68.",
+      "remember": "It is like a delivery boy who used to bring samosas free and now quietly adds a “running shoes fee”.",
+      "why": "Fees are how these apps try to stop losing money on each order, but higher fees may push price-sensitive shoppers away.",
+      "details": [
+        "The article links the changes to new January 2027 e-commerce disclosure rules affecting dairy suppliers.",
+        "Fees vary by city and time."
+      ],
+      "sources": [
+        {
+          "name": "EDairy News India",
+          "url": "https://in.edairynews.com/quick-commerce-dairy-fee-hikes-and-2027-rules-reshape-milk-retail/"
+        }
+      ]
+    },
+    {
+      "id": "qcommerce-market-share",
+      "category": "startups",
+      "title": "Who is winning quick commerce? Blinkit leads with 46.6%",
+      "scene": "delivery-race",
+      "labels": [
+        "Blinkit 46.6%",
+        "Zepto 32.5%"
+      ],
+      "simple": "For FY26, one report gives Blinkit 46.6% of quick-commerce orders, Zepto 32.5% and Swiggy Instamart 20.9%. Zepto passed Instamart on order volume: 640.2 million vs 412.2 million orders. Blinkit lost about ₹3 per order, against roughly ₹85 for Instamart and ₹79 for Zepto.",
+      "remember": "A three-horse race where one horse is nearly breaking even and the other two are still paying for the carrots.",
+      "why": "Market share and per-order profit decide which app can survive the next price war.",
+      "details": [
+        "Blinkit reported ₹184 crore adjusted EBITDA in Q2 FY27, one article says.",
+        "Figures come from different trackers and may not match."
+      ],
+      "sources": [
+        {
+          "name": "StartupFeed",
+          "url": "https://startupfeed.in/quick-commerce-war-2026-blinkit-zepto-instamart-amazon-flipkart/"
+        },
+        {
+          "name": "Storyboard18",
+          "url": "https://www.storyboard18.com/how-it-works/blinkit-nears-profit-as-instamart-and-zepto-losses-persist-ws-l-116784.htm"
+        }
+      ]
+    },
+    {
+      "id": "startup-funding-late-dec",
+      "category": "startups",
+      "title": "Startup funding slows in the last full week of 2026",
+      "scene": "money-out",
+      "labels": [
+        "$184.7M",
+        "16 deals, −27%"
+      ],
+      "simple": "An Inc42-based tally says Indian startups raised $184.7 million across 16 deals in the week of 21–25 December, down 27% from the week before. Another count for 21–26 December put the total at $197 million across 13 rounds.",
+      "remember": "Like shops in the holiday week: fewer customers walk in, so the cash register rings less.",
+      "why": "Fewer big cheques means startups may hire less and cut discounts early in 2027.",
+      "details": [
+        "Different trackers count deals differently.",
+        "IPO filings increased in the same period."
+      ],
+      "sources": [
+        {
+          "name": "Startup1000",
+          "url": "https://www.startup1000.com/news/indian-startup-funding-drops-27-to-184-7m-in-late-december-as-ipo-filings-rise"
+        },
+        {
+          "name": "StartupFeed",
+          "url": "https://startupfeed.in/"
+        }
+      ]
+    },
+    {
+      "id": "ipo-filings-dec",
+      "category": "startups",
+      "title": "Battery Smart and Navi among the firms that filed IPO papers in December",
+      "scene": "ipo",
+      "labels": [
+        "Battery Smart ₹1,650 cr",
+        "Navi ₹3,000 cr"
+      ],
+      "simple": "Several companies filed DRHPs (draft IPO papers) with SEBI in late December. Battery Smart filed for a ₹1,650 crore IPO and Navi for ₹3,000 crore. Acko filed for up to ₹1,250 crore in fresh equity, Scripbox filed confidentially, and Quest Global and Straive also filed.",
+      "remember": "Filing a DRHP is like booking the wedding hall: the party is not happening yet, but the date is in sight.",
+      "why": "A busy IPO pipeline gives early investors exits and gives students a list of companies to study.",
+      "details": [
+        "Straive’s issue is described as an all-exit offering (existing owners sell).",
+        "SEBI must approve the papers first."
+      ],
+      "sources": [
+        {
+          "name": "Startup1000",
+          "url": "https://www.startup1000.com/news/indian-startup-funding-drops-27-to-184-7m-in-late-december-as-ipo-filings-rise"
+        },
+        {
+          "name": "Inc42 IPO tracker",
+          "url": "https://inc42.com/features/indian-startup-ipo-tracker-2026/"
+        }
+      ]
+    },
+    {
+      "id": "d2c-funding-december",
+      "category": "startups",
+      "title": "D2C brands keep raising money: Skillmatics, Creme Castle, Basil",
+      "scene": "money-in",
+      "labels": [
+        "Skillmatics ₹600 cr",
+        "Basil ₹60 cr"
+      ],
+      "simple": "In December, toy brand Skillmatics raised ₹600 crore led by Premji Invest. Cake brand Creme Castle raised $5 million in a Series A to grow its dark stores, and lunchbox brand Basil raised ₹60 crore led by Vertex Ventures.",
+      "remember": "Today even your kid’s lunchbox has investors more serious than your exam results.",
+      "why": "D2C (direct-to-consumer) brands sell straight to shoppers online, and funding shows investors still bet on them.",
+      "details": [
+        "Freshleaf Tea also closed a seed round on 10 December."
+      ],
+      "sources": [
+        {
+          "name": "StartupTalky",
+          "url": "https://startuptalky.com/news/daily-indian-funding-roundup-key-news-14-december-2026/"
+        },
+        {
+          "name": "StartupFox D2C",
+          "url": "https://startupfox.in/category/d2c"
+        }
+      ]
+    },
+    {
+      "id": "colgate-bombay-shaving",
+      "category": "brands",
+      "title": "Colgate-Palmolive India teams up with Bombay Shaving Company for Palmolive online",
+      "scene": "handshake",
+      "labels": [
+        "Colgate-Palmolive",
+        "Bombay Shaving Co"
+      ],
+      "simple": "Colgate-Palmolive India partnered with D2C player Bombay Shaving Company to run online and e-commerce sales for its Palmolive brand. It shows a big FMCG firm borrowing the skills of a small online-first brand.",
+      "remember": "An elephant hiring a cheetah to run its online errands.",
+      "why": "Big FMCG makers are leaning on D2C specialists to win online shoppers.",
+      "details": [
+        "The listing is undated on the source page, so exact timing is unclear."
+      ],
+      "sources": [
+        {
+          "name": "Indian Retailer",
+          "url": "https://www.indianretailer.com/d2c-newcommerce"
+        }
+      ]
+    },
+    {
+      "id": "winter-campaigns",
+      "category": "brands",
+      "title": "Campaign watch: Dove, Haldiram’s and Wonderla go creative",
+      "scene": "campaign",
+      "labels": [
+        "Dove Sinkfluencing",
+        "Haldiram’s Flavourverse"
+      ],
+      "simple": "Dove ran a “Sinkfluencing” campaign for its Derma Face+ range (26 December). Haldiram’s launched “Flavourverse” for its winter menu (18 December). Wonderla and PVR INOX brought 4DX experiences to cinemas alongside Avengers: Doomsday (17 December).",
+      "remember": "Brands now fight for attention like relatives at a wedding: whoever is loudest and funniest gets remembered.",
+      "why": "Good campaigns turn a product into a talking point, which is cheaper than a big ad budget.",
+      "details": [
+        "Listings come from trade sites; check each article for exact dates."
+      ],
+      "sources": [
+        {
+          "name": "afaqs",
+          "url": "https://www.afaqs.com/news/mktg"
+        },
+        {
+          "name": "MediaNews4U",
+          "url": "https://www.medianews4u.com/"
+        }
+      ]
+    },
+    {
+      "id": "fmcg-growth-cools",
+      "category": "brands",
+      "title": "FMCG growth cools to 9.8% as the urban-rural gap widens",
+      "scene": "factory",
+      "labels": [
+        "FMCG +9.8%",
+        "Urban vs rural"
+      ],
+      "simple": "Bizom’s 6 December note says FMCG growth cooled to 9.8%, with the gap between cities and villages widening. An earlier note says smaller towns are moving to branded goods even with weak household incomes.",
+      "remember": "People in villages want branded soap; the city wallet is just tired.",
+      "why": "Brands may need smaller packs and rural-friendly prices to keep growing.",
+      "details": [
+        "This is from early December, not the last 48 hours.",
+        "Growth figures depend on how Bizom measures them."
+      ],
+      "sources": [
+        {
+          "name": "Bizom press room",
+          "url": "https://bizom.com/press-room/"
+        }
+      ]
+    },
+    {
+      "id": "indigo-20-years",
+      "category": "tech",
+      "title": "IndiGo marks 20 years: 12.2 crore passengers in 2026",
+      "scene": "idea",
+      "labels": [
+        "12.2 cr flyers",
+        "10 A321XLR in 2027"
+      ],
+      "simple": "IndiGo says it flew over 7.7 lakh departures and carried more than 12.2 crore passengers in 2026, its 20th year, and added 70 new routes. It plans 10 more Airbus A321 XLR planes in 2027, its first wide-body A350 in 2028, and a fleet of 550-plus aircraft by FY30.",
+      "remember": "From one small plane to a sky full of blue-and-white buses with wings.",
+      "why": "India’s biggest airline’s growth plans shape ticket prices, jobs and airport traffic.",
+      "details": [
+        "On 14 December, a Microsoft Azure outage forced IndiGo to cancel more than 12% of its flights.",
+        "Qatar Airways and IndiGo linked their loyalty programmes on 8 December."
+      ],
+      "sources": [
+        {
+          "name": "ANI",
+          "url": "https://www.aninews.in/news/business/indigo-marks-20-years-of-operations-in-2026-adds-70-new-routes-targets-550-plus-aircraft-fleet-by-fy3020261231171639/"
+        },
+        {
+          "name": "Business Today",
+          "url": "https://businesstoday.in/india/story/indigo-to-add-10-new-airbus-a321-xlr-aircraft-in-2027-576705-2026-12-31"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/india-s-indigo-cancels-flights-amid-microsoft-services-outage"
+        }
+      ]
+    },
+    {
+      "id": "indigo-ventures-nuplay",
+      "category": "tech",
+      "title": "IndiGo’s venture arm invests in agentic AI firm NuPlay AI",
+      "scene": "money-in",
+      "labels": [
+        "IndiGo Ventures",
+        "NuPlay AI"
+      ],
+      "simple": "On 21 December IndiGo Ventures, the airline’s corporate venture arm, announced a strategic investment in NuPlay AI, a company building enterprise “agentic AI” (AI that can carry out tasks on its own).",
+      "remember": "The airline is hiring robot assistants before the next flight even boards.",
+      "why": "Big Indian companies are using venture arms to bring AI into daily operations.",
+      "details": [
+        "The investment amount was not given in the search results."
+      ],
+      "sources": [
+        {
+          "name": "IndiGo press releases",
+          "url": "https://www.goindigo.in/press-releases.html"
+        }
+      ]
+    },
+    {
+      "id": "year-end-2026-recap",
+      "category": "markets",
+      "title": "2026 in one line: a big IPO year, a weak rupee and nervous foreign money",
+      "scene": "idea",
+      "labels": [
+        "Jio IPO ₹30,000 cr",
+        "Rupee record low"
+      ],
+      "simple": "Recaps describe Jio Platforms as India’s largest IPO, about ₹30,000 crore, listing on 28 October at ₹1,358 against an issue price of ₹1,119 (about 21% higher). The year also saw a rupee record low, oil above $100 and heavy foreign selling.",
+      "remember": "2026 was a film with a blockbuster listing scene and a scary middle.",
+      "why": "It helps you see what drove prices, loans and jobs this year before 2027 begins.",
+      "details": [
+        "Issue size differs slightly between sources (₹30,188 to ₹30,213 crore).",
+        "Index-level details in these recaps conflict, so rely on the closing numbers above."
+      ],
+      "sources": [
+        {
+          "name": "Capital Markets Recap 2026",
+          "url": "https://altg1.substack.com/p/indias-capital-markets-recap-2026"
+        },
+        {
+          "name": "Moneylife",
+          "url": "https://www.moneylife.in/article/2026-in-review-markets-and-business-this-year/82531.html"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What did the Sensex close at on 31 December 2026?",
+      "options": [
+        "About 81,546",
+        "About 82,249",
+        "About 85,000",
+        "About 74,000"
+      ],
+      "answer": 1,
+      "explain": "The Sensex rose 702.77 points to about 82,249."
+    },
+    {
+      "q": "What is the RBI’s repo rate after the December hike?",
+      "options": [
+        "5%",
+        "5.5%",
+        "6%",
+        "6.5%"
+      ],
+      "answer": 2,
+      "explain": "The RBI raised it by 50 basis points to 6% on 4 December."
+    },
+    {
+      "q": "From 1 January, banks may skip SMS alerts for payments up to…",
+      "options": [
+        "₹100",
+        "₹500",
+        "₹5,000",
+        "₹25,000"
+      ],
+      "answer": 1,
+      "explain": "The revised RBI directions cover payments of ₹500 or less, though email alerts continue."
+    },
+    {
+      "q": "In which year did Parle Agro launch Frooti in a Tetra Pak carton?",
+      "options": [
+        "1965",
+        "1975",
+        "1985",
+        "1995"
+      ],
+      "answer": 2,
+      "explain": "Frooti launched in 1985 as a mango drink in a Tetra Pak pack."
+    },
+    {
+      "q": "A PMI reading above 50 means…",
+      "options": [
+        "Activity is shrinking",
+        "Activity is growing",
+        "Prices are falling",
+        "Nothing changed"
+      ],
+      "answer": 1,
+      "explain": "Above 50 = growth; below 50 = contraction."
+    }
+  ]
+}

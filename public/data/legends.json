@@ -1603,5 +1603,55 @@
         "url": "https://en.wikipedia.org/wiki/Lifebuoy_(soap)"
       }
     ]
+  },
+  {
+    "id": "frooti",
+    "name": "Frooti",
+    "era": "1985 – today",
+    "tagline": "The mango drink in a pack that a child could hold.",
+    "added": "2027-01-01",
+    "acts": [
+      {
+        "title": "The situation",
+        "scene": "factory",
+        "labels": [
+          "Mid-1980s"
+        ],
+        "text": "In the 1980s, Indian children mostly drank homemade juice or bottled soft drinks. Fruit drinks that stayed fresh for months and were easy to carry were rare."
+      },
+      {
+        "title": "The big idea",
+        "scene": "idea",
+        "labels": [
+          "Tetra Pak",
+          "Mango"
+        ],
+        "text": "Parle Agro launched Frooti in 1985 as a mango drink in a Tetra Pak carton, a sealed paper pack that keeps drinks fresh without a fridge. Mango is India’s favourite fruit, so the flavour was an easy yes."
+      },
+      {
+        "title": "What happened",
+        "scene": "market-up",
+        "labels": [
+          "Fresh ’n’ Juicy"
+        ],
+        "text": "Frooti grew into one of India’s best-known mango drinks. Its “Fresh ’n’ Juicy” tagline and packaging made it a lunchbox favourite, and later ads used big film stars."
+      },
+      {
+        "title": "The lesson",
+        "scene": "campaign",
+        "labels": [
+          "Pack + flavour + stars"
+        ],
+        "text": "A loved flavour, a new kind of pack and a catchy line together made a drink that stayed in people’s minds for decades."
+      }
+    ],
+    "lesson": "Innovation in packaging can be as powerful as innovation in taste, especially when it solves a daily problem like carrying and storing a drink.",
+    "steal": "Look at what annoys customers about a product (storage, carrying, cleaning) and redesign that part, not just the product itself.",
+    "sources": [
+      {
+        "name": "Wikipedia: Frooti",
+        "url": "https://en.wikipedia.org/wiki/Frooti"
+      }
+    ]
   }
 ]

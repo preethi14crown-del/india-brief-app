@@ -476,5 +476,18 @@
     "simple": "An overseas fund or investor that buys Indian shares and bonds but does not run the companies. They can move money in and out quickly.",
     "example": "Like a tourist who buys lots of street food, then flies home with the cash: great while they spend, noticeable when they leave.",
     "whyNow": "FPIs sold about ₹1 lakh crore of Indian shares in 2026, which pressured the rupee and the Sensex, though they returned in November and December."
+  },
+  {
+    "id": "pmi",
+    "word": "PMI (Purchasing Managers’ Index)",
+    "scene": "market-up",
+    "labels": [
+      "Above 50 = growth",
+      "Below 50 = shrink"
+    ],
+    "added": "2027-01-01",
+    "simple": "A monthly survey asking company managers if orders, output and hiring went up or down. A score above 50 means activity is growing; below 50 means it is shrinking.",
+    "example": "Like asking 400 shopkeepers “was business better than last month?” and turning the answers into one score.",
+    "whyNow": "The December flash PMI showed manufacturing at 56.5, a 10-month high, and the composite at 58.2."
   }
 ]
