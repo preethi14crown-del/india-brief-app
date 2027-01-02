@@ -1653,5 +1653,57 @@
         "url": "https://en.wikipedia.org/wiki/Frooti"
       }
     ]
+  },
+  {
+    "id": "tata-tea-jaago-re",
+    "name": "Tata Tea Jaago Re",
+    "era": "2007 – today",
+    "tagline": "A tea brand that asked India to wake up and vote.",
+    "added": "2027-01-02",
+    "acts": [
+      {
+        "title": "The situation",
+        "scene": "tv",
+        "labels": [
+          "2007",
+          "Tea"
+        ],
+        "text": "Tata Tea was a well-known tea brand, and tea ads mostly talked about taste and freshness."
+      },
+      {
+        "title": "The big idea",
+        "scene": "idea",
+        "labels": [
+          "Jaago Re",
+          "Wake up"
+        ],
+        "text": "Tata Tea launched the Jaago Re campaign with a simple message: wake up and take responsibility. The wordplay linked tea, which wakes you up, to waking up as a citizen."
+      },
+      {
+        "title": "What happened",
+        "scene": "people-map",
+        "labels": [
+          "Voters",
+          "Civic drive"
+        ],
+        "text": "The campaign moved beyond ads to social causes such as getting people to register to vote, and it became a widely discussed example of purpose-driven marketing in India."
+      },
+      {
+        "title": "The lesson",
+        "scene": "campaign",
+        "labels": [
+          "Purpose"
+        ],
+        "text": "A brand can stand for a belief and not only a product, which can make people remember and talk about it."
+      }
+    ],
+    "lesson": "Link your product's everyday role to a bigger idea, like tea waking you up and citizens waking up.",
+    "steal": "If you run a college event or small brand, attach a simple cause to it and make people act, not just watch.",
+    "sources": [
+      {
+        "name": "Wikipedia: Tata Tea",
+        "url": "https://en.wikipedia.org/wiki/Tata_Tea"
+      }
+    ]
   }
 ]

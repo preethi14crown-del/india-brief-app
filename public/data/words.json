@@ -489,5 +489,18 @@
     "simple": "A monthly survey asking company managers if orders, output and hiring went up or down. A score above 50 means activity is growing; below 50 means it is shrinking.",
     "example": "Like asking 400 shopkeepers “was business better than last month?” and turning the answers into one score.",
     "whyNow": "The December flash PMI showed manufacturing at 56.5, a 10-month high, and the composite at 58.2."
+  },
+  {
+    "id": "cpi",
+    "word": "CPI (Consumer Price Index)",
+    "scene": "bank",
+    "labels": [
+      "CPI 6.17%",
+      "Nov 2026"
+    ],
+    "added": "2027-01-02",
+    "simple": "A number that tracks how much the prices of things an average family buys, like food, fuel and rent, have changed over time. Retail inflation is based on CPI.",
+    "example": "If your favourite samosa plate costs ₹50 now and ₹53 a year ago, CPI is the official way of counting that kind of rise across everything you buy.",
+    "whyNow": "November 2026 CPI inflation was 6.17%, which is why the RBI is cautious about cutting rates."
   }
 ]

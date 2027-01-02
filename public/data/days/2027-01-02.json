@@ -1,0 +1,578 @@
+{
+  "date": "2027-01-02",
+  "summary": [
+    "Sensex slipped 95 points to 82,155 on the first trading day of 2027 while inflation (6.17% in November) keeps the RBI cautious.",
+    "Factory PMI hit a 10-month high and startups ended 2026 with $11.1 billion in funding and a record 22 IPOs.",
+    "New-year changes: SIM binding for messaging apps, fewer small-payment bank SMS alerts, and Dream11's AI relaunch in mid-January."
+  ],
+  "marketMood": {
+    "mood": "down",
+    "text": "Sensex 82,155 (-0.12%), Nifty 25,276 (-0.14%) at the close on 1 January 2027."
+  },
+  "featuredLegend": "tata-tea-jaago-re",
+  "featuredWord": "cpi",
+  "stories": [
+    {
+      "id": "sensex-first-day-2027",
+      "category": "markets",
+      "title": "Sensex slips 95 points on the first trading day of 2027",
+      "scene": "market-down",
+      "labels": [
+        "Sensex 82,155",
+        "Nifty 25,276"
+      ],
+      "simple": "On Friday 1 January the Sensex closed at about 82,154.55, down 94.64 points (0.12%), and the Nifty 50 closed at about 25,275.50, down 34.40 points (0.14%). It was a small dip after a 703-point jump on the last day of 2026.",
+      "remember": "Like a cricketer who scores a big six on the last ball of the year and then gets out for a single on the first ball of the new one.",
+      "why": "A flat start shows investors are waiting for fresh news, like oil prices and the RBI's February meeting, before placing big bets.",
+      "details": [
+        "These are closing numbers for 1 January 2027.",
+        "Indian exchanges are closed on Saturday 2 January, so this is the latest close.",
+        "Oil prices were cited as a worry in one market report."
+      ],
+      "sources": [
+        {
+          "name": "HDFC Sky",
+          "url": "https://hdfcsky.com/news/market-close-report-today-january-1-2027-sensex-nifty-edge-lower-on-first-trading-day-of-2027-as-oil-boils"
+        }
+      ]
+    },
+    {
+      "id": "cpi-nov-rbi-outlook",
+      "category": "economy",
+      "title": "Inflation at 6.17% keeps the RBI cautious going into 2027",
+      "scene": "bank",
+      "labels": [
+        "CPI 6.17%",
+        "Nov 2026"
+      ],
+      "simple": "Retail inflation (CPI, the rise in everyday prices) was 6.17% in November 2026, up from 6.09% in October. It was slightly below what experts expected but still the highest since October 2024.",
+      "remember": "Your chai, auto ride and vegetables all got a little pricier, and the RBI is the uncle watching your wallet nervously.",
+      "why": "High inflation makes rate cuts unlikely, so loans stay expensive for home buyers, businesses and startups.",
+      "details": [
+        "Trading Economics lists the policy rate at 6%; other outlets discuss possible moves to 6.25%, so check the RBI site for the official rate.",
+        "One report says the RBI expects inflation above 6% for three quarters before it eases from the June quarter.",
+        "The next RBI policy meeting is in February 2027.",
+        "December inflation data is due on 12 January, as per Trading Economics."
+      ],
+      "sources": [
+        {
+          "name": "Trading Economics",
+          "url": "https://tradingeconomics.com/india/inflation-cpi"
+        },
+        {
+          "name": "Whalesbook",
+          "url": "https://www.whalesbook.com/news/English/rbi/RBI-Signals-Inflation-Cooling-by-Early-2027-After-Rate-Hikes/6b346d2a74eeff4856e1ecb3"
+        }
+      ]
+    },
+    {
+      "id": "rbi-2027-focus",
+      "category": "economy",
+      "title": "RBI's 2027 to-do list: rupee, prices and cyber safety",
+      "scene": "bank",
+      "labels": [
+        "Rupee",
+        "CPI",
+        "Cyber"
+      ],
+      "simple": "A year-ahead report says the RBI will focus on defending the rupee, keeping inflation under control and tackling cyber risks in 2027.",
+      "remember": "The RBI is like a goalkeeper who has three balls coming at once: the rupee, prices and hackers.",
+      "why": "A steady rupee means cheaper imports like oil and electronics; cyber rules change how banks and fintech apps work.",
+      "details": [
+        "Some analysts expect the rupee to stay stable in 2027, while others think it could test 100 per dollar. These are forecasts, not facts.",
+        "The rupee touched a record low of 96.83 per dollar in May 2026, according to one report."
+      ],
+      "sources": [
+        {
+          "name": "Metro Vaartha",
+          "url": "https://english.metrovaartha.com/economy/after-inflation-re-defence-in-2026-currency-cpi-cyber-to-be-key-focus-areas-for-rbi-in-2027"
+        },
+        {
+          "name": "FXStreet",
+          "url": "https://www.fxstreet.com/analysis/usd-inr-price-annual-forecast-appreciation-risks-loom-in-2027-amid-global-headwinds-despite-hawkish-rbi-202612220731"
+        }
+      ]
+    },
+    {
+      "id": "flash-pmi-dec",
+      "category": "economy",
+      "title": "Factories hum: manufacturing PMI hits a 10-month high",
+      "scene": "market-up",
+      "labels": [
+        "PMI 56.5",
+        "10-month high"
+      ],
+      "simple": "The flash (early estimate) manufacturing PMI, a monthly survey of factory managers where above 50 means growth, rose to 56.5 in December 2026 from 55.7 in November. Another report says the combined manufacturing and services PMI was 58.2.",
+      "remember": "A PMI is a school report card for factories, and 56.5 means the class is doing well.",
+      "why": "Rising orders can mean more hiring and production, which helps jobs and company profits.",
+      "details": [
+        "Flash numbers are early estimates and can be revised when final data comes out in January.",
+        "A PMI above 50 means activity is growing."
+      ],
+      "sources": [
+        {
+          "name": "IMARC",
+          "url": "https://www.imarcengineering.com/news/india-manufacturing-pmi-hits-ten-month-high"
+        },
+        {
+          "name": "Free Press Journal",
+          "url": "https://freepressjournal.in/business/indias-private-sector-ends-2026-on-a-strong-note-manufacturing-services-push-pmi-to-582"
+        }
+      ]
+    },
+    {
+      "id": "vehicle-registrations-dec",
+      "category": "brands",
+      "title": "Car registrations rise about 11-12% in December",
+      "scene": "factory",
+      "labels": [
+        "PV +11-12%",
+        "Maruti 41%"
+      ],
+      "simple": "Passenger vehicle registrations (cars actually registered to buyers) grew about 11-12% in December 2026, according to a Jefferies report cited by Free Press Journal. Maruti had about 41% share, Mahindra 13%, Tata 13% and Hyundai 12%.",
+      "remember": "Every eighth car you see on the road may be a Mahindra, and every fourth roughly a Maruti plus a bit more.",
+      "why": "Strong car sales mean carmakers' factories, dealers and parts makers are busy and hiring.",
+      "details": [
+        "These are registration estimates, not the companies' official wholesale numbers.",
+        "Official December sales numbers from carmakers were still awaited."
+      ],
+      "sources": [
+        {
+          "name": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/business/two-wheeler-registrations-zoom-26-in-december-tractor-demand-skids-22-amid-auto-sector-gains"
+        }
+      ]
+    },
+    {
+      "id": "oil-brent-90",
+      "category": "global",
+      "title": "Oil near $90 a barrel keeps India on alert",
+      "scene": "oil-global",
+      "labels": [
+        "Brent ~$90",
+        "Import bill"
+      ],
+      "simple": "Brent crude, the global benchmark oil price, was around $90 a barrel in late December 2026. India imports most of its oil, so higher prices raise costs for fuel, transport and the rupee.",
+      "remember": "India buys oil like a family buying cooking gas: when the cylinder gets costlier, the whole kitchen budget feels it.",
+      "why": "Costlier oil can push up inflation, weaken the rupee and squeeze airlines and paint or tyre makers.",
+      "details": [
+        "Analysts disagree about 2027: some fear supply problems in the Middle East, others see possible oversupply.",
+        "I could not find a dated Brent quote for 1 January 2027, so this is the late-December level."
+      ],
+      "sources": [
+        {
+          "name": "Ventura Securities",
+          "url": "https://www.venturasecurities.com/news/commodities/why-are-crude-oil-prices-going-up-brent-nears-91-as-markets-assess-a-potential-140-scenario-in-2027/"
+        }
+      ]
+    },
+    {
+      "id": "sim-binding-2027",
+      "category": "tech",
+      "title": "SIM binding begins for WhatsApp, Telegram and other messaging apps",
+      "scene": "phone",
+      "labels": [
+        "SIM binding",
+        "1 Jan 2027"
+      ],
+      "simple": "Under a government plan, messaging apps must tie accounts to the phone's SIM card, and new accounts from 1 January 2027 must be linked to a SIM. The aim is to cut cyber fraud. Web chats are reportedly spared in the phased rollout.",
+      "remember": "It is like a hostel asking everyone to show the room key that matches their name.",
+      "why": "Apps must change how they sign up users, which may be hard for small businesses and people who switch SIMs a lot.",
+      "details": [
+        "Rollout is phased and there is no uniform deadline announced for existing accounts.",
+        "Some reports say the legal directions were not published, and critics have raised concerns."
+      ],
+      "sources": [
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/technology/story/2027-sim-binding-transition-web-chats-spared-as-govt-details-phased-rollout-from-january-1-572948-2026-12-13"
+        },
+        {
+          "name": "Internet Freedom Foundation",
+          "url": "https://internetfreedom.in/sim-binding-starts-on-1-january-2027-dot-has-not-published-the-directions-that-require-it/"
+        }
+      ]
+    },
+    {
+      "id": "bank-sms-rules",
+      "category": "policy",
+      "title": "Fewer bank SMS alerts for small payments from 1 January",
+      "scene": "regulator",
+      "labels": [
+        "SMS ≤ ₹500",
+        "Email alerts"
+      ],
+      "simple": "SMS alerts are compulsory only for electronic payments above ₹500. For ₹500 or less, each bank decides, and it cannot charge for an SMS it sends. Email alerts stay compulsory where the bank has your email.",
+      "remember": "Your phone buzzes less for a ₹30 chai UPI payment, but it still screams for a big one.",
+      "why": "Fewer messages mean less clutter but customers must check small payments themselves and watch for fraud.",
+      "details": [
+        "HDFC Bank will stop SMS alerts for UPI payments of ₹500 or less; Canara Bank will send SMS for credits above ₹500 and debits above ₹200.",
+        "Reports say customers carry zero liability when the bank is negligent."
+      ],
+      "sources": [
+        {
+          "name": "Gizbot",
+          "url": "https://www.gizbot.com/news/new-rules-january-1-2027-bank-sms-alerts-whatsapp-sim-binding-trai-outage-compensation-130389.html"
+        },
+        {
+          "name": "Geekman",
+          "url": "https://www.geekman.in/new-rules-january-1-2027-india/"
+        }
+      ]
+    },
+    {
+      "id": "telecom-tariff-2027",
+      "category": "tech",
+      "title": "Will mobile recharges get costlier? Analysts say yes, maybe by April",
+      "scene": "phone",
+      "labels": [
+        "Tariff +12-15%",
+        "Not announced"
+      ],
+      "simple": "Jio, Airtel and Vi have not announced a new industry-wide price hike. Analysts' forecasts vary: one expects around March 2027, another around April 2027 after Uttar Pradesh elections, and sizes range from 12% to 20%.",
+      "remember": "Everyone expects the chai stall to raise prices, but no stall has put up the new menu yet.",
+      "why": "Higher tariffs raise ARPU (average revenue per user), helping telecom company profits but costing users more.",
+      "details": [
+        "Forecasts are analyst estimates, not company decisions.",
+        "The last broad hike was in July 2024, per one report.",
+        "Vi's CEO reportedly said Vi will watch what Jio and Airtel do first."
+      ],
+      "sources": [
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/technology/story/mobile-recharge-bills-may-rise-15-by-april-2027-how-much-more-will-jio-airtel-vi-users-pay-572022-2026-12-08"
+        },
+        {
+          "name": "Gizbot",
+          "url": "https://www.gizbot.com/telecom/jio-airtel-tariff-hike-will-recharge-plans-get-costlier-soon-what-we-know-130015.html"
+        }
+      ]
+    },
+    {
+      "id": "startup-2026-outlook",
+      "category": "startups",
+      "title": "Startup funding 2026: $11.1 billion, a record 22 IPOs",
+      "scene": "money-in",
+      "labels": [
+        "$11.1 Bn",
+        "22 IPOs"
+      ],
+      "simple": "Inc42's New Year outlook says Indian startup funding grew 8% to $11.1 billion in 2026 and a record 22 startups went public, though many cut their IPO size. It projects $12.1 billion in 2027 and 18-20 startup IPOs.",
+      "remember": "2026 was a year when startups finally knocked on the stock market's door, and many came in with smaller bags.",
+      "why": "More listings give early employees and investors a way to cash out and help you judge which startups are real businesses.",
+      "details": [
+        "Entrackr counts the 2026 total differently, at $12.9 billion.",
+        "The 2027 numbers are projections, not results.",
+        "No big startup has a confirmed 2027 IPO date yet."
+      ],
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/features/2027-outlook-india-startups-and-digital-economy/"
+        },
+        {
+          "name": "Inc42 IPO tracker",
+          "url": "https://inc42.com/features/indian-startup-ipo-tracker-2026/"
+        }
+      ]
+    },
+    {
+      "id": "weekly-funding-dec",
+      "category": "startups",
+      "title": "Startups raised roughly $185-340 million a week in late December",
+      "scene": "money-in",
+      "labels": [
+        "$340 Mn",
+        "28 startups"
+      ],
+      "simple": "Entrackr says 28 startups raised $340 million in the week of 14-19 December, down about 13% from the week before. Inc42 says startups raised about $184.7 million between 21 and 25 December, down 27% from the prior week.",
+      "remember": "Funding is like monsoon rain: some weeks pour, some weeks drizzle, and each outlet measures with its own bucket.",
+      "why": "Weekly funding swings show where investors are putting money and which startups can hire.",
+      "details": [
+        "Outlets use different methods and date ranges, so numbers differ.",
+        "Entrackr's eight-week average was about $228 million across 22 deals."
+      ],
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-14-dec-19-12927593"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/"
+        }
+      ]
+    },
+    {
+      "id": "zepto-pre-ipo",
+      "category": "startups",
+      "title": "Zepto's pre-IPO placement: what we know",
+      "scene": "ipo",
+      "labels": [
+        "Pre-IPO",
+        "₹5,681 cr cash"
+      ],
+      "simple": "Zepto completed a primary pre-IPO placement in mid-2026, reported at over ₹1,000 crore from existing backers at a valuation of about $4.5 billion. The company reported ₹5,681 crore cash and no debt as of 31 March 2026.",
+      "remember": "A pre-IPO round is like topping up petrol before a long highway drive: it is done before the big trip to the stock market.",
+      "why": "It shows how quick commerce companies are raising money before going public and that valuations have reset.",
+      "details": [
+        "Reports differ on whether the IPO is paused or only delayed.",
+        "SEBI allows a pre-IPO placement of up to 20% of the fresh issue, which is deducted from the IPO.",
+        "BW Disrupt reportedly mentions a separate ₹444 crore tranche on 1 January 2027, which I could not verify."
+      ],
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/news/zepto-confirms-pre-ipo-private-placement-says-listing-within-sebi-approved-timeline-12219356"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/zepto-defers-ipo-amid-valuation-concerns-to-raise-%e2%82%b91000-cr-pre-ipo-round/"
+        }
+      ]
+    },
+    {
+      "id": "qcommerce-profit-2027",
+      "category": "startups",
+      "title": "Quick commerce's 2027 mantra: quick profit, not just quick delivery",
+      "scene": "delivery-race",
+      "labels": [
+        "Blinkit",
+        "Instamart",
+        "Zepto"
+      ],
+      "simple": "Inc42 says profit will be the biggest test for quick commerce in 2027. Blinkit is expanding, Instamart is shifting to an inventory model and Zepto is working on unit economics, meaning profit per order.",
+      "remember": "The race used to be who arrives first; now it is who arrives first without losing money on the samosa.",
+      "why": "Profit pressure can mean higher delivery fees, fewer discounts and fewer jobs for riders at weaker players.",
+      "details": [
+        "One analysis put Blinkit near 45% share, Instamart 25% and Zepto 23%.",
+        "In January 2026 the labour ministry asked platforms to stop promoting 10-minute delivery, and they dropped the claim."
+      ],
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/features/quick-commerces-2027-mantra-not-just-quick-delivery-quick-profit-too/"
+        }
+      ]
+    },
+    {
+      "id": "dream11-ai-relaunch",
+      "category": "tech",
+      "title": "Dream11 to relaunch as an AI sports platform in mid-January",
+      "scene": "phone",
+      "labels": [
+        "Dream11",
+        "Mid-Jan 2027"
+      ],
+      "simple": "Co-founder Harsh Jain said on 17 December that a new D11, an AI platform for sports fans and creators, will go live in mid-January 2027. It follows India's real-money gaming ban, which reportedly hit 95% of its revenue.",
+      "remember": "A cricket team that lost its main bowler and is now reinventing itself as the coach and commentator.",
+      "why": "It shows how a ban can force a big brand to change its whole business model.",
+      "details": [
+        "All prize-based offers have been discontinued.",
+        "The app is still in testing and the money-making plan is undisclosed."
+      ],
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/dream11-to-relaunch-as-ai-powered-sports-platform-in-january"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/dream11-to-begin-new-innings-with-ai-platform-for-sports-fans/"
+        }
+      ]
+    },
+    {
+      "id": "him-grooming",
+      "category": "founders",
+      "title": "Ranveer Singh and Aman Gupta's H.I.M takes on men's grooming",
+      "scene": "launch",
+      "labels": [
+        "H.I.M",
+        "₹299-₹899"
+      ],
+      "simple": "H.I.M (Handsome Indian Man) launched around 17 November 2026 with eight face, body and hair products priced ₹299-₹899. It sells on its own site, Amazon and Blinkit and is built under Aman Gupta's venture studio OFF/BEAT.",
+      "remember": "Celebrity power gets the first purchase, but only a good product gets the second.",
+      "why": "It shows how celebrity brands fight Beardo, The Man Company and Bombay Shaving Company for loyal customers.",
+      "details": [
+        "Investment and ownership split have not been disclosed.",
+        "One report says the brand went through 408 lab trials."
+      ],
+      "sources": [
+        {
+          "name": "afaqs",
+          "url": "https://www.afaqs.com/news/mktg/ranveer-singh-aman-gupta-launch-mens-grooming-brand-him-12816376"
+        },
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/industry/story/ranveer-singh-launches-mens-grooming-brand-him-with-aman-gupta-check-products-568146-2026-11-18"
+        }
+      ]
+    },
+    {
+      "id": "amazon-music-antakshari",
+      "category": "brands",
+      "title": "Amazon Music uses Antakshari for its first India brand film",
+      "scene": "campaign",
+      "labels": [
+        "Antakshari",
+        "Usha Uthup"
+      ],
+      "simple": "Amazon Music's first brand campaign in India, Hello India. Love, Amazon Music, uses the game of Antakshari. It features Usha Uthup and Sonu Nigam, is directed by Neeraj Ghaywan and dates to early August 2026.",
+      "remember": "Instead of saying we have 100 million songs, it says remember fighting over the letter S.",
+      "why": "It shows how global brands use local nostalgia to feel Indian.",
+      "details": [
+        "The campaign was conceptualised by Manja.",
+        "It is listed among the campaigns of the year by exchange4media."
+      ],
+      "sources": [
+        {
+          "name": "afaqs",
+          "url": "https://www.afaqs.com/news/advertising/amazon-music-turns-to-antakshari-for-its-first-india-brand-film-12231256"
+        },
+        {
+          "name": "exchange4media",
+          "url": "https://www.exchange4media.com/advertising-news/2026inreview-the-campaigns-that-defined-indian-advertising-in-2026-161823.html"
+        }
+      ]
+    },
+    {
+      "id": "cred-biometric-upi",
+      "category": "brands",
+      "title": "CRED sells biometric UPI with absurd ads",
+      "scene": "tv",
+      "labels": [
+        "CRED",
+        "Fingerprint UPI"
+      ],
+      "simple": "CRED promoted fingerprint and face authentication for UPI payments with two surreal films, one about a date where payment happens by fingerprint and another with swappable fingerprints and a detachable face. Moonshot made the concept.",
+      "remember": "The ad is so strange you remember it, just like when CRED made cricket stars act weird.",
+      "why": "Fintech ads often make boring features memorable by being odd.",
+      "details": [
+        "Coverage does not give an exact launch date.",
+        "exchange4media lists it among the defining 2026 campaigns."
+      ],
+      "sources": [
+        {
+          "name": "Social Samosa",
+          "url": "https://www.socialsamosa.com/campaign-spot/cred-biometric-upi-payments-absurd-ad-campaign-12146112"
+        },
+        {
+          "name": "exchange4media",
+          "url": "https://www.exchange4media.com/advertising-news/2026inreview-the-campaigns-that-defined-indian-advertising-in-2026-161823.html"
+        }
+      ]
+    },
+    {
+      "id": "indigo-dubai-jan",
+      "category": "brands",
+      "title": "IndiGo adds Dubai flights in January 2027",
+      "scene": "shop",
+      "labels": [
+        "IndiGo",
+        "Mumbai-Dubai"
+      ],
+      "simple": "AeroRoutes says IndiGo plans a fourth daily Mumbai-Dubai flight on Airbus A320s from 2 to 31 January 2027. It is also adding Dubai frequencies from Ahmedabad and Mumbai and resuming Lucknow and Kannur services.",
+      "remember": "More flights to Dubai means the airline is treating the Gulf route like a local bus line.",
+      "why": "Extra flights can mean more choice and lower fares on a busy route.",
+      "details": [
+        "These are schedule plans and can change.",
+        "IndiGo's Delhi-London Heathrow 787 service has been paused since 25 October 2026."
+      ],
+      "sources": [
+        {
+          "name": "AeroRoutes",
+          "url": "https://www.aeroroutes.com/eng/261222-6ejan27bomdxb"
+        },
+        {
+          "name": "AeroRoutes",
+          "url": "https://www.aeroroutes.com/eng/261230-6ejan27dxb"
+        }
+      ]
+    },
+    {
+      "id": "ai-data-centres-india",
+      "category": "global",
+      "title": "Big tech bets billions on AI data centres in India",
+      "scene": "idea",
+      "labels": [
+        "Google $15 Bn",
+        "Data centres"
+      ],
+      "simple": "Google said in October 2025 that it would invest $15 billion over five years in an AI data centre in Andhra Pradesh, with AdaniConneX and Airtel. Reports say OpenAI has floated a 1-gigawatt data centre and Anthropic has opened a Bengaluru office.",
+      "remember": "AI runs on giant computer warehouses, and India is becoming the place where they build a few.",
+      "why": "These investments create jobs in construction, power and cloud, but also raise water and electricity concerns.",
+      "details": [
+        "This is background from earlier reporting, not a new December announcement.",
+        "CBRE expects India's data centre investments to pass $100 billion by 2027."
+      ],
+      "sources": [
+        {
+          "name": "PYMNTS",
+          "url": "https://www.pymnts.com/artificial-intelligence-2/2026/anthropic-google-and-openai-bet-big-on-india/"
+        },
+        {
+          "name": "Tech Policy Press",
+          "url": "https://techpolicy.press/why-are-ai-giants-betting-on-india"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What did the Sensex do on 1 January 2027?",
+      "options": [
+        "Rose 703 points",
+        "Fell about 95 points",
+        "Closed flat at zero change",
+        "Jumped over 1,000 points"
+      ],
+      "answer": 1,
+      "explain": "The Sensex closed at about 82,154.55, down 94.64 points (0.12%)."
+    },
+    {
+      "q": "What was India's CPI inflation in November 2026?",
+      "options": [
+        "4.2%",
+        "5.1%",
+        "6.17%",
+        "7.5%"
+      ],
+      "answer": 2,
+      "explain": "CPI inflation was 6.17%, the highest since October 2024."
+    },
+    {
+      "q": "Which new rule begins for messaging apps from 1 January 2027?",
+      "options": [
+        "Ban on all chats",
+        "SIM binding for new accounts",
+        "Mandatory Aadhaar on every message",
+        "Free calls"
+      ],
+      "answer": 1,
+      "explain": "Messaging apps must tie new accounts to the user's SIM card."
+    },
+    {
+      "q": "What is Dream11 planning for mid-January 2027?",
+      "options": [
+        "A cricket bat brand",
+        "A shutdown",
+        "An AI-powered sports platform",
+        "A bank"
+      ],
+      "answer": 2,
+      "explain": "Dream11 will relaunch as an AI platform for sports fans and creators after the real-money gaming ban."
+    },
+    {
+      "q": "Tata Tea's Jaago Re campaign was mainly about what?",
+      "options": [
+        "A price cut",
+        "Social awareness and voter registration",
+        "A cricket sponsorship",
+        "An airline tie-up"
+      ],
+      "answer": 1,
+      "explain": "Jaago Re used a tea brand to push civic awareness, including a voter registration drive."
+    }
+  ]
+}
